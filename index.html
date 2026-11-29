@@ -245,7 +245,14 @@
   .bform textarea{resize:vertical;min-height:96px;line-height:1.5;}
   .bform textarea::placeholder,.bform input::placeholder{color:rgba(233,237,243,.35);}
   .bform button[type="submit"]{grid-column:1/-1;background:var(--wa);color:#06331A;border:none;padding:16px;border-radius:14px;font-weight:700;font-size:15.5px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;margin-top:6px;transition:transform .25s var(--ease), box-shadow .25s var(--ease), filter .25s;}
-  .bform button.btn-mail{background:#fff;color:#1f2937;margin-top:0;}
+  .bform button.btn-mail{background:#fff;color:#1f2937;}
+  .bform .btn-pro-quote{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;padding:15px;border-radius:14px;border:1px solid rgba(255,255,255,.28);background:transparent;color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer;transition:background-color .2s,border-color .2s;}
+  .bform .btn-pro-quote:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5);}
+  .bform .pro-back{justify-self:start;background:none;border:0;padding:0;color:rgba(233,237,243,.7);font:inherit;font-size:14px;font-weight:600;cursor:pointer;}
+  .bform .pro-back:hover{color:#fff;}
+  .bform .pro-title{margin:4px 0 -4px;color:#fff;font-weight:700;font-size:16px;font-family:var(--font-display);max-width:none;}
+  .bform:not(.is-pro) .f-pro{display:none;}
+  .bform.is-pro > :not(.f-pro){display:none;}
   .bform button.btn-mail:hover{box-shadow:0 16px 32px -12px rgba(234,67,53,.55);}
   .bform button[type="submit"]:hover{transform:translateY(-2px);box-shadow:0 16px 32px -12px rgba(37,211,102,.6);filter:brightness(1.05);}
   .car-dd{position:relative;}
@@ -537,7 +544,7 @@
           <div class="hero-meta">
             <a class="hero-rating" href="#reviews">
               <span class="stars" aria-hidden="true"><svg width="15" height="15"><use href="#i-star"/></svg><svg width="15" height="15"><use href="#i-star"/></svg><svg width="15" height="15"><use href="#i-star"/></svg><svg width="15" height="15"><use href="#i-star"/></svg><svg width="15" height="15"><use href="#i-star"/></svg></span>
-              <span><strong>5,0 · 476</strong> <span data-i18n="reviews_on_google">avis Google</span></span>
+              <span><strong>5,0 · +500</strong> <span data-i18n="reviews_on_google">avis Google</span></span>
             </a>
             <div class="stat-chip">
               <span class="ic"><svg width="16" height="16"><use href="#i-wa"/></svg></span>
@@ -582,7 +589,7 @@
         <li><span class="n">03</span><span>WhatsApp ✓</span></li>
       </ol>
     </div>
-    <form class="bform reveal" style="--d:.1s" onsubmit="return sendBooking(event)">
+    <form class="bform reveal" id="bkForm" style="--d:.1s" onsubmit="return sendBooking(event)">
       <div class="full">
         <label data-i18n="label_car">Véhicule souhaité</label>
         <div class="car-dd" id="carWidget">
@@ -608,7 +615,19 @@
         <svg width="18" height="18"><use href="#i-wa"/></svg>
         <span data-i18n="btn_send">Envoyer la demande sur WhatsApp</span>
       </button>
-      <button type="submit" data-ch="mail" class="btn-mail">
+      <button type="button" class="btn-pro-quote" onclick="setBookMode('pro')">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 13h18"/></svg>
+        <span data-i18n="btn_pro_quote">Demander un devis professionnel</span>
+      </button>
+      <button type="button" class="full f-pro pro-back" onclick="setBookMode('perso')">← <span data-i18n="btn_back">Retour à la réservation</span></button>
+      <p class="full f-pro pro-title" data-i18n="pro_title">Informations de l'entreprise</p>
+      <div class="full f-pro"><label for="pro-company" data-i18n="label_company">Nom de l'entreprise</label><input id="pro-company" placeholder="Nom de votre société" data-i18n-placeholder="ph_company" autocomplete="organization" required></div>
+      <div class="full f-pro"><label for="pro-sector" data-i18n="label_sector">Secteur d'activité</label><input id="pro-sector" placeholder="Ex. industrie, tourisme, transport…" data-i18n-placeholder="ph_sector"></div>
+      <div class="f-pro"><label for="pro-qty" data-i18n="label_qty">Nombre de véhicules souhaités</label><input id="pro-qty" type="number" min="1" step="1" inputmode="numeric" placeholder="Nombre de véhicules" data-i18n-placeholder="ph_qty" required></div>
+      <div class="f-pro"><label for="pro-duration" data-i18n="label_duration">Durée souhaitée</label><select id="pro-duration" required><option value="" disabled selected data-i18n="dur_choose">Choisir une durée</option><option value="m" data-i18n="dur_month">Mensuelle</option><option value="q" data-i18n="dur_quarter">Trimestrielle</option><option value="y" data-i18n="dur_year">Annuelle</option></select></div>
+      <div class="full f-pro"><label for="pro-email" data-i18n="label_pro_email">Votre adresse e-mail professionnelle</label><input id="pro-email" type="email" placeholder="nom@entreprise.com" data-i18n-placeholder="ph_pro_email" autocomplete="email" required></div>
+      <div class="full f-pro"><label for="pro-request" data-i18n="label_pro_request">Votre demande</label><textarea id="pro-request" rows="4" placeholder="Décrivez vos besoins…" data-i18n-placeholder="ph_pro_request"></textarea></div>
+      <button type="submit" data-ch="mail" class="btn-mail f-pro">
         <svg width="20" height="20"><use href="#i-gmail"/></svg>
         <span data-i18n="btn_send_mail">Envoyer la demande sur Gmail</span>
       </button>
@@ -701,7 +720,7 @@
           <span class="g"><svg width="22" height="22"><use href="#i-google"/></svg></span>
           <span>
             <span class="rb-top">5,0 <span class="stars" aria-hidden="true"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></span></span>
-            <span class="rb-sub" style="display:block">476 <span data-i18n="reviews_on_google">avis Google</span></span>
+            <span class="rb-sub" style="display:block">+500 <span data-i18n="reviews_on_google">avis Google</span></span>
           </span>
         </a>
         <div class="rev-arrows">
@@ -848,7 +867,7 @@ const translations = {
     booking_eyebrow:"Réservation rapide", booking_title:"Un message, une voiture prête.",
     booking_lead:"Remplissez vos dates et vos coordonnées : nous confirmons la disponibilité et le prix directement sur WhatsApp, en quelques minutes.",
     label_car:"Véhicule souhaité", label_name:"Nom complet", ph_name:"Votre nom", label_phone:"Téléphone (WhatsApp)",
-    label_start:"Date de départ", label_end:"Date de retour", btn_send:"Envoyer la demande sur WhatsApp", btn_send_mail:"Envoyer la demande sur Gmail", mail_subject:"Demande de réservation",
+    label_start:"Date de départ", label_end:"Date de retour", btn_send:"Envoyer la demande sur WhatsApp", btn_send_mail:"Envoyer la demande sur Gmail", btn_pro_quote:"Demander un devis professionnel", btn_back:"Retour à la réservation", pro_title:"Informations de l'entreprise", label_company:"Nom de l'entreprise", ph_company:"Nom de votre société", label_sector:"Secteur d'activité", ph_sector:"Ex. industrie, tourisme, transport…", label_qty:"Nombre de véhicules souhaités", ph_qty:"Nombre de véhicules", label_duration:"Durée souhaitée", dur_choose:"Choisir une durée", dur_month:"Mensuelle", dur_quarter:"Trimestrielle", dur_year:"Annuelle", label_pro_email:"Votre adresse e-mail professionnelle", ph_pro_email:"nom@entreprise.com", label_pro_request:"Votre demande", ph_pro_request:"Décrivez vos besoins…", mail_subject_pro:"Demande de location entreprise", mail_hello_pro:"Bonjour GATITO Car, nous souhaitons une offre de location pour notre entreprise.", mail_subject:"Demande de réservation",
     about_eyebrow:"Qui sommes-nous", about_title:"Une agence de quartier, avec les standards d'une grande enseigne.",
     about_p1:"Basée juste à côté de la plage à Tanger, GATITO Car loue des véhicules récents et bien entretenus pour la courte comme la longue durée.",
     about_p2:"Nous livrons et récupérons les voitures partout au Maroc — gares, aéroports, hôtels — et prenons en charge le remorquage et un véhicule de remplacement en cas de panne ou d'accident.",
@@ -876,7 +895,7 @@ const translations = {
     booking_eyebrow:"Quick booking", booking_title:"One message, a car ready to go.",
     booking_lead:"Fill in your dates and details — we confirm availability and price directly on WhatsApp, in minutes.",
     label_car:"Vehicle", label_name:"Full name", ph_name:"Your name", label_phone:"Phone (WhatsApp)",
-    label_start:"Pick-up date", label_end:"Drop-off date", btn_send:"Send request on WhatsApp", btn_send_mail:"Send request via Gmail", mail_subject:"Booking request",
+    label_start:"Pick-up date", label_end:"Drop-off date", btn_send:"Send request on WhatsApp", btn_send_mail:"Send request via Gmail", btn_pro_quote:"Request a business quote", btn_back:"Back to booking", pro_title:"Company information", label_company:"Company name", ph_company:"Your company name", label_sector:"Business sector", ph_sector:"E.g. industry, tourism, transport…", label_qty:"Number of vehicles needed", ph_qty:"Number of vehicles", label_duration:"Desired duration", dur_choose:"Choose a duration", dur_month:"Monthly", dur_quarter:"Quarterly", dur_year:"Yearly", label_pro_email:"Your business email address", ph_pro_email:"name@company.com", label_pro_request:"Your request", ph_pro_request:"Describe your needs…", mail_subject_pro:"Business rental request", mail_hello_pro:"Hello GATITO Car, we would like a rental offer for our company.", mail_subject:"Booking request",
     about_eyebrow:"About us", about_title:"A local agency, with the standards of a major brand.",
     about_p1:"Based right next to the beach in Tangier, GATITO Car rents recent, well-kept vehicles for short and long term stays.",
     about_p2:"We deliver and collect cars anywhere in Morocco — stations, airports, hotels — and cover towing and a replacement car in case of breakdown or accident.",
@@ -904,7 +923,7 @@ const translations = {
     booking_eyebrow:"Reserva rápida", booking_title:"Un mensaje, un coche listo.",
     booking_lead:"Indica tus fechas y datos: confirmamos la disponibilidad y el precio directamente por WhatsApp, en minutos.",
     label_car:"Vehículo deseado", label_name:"Nombre completo", ph_name:"Tu nombre", label_phone:"Teléfono (WhatsApp)",
-    label_start:"Fecha de recogida", label_end:"Fecha de devolución", btn_send:"Enviar solicitud por WhatsApp", btn_send_mail:"Enviar solicitud por Gmail", mail_subject:"Solicitud de reserva",
+    label_start:"Fecha de recogida", label_end:"Fecha de devolución", btn_send:"Enviar solicitud por WhatsApp", btn_send_mail:"Enviar solicitud por Gmail", btn_pro_quote:"Solicitar un presupuesto profesional", btn_back:"Volver a la reserva", pro_title:"Información de la empresa", label_company:"Nombre de la empresa", ph_company:"Nombre de su empresa", label_sector:"Sector de actividad", ph_sector:"Ej. industria, turismo, transporte…", label_qty:"Número de vehículos deseados", ph_qty:"Número de vehículos", label_duration:"Duración deseada", dur_choose:"Elija una duración", dur_month:"Mensual", dur_quarter:"Trimestral", dur_year:"Anual", label_pro_email:"Su correo electrónico profesional", ph_pro_email:"nombre@empresa.com", label_pro_request:"Su solicitud", ph_pro_request:"Describa sus necesidades…", mail_subject_pro:"Solicitud de alquiler para empresa", mail_hello_pro:"Hola GATITO Car, deseamos una oferta de alquiler para nuestra empresa.", mail_subject:"Solicitud de reserva",
     about_eyebrow:"Quiénes somos", about_title:"Una agencia de barrio, con los estándares de una gran marca.",
     about_p1:"Ubicada junto a la playa en Tánger, GATITO Car alquila vehículos recientes y bien mantenidos, para corta o larga duración.",
     about_p2:"Entregamos y recogemos coches en todo Marruecos — estaciones, aeropuertos, hoteles — e incluimos remolque y vehículo de sustitución en caso de avería o accidente.",
@@ -932,7 +951,7 @@ const translations = {
     booking_eyebrow:"حجز سريع", booking_title:"رسالة واحدة، وسيارة جاهزة.",
     booking_lead:"أدخل تواريخك وبياناتك: نؤكد لك التوفر والسعر مباشرة عبر واتساب، خلال دقائق.",
     label_car:"السيارة المطلوبة", label_name:"الاسم الكامل", ph_name:"اسمك", label_phone:"الهاتف (واتساب)",
-    label_start:"تاريخ الانطلاق", label_end:"تاريخ الإرجاع", btn_send:"إرسال الطلب عبر واتساب", btn_send_mail:"إرسال الطلب عبر Gmail", mail_subject:"طلب حجز",
+    label_start:"تاريخ الانطلاق", label_end:"تاريخ الإرجاع", btn_send:"إرسال الطلب عبر واتساب", btn_send_mail:"إرسال الطلب عبر Gmail", btn_pro_quote:"طلب عرض سعر للشركات", btn_back:"العودة إلى الحجز", pro_title:"معلومات الشركة", label_company:"اسم الشركة", ph_company:"اسم شركتك", label_sector:"قطاع النشاط", ph_sector:"مثال: صناعة، سياحة، نقل…", label_qty:"عدد السيارات المطلوبة", ph_qty:"عدد السيارات", label_duration:"المدة المطلوبة", dur_choose:"اختر المدة", dur_month:"شهرية", dur_quarter:"فصلية", dur_year:"سنوية", label_pro_email:"بريدك الإلكتروني المهني", ph_pro_email:"name@company.com", label_pro_request:"طلبك", ph_pro_request:"صف احتياجاتك…", mail_subject_pro:"طلب كراء للشركات", mail_hello_pro:"مرحباً GATITO Car، نرغب في الحصول على عرض كراء لشركتنا.", mail_subject:"طلب حجز",
     about_eyebrow:"من نحن", about_title:"وكالة محلية بمعايير علامة كبرى.",
     about_p1:"تقع وكالة غاتيتو كار بجانب الشاطئ في طنجة، وتؤجر سيارات حديثة وجيدة الصيانة للمدة القصيرة والطويلة.",
     about_p2:"نوصل ونستلم السيارات في جميع أنحاء المغرب — المحطات والمطارات والفنادق — ونتكفل بالسحب وسيارة بديلة في حال العطل أو الحادث.",
@@ -960,7 +979,7 @@ const translations = {
     booking_eyebrow:"Snel boeken", booking_title:"Eén bericht, een klaarstaande auto.",
     booking_lead:"Vul uw data en gegevens in: wij bevestigen beschikbaarheid en prijs rechtstreeks via WhatsApp, binnen enkele minuten.",
     label_car:"Gewenst voertuig", label_name:"Volledige naam", ph_name:"Uw naam", label_phone:"Telefoon (WhatsApp)",
-    label_start:"Ophaaldatum", label_end:"Inleverdatum", btn_send:"Verstuur aanvraag via WhatsApp", btn_send_mail:"Verstuur aanvraag via Gmail", mail_subject:"Reserveringsaanvraag",
+    label_start:"Ophaaldatum", label_end:"Inleverdatum", btn_send:"Verstuur aanvraag via WhatsApp", btn_send_mail:"Verstuur aanvraag via Gmail", btn_pro_quote:"Zakelijke offerte aanvragen", btn_back:"Terug naar reservering", pro_title:"Bedrijfsgegevens", label_company:"Bedrijfsnaam", ph_company:"Naam van uw bedrijf", label_sector:"Sector", ph_sector:"Bijv. industrie, toerisme, transport…", label_qty:"Gewenst aantal voertuigen", ph_qty:"Aantal voertuigen", label_duration:"Gewenste duur", dur_choose:"Kies een duur", dur_month:"Maandelijks", dur_quarter:"Per kwartaal", dur_year:"Jaarlijks", label_pro_email:"Uw zakelijk e-mailadres", ph_pro_email:"naam@bedrijf.com", label_pro_request:"Uw aanvraag", ph_pro_request:"Beschrijf uw behoeften…", mail_subject_pro:"Huuraanvraag voor bedrijf", mail_hello_pro:"Hallo GATITO Car, wij willen graag een huuraanbod voor ons bedrijf.", mail_subject:"Reserveringsaanvraag",
     about_eyebrow:"Over ons", about_title:"Een buurtbedrijf met de standaarden van een groot merk.",
     about_p1:"GATITO Car is gevestigd vlak bij het strand in Tanger en verhuurt recente, goed onderhouden voertuigen voor korte en lange termijn.",
     about_p2:"Wij leveren en halen auto's overal in Marokko op — stations, luchthavens, hotels — en zorgen voor takelen en een vervangwagen bij pech of ongeval.",
@@ -988,7 +1007,7 @@ const translations = {
     booking_eyebrow:"Reserva rápida", booking_title:"Uma mensagem, um carro pronto.",
     booking_lead:"Preencha as suas datas e dados: confirmamos a disponibilidade e o preço diretamente pelo WhatsApp, em minutos.",
     label_car:"Veículo pretendido", label_name:"Nome completo", ph_name:"O seu nome", label_phone:"Telefone (WhatsApp)",
-    label_start:"Data de levantamento", label_end:"Data de devolução", btn_send:"Enviar pedido pelo WhatsApp", btn_send_mail:"Enviar pedido pelo Gmail", mail_subject:"Pedido de reserva",
+    label_start:"Data de levantamento", label_end:"Data de devolução", btn_send:"Enviar pedido pelo WhatsApp", btn_send_mail:"Enviar pedido pelo Gmail", btn_pro_quote:"Pedir um orçamento profissional", btn_back:"Voltar à reserva", pro_title:"Informações da empresa", label_company:"Nome da empresa", ph_company:"Nome da sua empresa", label_sector:"Setor de atividade", ph_sector:"Ex. indústria, turismo, transporte…", label_qty:"Número de veículos pretendidos", ph_qty:"Número de veículos", label_duration:"Duração pretendida", dur_choose:"Escolha uma duração", dur_month:"Mensal", dur_quarter:"Trimestral", dur_year:"Anual", label_pro_email:"O seu e-mail profissional", ph_pro_email:"nome@empresa.com", label_pro_request:"O seu pedido", ph_pro_request:"Descreva as suas necessidades…", mail_subject_pro:"Pedido de aluguer para empresa", mail_hello_pro:"Olá GATITO Car, gostaríamos de uma proposta de aluguer para a nossa empresa.", mail_subject:"Pedido de reserva",
     about_eyebrow:"Quem somos", about_title:"Uma agência de bairro, com os padrões de uma grande marca.",
     about_p1:"Situada mesmo ao lado da praia em Tânger, a GATITO Car aluga veículos recentes e bem cuidados para curta e longa duração.",
     about_p2:"Entregamos e recolhemos carros em todo o Marrocos — estações, aeroportos, hotéis — e incluímos reboque e carro de substituição em caso de avaria ou acidente.",
@@ -1016,7 +1035,7 @@ const translations = {
     booking_eyebrow:"Schnellbuchung", booking_title:"Eine Nachricht, ein bereites Auto.",
     booking_lead:"Geben Sie Ihre Daten ein: Wir bestätigen Verfügbarkeit und Preis direkt über WhatsApp, in wenigen Minuten.",
     label_car:"Gewünschtes Fahrzeug", label_name:"Vollständiger Name", ph_name:"Ihr Name", label_phone:"Telefon (WhatsApp)",
-    label_start:"Abholdatum", label_end:"Rückgabedatum", btn_send:"Anfrage über WhatsApp senden", btn_send_mail:"Anfrage über Gmail senden", mail_subject:"Reservierungsanfrage",
+    label_start:"Abholdatum", label_end:"Rückgabedatum", btn_send:"Anfrage über WhatsApp senden", btn_send_mail:"Anfrage über Gmail senden", btn_pro_quote:"Geschäftsangebot anfordern", btn_back:"Zurück zur Buchung", pro_title:"Unternehmensdaten", label_company:"Firmenname", ph_company:"Name Ihres Unternehmens", label_sector:"Branche", ph_sector:"Z. B. Industrie, Tourismus, Transport…", label_qty:"Gewünschte Anzahl Fahrzeuge", ph_qty:"Anzahl Fahrzeuge", label_duration:"Gewünschte Dauer", dur_choose:"Dauer wählen", dur_month:"Monatlich", dur_quarter:"Vierteljährlich", dur_year:"Jährlich", label_pro_email:"Ihre geschäftliche E-Mail-Adresse", ph_pro_email:"name@firma.com", label_pro_request:"Ihre Anfrage", ph_pro_request:"Beschreiben Sie Ihren Bedarf…", mail_subject_pro:"Mietanfrage für Unternehmen", mail_hello_pro:"Hallo GATITO Car, wir möchten ein Mietangebot für unser Unternehmen.", mail_subject:"Reservierungsanfrage",
     about_eyebrow:"Über uns", about_title:"Eine lokale Agentur mit den Standards einer großen Marke.",
     about_p1:"GATITO Car liegt direkt am Strand von Tanger und vermietet moderne, gepflegte Fahrzeuge für Kurz- und Langzeitmiete.",
     about_p2:"Wir liefern und holen Autos überall in Marokko ab — Bahnhöfe, Flughäfen, Hotels — und übernehmen Abschleppung sowie ein Ersatzfahrzeug bei Panne oder Unfall.",
@@ -1252,8 +1271,42 @@ function locText(k){
   const v = $('bk-'+k).value;
   return v === 'loc_other' ? $('bk-'+k+'-other').value.trim() : t(v);
 }
+let bookMode = 'perso';
+function setBookMode(mode, init){
+  bookMode = mode;
+  const f = $('bkForm');
+  f.classList.toggle('is-pro', mode === 'pro');
+  [...f.elements].forEach(el=>{
+    const isPro = !!el.closest('.f-pro') || el.classList.contains('f-pro');
+    if(el.id && el.id.endsWith('-other') && el.hidden && !isPro){ el.disabled = (mode === 'pro'); return; }
+    el.disabled = (mode === 'pro') ? !isPro : isPro;
+  });
+  if(init) return;
+  if(mode === 'pro') setTimeout(()=>$('pro-company').focus({preventScroll:true}), 50);
+  f.scrollIntoView({behavior:'smooth', block:'start'});
+}
+function sendProRequest(){
+  const company = $('pro-company').value.trim(), sector = $('pro-sector').value.trim();
+  const qty = $('pro-qty').value.trim(), dur = $('pro-duration');
+  const email = $('pro-email').value.trim(), req = $('pro-request').value.trim();
+  let msg = `${t('mail_hello_pro')}\n\n` +
+    `${t('label_company')} : ${company}\n` +
+    (sector ? `${t('label_sector')} : ${sector}\n` : '') +
+    `${t('label_qty')} : ${qty}\n` +
+    `${t('label_duration')} : ${dur.selectedOptions[0].textContent}\n` +
+    `${t('label_pro_email')} : ${email}` +
+    (req ? `\n\n${t('label_pro_request')} :\n${req}` : '');
+  const subject = `${t('mail_subject_pro')} — ${company}`;
+  if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){
+    window.location.href = 'mailto:gatitocar.ste@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(msg);
+  } else {
+    window.open('https://mail.google.com/mail/?view=cm&fs=1&to=gatitocar.ste@gmail.com&su=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(msg), '_blank');
+  }
+  return false;
+}
 function sendBooking(ev){
   ev.preventDefault();
+  if(bookMode === 'pro') return sendProRequest();
   const c = carById(currentCarId);
   const name = $('bk-name').value.trim();
   const start = $('bk-start').value, end = $('bk-end').value;
@@ -1271,17 +1324,6 @@ function sendBooking(ev){
   if(flight) msg += `\n${t('label_flight')} : ${flight}`;
   if($('bk-seat').checked) msg += `\n${t('label_seat')} : ${t('wa_yes')}`;
   if(notes) msg += `\n${t('label_notes')} : ${notes}`;
-  const ch = (ev.submitter && ev.submitter.dataset.ch) || 'wa';
-  if(ch === 'mail'){
-    const subject = `${t('mail_subject')} — ${c.brand} ${c.model} — ${name}`;
-    const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-    if(mobile){
-      window.location.href = 'mailto:gatitocar.ste@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(msg);
-    } else {
-      window.open('https://mail.google.com/mail/?view=cm&fs=1&to=gatitocar.ste@gmail.com&su=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(msg), '_blank');
-    }
-    return false;
-  }
   window.open('https://wa.me/212665444745?text=' + encodeURIComponent(msg), '_blank');
   return false;
 }
@@ -1309,6 +1351,7 @@ function sendBooking(ev){
     });
   }
   window.addEventListener('scroll', onScroll, {passive:true});
+  if(typeof setBookMode === 'function') setBookMode('perso', true);
   onScroll();
 
   /* ---------- Lien actif dans la navigation ---------- */
