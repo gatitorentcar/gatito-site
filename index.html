@@ -38,6 +38,17 @@
   "areaServed": "MA"
 }
 </script>
+<!-- Google tag (Google Ads) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18602858460"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','AW-18602858460');
+/* Conversions Google Ads */
+function trackWA(){try{gtag('event','conversion',{'send_to':'AW-18602858460/Q9eFCIf3t8IdENyvxKZF','value':1.0,'currency':'MAD'});}catch(e){}}
+var PRO_LABEL='REMPLACER_PAR_LABEL_B2B'; /* à remplir après création de la conversion « Demande de devis » */
+function trackPro(){try{if(PRO_LABEL.indexOf('REMPLACER')<0)gtag('event','conversion',{'send_to':'AW-18602858460/'+PRO_LABEL,'value':1.0,'currency':'MAD'});}catch(e){}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"],a[href*="api.whatsapp.com"]');if(a)trackWA();});
+</script>
 <script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1310,6 +1321,7 @@ function sendProRequest(){
     `${t('label_pro_email')} : ${email}` +
     (req ? `\n\n${t('label_pro_request')} :\n${req}` : '');
   const subject = `${t('mail_subject_pro')} — ${company}`;
+  trackPro();
   if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){
     window.location.href = 'mailto:gatitocar.ste@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(msg);
   } else {
@@ -1337,6 +1349,7 @@ function sendBooking(ev){
   if(flight) msg += `\n${t('label_flight')} : ${flight}`;
   if($('bk-seat').checked) msg += `\n${t('label_seat')} : ${t('wa_yes')}`;
   if(notes) msg += `\n${t('label_notes')} : ${notes}`;
+  trackWA();
   window.open('https://wa.me/212665444745?text=' + encodeURIComponent(msg), '_blank');
   return false;
 }
