@@ -1,6 +1,20 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+<!-- Google tag (gtag.js) - Google Ads AW-18602858460 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18602858460"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18602858460');
+  /* Conversion "Contact lead whatsapp" */
+  function gatitoTrackWhatsApp(){
+    if (typeof gtag === 'function') {
+      gtag('event', 'conversion', {'send_to': 'AW-18602858460/Q9eFCIf3t8IdENyvxKZF'});
+    }
+  }
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GATITO Car Rental — Location de voitures à Tanger</title>
@@ -1337,6 +1351,7 @@ function sendBooking(ev){
   if(flight) msg += `\n${t('label_flight')} : ${flight}`;
   if($('bk-seat').checked) msg += `\n${t('label_seat')} : ${t('wa_yes')}`;
   if(notes) msg += `\n${t('label_notes')} : ${notes}`;
+  gatitoTrackWhatsApp();
   window.open('https://wa.me/212665444745?text=' + encodeURIComponent(msg), '_blank');
   return false;
 }
@@ -1579,5 +1594,12 @@ function sendBooking(ev){
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8241929810694bf69879f5f35a7fe933"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+/* Conversion Google Ads : clic sur un lien WhatsApp (boutons, contact, footer) */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"], a[href^="whatsapp:"]');
+  if (a) gatitoTrackWhatsApp();
+});
+</script>
 </body>
 </html>
