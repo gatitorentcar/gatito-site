@@ -1,20 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<!-- Google tag (gtag.js) - Google Ads AW-18602858460 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18602858460"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'AW-18602858460');
-  /* Conversion "Contact lead whatsapp" */
-  function gatitoTrackWhatsApp(){
-    if (typeof gtag === 'function') {
-      gtag('event', 'conversion', {'send_to': 'AW-18602858460/Q9eFCIf3t8IdENyvxKZF'});
-    }
-  }
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GATITO Car Rental — Location de voitures à Tanger</title>
@@ -36,7 +22,13 @@
   "@type": "AutoRental",
   "name": "GATITO Car",
   "description": "Location de voitures courte et longue durée à Tanger. Livraison aéroport, gare et hôtel.",
-  "telephone": "+212665444745",
+  "legalName": "GATITO s.a.r.l",
+  "taxID": "60235363",
+  "identifier": [
+    {"@type": "PropertyValue", "propertyID": "ICE", "value": "003452541000042"},
+    {"@type": "PropertyValue", "propertyID": "RC", "value": "146747"}
+  ],
+  "telephone": ["+212665444745", "+212634309902", "+212531156833"],
   "email": "gatitocar.ste@gmail.com",
   "address": {
     "@type": "PostalAddress",
@@ -418,6 +410,12 @@
   .foot-row a{text-decoration:none;transition:color .2s;}
   .foot-row a:hover{color:#fff;}
   .foot-links{display:flex;gap:22px;flex-wrap:wrap;}
+  .foot-legal{padding:24px 0;border-bottom:1px solid rgba(255,255,255,.1);display:grid;gap:12px;}
+  .foot-legal-name{margin:0;color:#fff;font-weight:700;font-size:14px;letter-spacing:.04em;}
+  .foot-legal-ids{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .foot-legal-ids li{font-size:12.5px;padding:5px 11px;border:1px solid rgba(255,255,255,.14);border-radius:999px;font-variant-numeric:tabular-nums;direction:ltr;}
+  .foot-legal-ids span{color:#fff;font-weight:700;margin-right:6px;}
+  .foot-legal-addr{margin:0;font-size:13px;}
 
   /* Floating WhatsApp */
   .fab-wa{position:fixed;right:20px;bottom:20px;z-index:45;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px -8px rgba(37,211,102,.6), 0 4px 10px rgba(0,0,0,.12);transition:transform .3s var(--ease), opacity .3s;opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;}
@@ -435,6 +433,9 @@
   @keyframes popIn{from{opacity:0;transform:translateY(12px) scale(.98);}}
   .cgv-box h2{font-size:24px;margin:0 0 4px;padding-right:44px;}
   .cgv-box .cgv-sub{color:var(--muted);font-size:13.5px;margin:0 0 28px;}
+  .cgv-id{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 24px;font-size:13px;line-height:1.6;color:#3A4352;}
+  .cgv-id p{margin:0;}
+  .cgv-id .cgv-id-name{font-weight:700;color:var(--ink);font-size:14px;margin-bottom:4px;}
   .cgv-box .cgv-intro{font-size:14.5px;line-height:1.7;color:#3A4352;margin:0 0 24px;padding-bottom:20px;border-bottom:1px solid var(--line);}
   .cgv-box .art{margin-bottom:20px;font-size:14.5px;line-height:1.7;color:#3A4352;}
   .cgv-box .art{padding-bottom:20px;border-bottom:1px solid var(--line);}
@@ -838,16 +839,28 @@
         <p class="foot-title" data-i18n="nav_contact">Contact</p>
         <ul class="foot-list">
           <li><a href="tel:+212665444745">+212 665 444 745</a></li>
+          <li><a href="tel:+212634309902">+212 634 309 902</a></li>
+          <li><a href="tel:+212531156833">+212 531 156 833</a></li>
           <li><a href="mailto:gatitocar.ste@gmail.com">gatitocar.ste@gmail.com</a></li>
           <li><a href="https://www.instagram.com/gatito_rentcar/" target="_blank" rel="noopener">@gatito_rentcar</a></li>
         </ul>
       </div>
     </div>
+    <div class="foot-legal">
+      <p class="foot-legal-name">GATITO s.a.r.l</p>
+      <ul class="foot-legal-ids">
+        <li><span>RC</span>146747</li>
+        <li><span>Patente</span>50805551</li>
+        <li><span>IF</span>60235363</li>
+        <li><span>CNSS</span>5348517</li>
+        <li><span>ICE</span>003452541000042</li>
+      </ul>
+      <p class="foot-legal-addr"><span data-i18n="footer_seat">Siège social</span> : Rim 14 RDC Bloc 3 Madchar Sania, Tanger 90000, Maroc</p>
+    </div>
     <div class="foot-row">
       <span data-i18n="footer_rights">© 2026 GATITO Car. Tous droits réservés.</span>
       <div class="foot-links">
         <a href="#" onclick="document.getElementById('cgvOverlay').classList.add('open');return false;" data-i18n="footer_cgv">Conditions générales</a>
-        <a href="https://wa.me/212665444745" target="_blank" rel="noopener" data-i18n="footer_whatsapp">Écrire sur WhatsApp</a>
       </div>
     </div>
   </div>
@@ -861,8 +874,14 @@
     <button class="cgv-close" onclick="document.getElementById('cgvOverlay').classList.remove('open')" aria-label="Fermer">✕</button>
     <h2 id="cgvTitle">Conditions Générales de Location</h2>
     <p class="cgv-sub">GATITO Car — Tanger</p>
+    <div class="cgv-id">
+      <p class="cgv-id-name">GATITO s.a.r.l</p>
+      <p>RC 146747 · Patente 50805551 · IF 60235363 · CNSS 5348517 · ICE 003452541000042</p>
+      <p>Siège social : Rim 14 RDC Bloc 3 Madchar Sania, Tanger 90000, Maroc</p>
+      <p>Tél. : +212 531 156 833 · +212 665 444 745 · +212 634 309 902 · Email : gatitocar.ste@gmail.com</p>
+    </div>
     <p class="cgv-intro">Les présentes Conditions Générales de Location définissent les modalités applicables à la location des véhicules proposés par GATITO. Elles précisent les droits et obligations de GATITO et du locataire, depuis la prise en charge du véhicule jusqu'à sa restitution.</p>
-    <div class="art"><b>Article 1 — Parties au contrat</b><p>Le contrat de location est conclu entre :</p><ul><li><strong>Première partie :</strong> GATITO ;</li><li><strong>Deuxième partie :</strong> toute personne physique ou morale effectuant une location, ci-après désignée « le Locataire ».</li></ul><p>La location porte sur le véhicule identifié dans le contrat signé entre les parties.</p><p>La signature du contrat de location vaut acceptation des présentes Conditions Générales de Location.</p></div>
+    <div class="art"><b>Article 1 — Parties au contrat</b><p>Le contrat de location est conclu entre :</p><ul><li><strong>Première partie :</strong> la société GATITO s.a.r.l, immatriculée au Registre du Commerce de Tanger sous le n° 146747, ICE 003452541000042, dont le siège social est situé Rim 14 RDC Bloc 3 Madchar Sania, Tanger 90000, ci-après désignée « GATITO » ;</li><li><strong>Deuxième partie :</strong> toute personne physique ou morale effectuant une location, ci-après désignée « le Locataire ».</li></ul><p>La location porte sur le véhicule identifié dans le contrat signé entre les parties.</p><p>La signature du contrat de location vaut acceptation des présentes Conditions Générales de Location.</p></div>
     <div class="art"><b>Article 2 — Conditions de location et documents requis</b><p>Pour louer un véhicule, le Locataire doit fournir :</p><ul><li>une carte nationale d'identité ou un passeport en cours de validité ;</li><li>un permis de conduire valide depuis au moins un an.</li></ul><p>Seuls les conducteurs expressément désignés et autorisés dans le contrat de location sont habilités à conduire le véhicule.</p><p>Pour les personnes morales, les documents d'identification de la société ainsi que ceux du conducteur autorisé peuvent être demandés.</p></div>
     <div class="art"><b>Article 3 — Réservation, tarifs et paiement</b><p>Les tarifs de location peuvent varier selon la saison, la durée de la location et la disponibilité des véhicules.</p><p>Le paiement peut être effectué en espèces, par chèque, virement bancaire ou carte bancaire.</p><p>Une caution est exigée au moment de la remise du véhicule, payable en espèces ou par Terminal de Paiement Électronique (TPE). La caution ne peut en aucun cas être utilisée pour le règlement de la location en cours ni pour celui d’une éventuelle prolongation.</p><p>Toute prolongation de la durée de location devra faire l’objet d’un paiement distinct. La caution sera restituée à la fin de la location, sous réserve de la restitution du véhicule sans dommages ni manquements.</p><p>La caution ne constitue pas un plafond de responsabilité du Locataire.</p><p>Lorsque certaines vérifications ne peuvent être effectuées immédiatement, notamment en cas de contravention, de péage, de dommage nécessitant une expertise ou de frais dont le montant n’est pas encore connu, GATITO pourra retenir temporairement la somme correspondant aux frais concernés, sous réserve d’en justifier le montant.</p></div>
     <div class="art"><b>Article 4 — Livraison et restitution du véhicule</b><p>Le Locataire reconnaît avoir reçu le véhicule en bon état général et en état de fonctionnement conforme à son usage normal, avec tous ses accessoires et documents. Il s’engage à restituer le véhicule dans un état identique, avec ses accessoires et documents, au lieu et à la date précisée au recto du contrat.</p><p>Si la restitution ne peut être effectuée en présence d’un représentant agréé de GATITO, la location prendra fin uniquement lorsque ce dernier, ou toute personne habilitée, aura constaté la reprise effective du véhicule.</p><p>Toute prise en charge ou restitution du véhicule en dehors des heures habituelles de travail, soit de 7h00 à 22h00, entraîne des frais supplémentaires de 200 MAD. Après minuit, ces frais peuvent être majorés.</p></div>
@@ -911,7 +930,7 @@ const translations = {
     rev4:"La meilleure expérience de location que j'ai eue : réservation fluide, personnel prévenant, voiture impeccable, retour sans frais cachés.", rev4_src:"Avis client Google", rev4_ctx:"Client international",
     contact_eyebrow:"Nous trouver", contact_title:"Passez à l'agence.",
     label_address:"Adresse", label_phone2:"Téléphone", label_email:"Email", label_instagram:"Instagram",
-    footer_rights:"© 2026 GATITO Car. Tous droits réservés.", footer_whatsapp:"Écrire sur WhatsApp", footer_cgv:"Conditions générales"
+    footer_rights:"© 2026 GATITO Car. Tous droits réservés.", footer_whatsapp:"Écrire sur WhatsApp", footer_seat:"Siège social", footer_cgv:"Conditions générales"
   },
   en: {
     nav_fleet:"Our fleet", nav_about:"About us", nav_reviews:"Reviews", nav_contact:"Contact", nav_call:"Call the agency",
@@ -939,7 +958,7 @@ const translations = {
     rev4:"The best rental experience I've had: smooth booking, thoughtful staff, spotless car, and no hidden fees on return.", rev4_src:"Google customer review", rev4_ctx:"International customer",
     contact_eyebrow:"Find us", contact_title:"Come by the agency.",
     label_address:"Address", label_phone2:"Phone", label_email:"Email", label_instagram:"Instagram",
-    footer_rights:"© 2026 GATITO Car. All rights reserved.", footer_whatsapp:"Message us on WhatsApp", footer_cgv:"Terms & conditions"
+    footer_rights:"© 2026 GATITO Car. All rights reserved.", footer_whatsapp:"Message us on WhatsApp", footer_seat:"Registered office", footer_cgv:"Terms & conditions"
   },
   es: {
     nav_fleet:"Nuestra flota", nav_about:"Sobre nosotros", nav_reviews:"Opiniones", nav_contact:"Contacto", nav_call:"Llamar a la agencia",
@@ -967,7 +986,7 @@ const translations = {
     rev4:"La mejor experiencia de alquiler que he tenido: reserva sencilla, personal atento, coche impecable y sin cargos ocultos.", rev4_src:"Reseña de cliente en Google", rev4_ctx:"Cliente internacional",
     contact_eyebrow:"Encuéntranos", contact_title:"Visita la agencia.",
     label_address:"Dirección", label_phone2:"Teléfono", label_email:"Correo", label_instagram:"Instagram",
-    footer_rights:"© 2026 GATITO Car. Todos los derechos reservados.", footer_whatsapp:"Escríbenos por WhatsApp", footer_cgv:"Condiciones generales"
+    footer_rights:"© 2026 GATITO Car. Todos los derechos reservados.", footer_whatsapp:"Escríbenos por WhatsApp", footer_seat:"Domicilio social", footer_cgv:"Condiciones generales"
   },
   ar: {
     nav_fleet:"أسطولنا", nav_about:"من نحن", nav_reviews:"التقييمات", nav_contact:"اتصل بنا", nav_call:"اتصل بالوكالة",
@@ -995,7 +1014,7 @@ const translations = {
     rev4:"أفضل تجربة إيجار مررت بها: حجز سلس، طاقم متعاون، سيارة نظيفة، وبدون أي رسوم خفية عند الإرجاع.", rev4_src:"تقييم عميل على جوجل", rev4_ctx:"عميل دولي",
     contact_eyebrow:"تجدنا هنا", contact_title:"تفضل بزيارة الوكالة.",
     label_address:"العنوان", label_phone2:"الهاتف", label_email:"البريد الإلكتروني", label_instagram:"إنستغرام",
-    footer_rights:"© 2026 غاتيتو كار. جميع الحقوق محفوظة.", footer_whatsapp:"راسلنا عبر واتساب", footer_cgv:"الشروط والأحكام"
+    footer_rights:"© 2026 غاتيتو كار. جميع الحقوق محفوظة.", footer_whatsapp:"راسلنا عبر واتساب", footer_seat:"المقر الاجتماعي", footer_cgv:"الشروط والأحكام"
   },
   nl: {
     nav_fleet:"Ons wagenpark", nav_about:"Over ons", nav_reviews:"Reviews", nav_contact:"Contact", nav_call:"Bel het kantoor",
@@ -1023,7 +1042,7 @@ const translations = {
     rev4:"De beste huurervaring die ik ooit had: soepele boeking, attent personeel, brandschone auto en geen verborgen kosten.", rev4_src:"Google-klantreview", rev4_ctx:"Internationale klant",
     contact_eyebrow:"Vind ons", contact_title:"Kom langs bij het kantoor.",
     label_address:"Adres", label_phone2:"Telefoon", label_email:"E-mail", label_instagram:"Instagram",
-    footer_rights:"© 2026 GATITO Car. Alle rechten voorbehouden.", footer_whatsapp:"Stuur ons een WhatsApp-bericht", footer_cgv:"Algemene voorwaarden"
+    footer_rights:"© 2026 GATITO Car. Alle rechten voorbehouden.", footer_whatsapp:"Stuur ons een WhatsApp-bericht", footer_seat:"Maatschappelijke zetel", footer_cgv:"Algemene voorwaarden"
   },
   pt: {
     nav_fleet:"Nossa frota", nav_about:"Sobre nós", nav_reviews:"Avaliações", nav_contact:"Contacto", nav_call:"Ligar para a agência",
@@ -1051,7 +1070,7 @@ const translations = {
     rev4:"A melhor experiência de aluguer que já tive: reserva simples, equipa atenciosa, carro impecável, sem taxas ocultas na devolução.", rev4_src:"Avaliação de cliente no Google", rev4_ctx:"Cliente internacional",
     contact_eyebrow:"Onde estamos", contact_title:"Venha até à agência.",
     label_address:"Morada", label_phone2:"Telefone", label_email:"Email", label_instagram:"Instagram",
-    footer_rights:"© 2026 GATITO Car. Todos os direitos reservados.", footer_whatsapp:"Escreva-nos no WhatsApp", footer_cgv:"Condições gerais"
+    footer_rights:"© 2026 GATITO Car. Todos os direitos reservados.", footer_whatsapp:"Escreva-nos no WhatsApp", footer_seat:"Sede social", footer_cgv:"Condições gerais"
   },
   de: {
     nav_fleet:"Unsere Flotte", nav_about:"Über uns", nav_reviews:"Bewertungen", nav_contact:"Kontakt", nav_call:"Agentur anrufen",
@@ -1079,7 +1098,7 @@ const translations = {
     rev4:"Die beste Mieterfahrung, die ich je hatte: reibungslose Buchung, aufmerksames Personal, makelloses Auto, keine versteckten Kosten bei Rückgabe.", rev4_src:"Google-Kundenbewertung", rev4_ctx:"Internationaler Kunde",
     contact_eyebrow:"So finden Sie uns", contact_title:"Besuchen Sie unsere Agentur.",
     label_address:"Adresse", label_phone2:"Telefon", label_email:"E-Mail", label_instagram:"Instagram",
-    footer_rights:"© 2026 GATITO Car. Alle Rechte vorbehalten.", footer_whatsapp:"Schreiben Sie uns auf WhatsApp", footer_cgv:"Allgemeine Geschäftsbedingungen"
+    footer_rights:"© 2026 GATITO Car. Alle Rechte vorbehalten.", footer_whatsapp:"Schreiben Sie uns auf WhatsApp", footer_seat:"Firmensitz", footer_cgv:"Allgemeine Geschäftsbedingungen"
   }
 };
 
@@ -1351,7 +1370,6 @@ function sendBooking(ev){
   if(flight) msg += `\n${t('label_flight')} : ${flight}`;
   if($('bk-seat').checked) msg += `\n${t('label_seat')} : ${t('wa_yes')}`;
   if(notes) msg += `\n${t('label_notes')} : ${notes}`;
-  gatitoTrackWhatsApp();
   window.open('https://wa.me/212665444745?text=' + encodeURIComponent(msg), '_blank');
   return false;
 }
@@ -1594,12 +1612,5 @@ function sendBooking(ev){
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8241929810694bf69879f5f35a7fe933"}'></script><!-- End Cloudflare Web Analytics -->
-<script>
-/* Conversion Google Ads : clic sur un lien WhatsApp (boutons, contact, footer) */
-document.addEventListener('click', function (e) {
-  var a = e.target.closest && e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"], a[href^="whatsapp:"]');
-  if (a) gatitoTrackWhatsApp();
-});
-</script>
 </body>
 </html>
