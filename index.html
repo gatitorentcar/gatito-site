@@ -469,6 +469,20 @@
     .js .reveal{opacity:1;transform:none;}
   }
 </style>
+<!-- Google tag (gtag.js) - Google Ads AW-18602858460 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18602858460"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18602858460');
+  /* Conversion "Contact lead whatsapp" */
+  function gatitoTrackWhatsApp(){
+    if (typeof gtag === 'function') {
+      gtag('event', 'conversion', {'send_to': 'AW-18602858460/Q9eFCIf3t8IdENyvxKZF'});
+    }
+  }
+</script>
 </head>
 <body>
 
@@ -551,7 +565,7 @@
     <button type="button" class="m-lang" data-value="ar" onclick="selectLang('ar')">العربية</button>
   </div>
   <div class="m-ctas">
-    <a class="btn btn-primary" href="https://wa.me/212665444745" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#i-wa"/></svg><span data-i18n="cta_whatsapp">Réserver sur WhatsApp</span></a>
+    <a class="btn btn-primary" href="https://wa.me/212665444745" onclick="gatitoTrackWhatsApp()" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#i-wa"/></svg><span data-i18n="cta_whatsapp">Réserver sur WhatsApp</span></a>
     <a class="btn btn-ghost" href="tel:+212665444745"><svg width="16" height="16"><use href="#i-phone"/></svg><span data-i18n="nav_call">Appeler l'agence</span></a>
   </div>
 </div>
@@ -572,7 +586,7 @@
         </div>
         <div class="hero-side">
           <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" href="https://wa.me/212665444745" target="_blank" rel="noopener">
+            <a class="btn btn-primary btn-lg" href="https://wa.me/212665444745" onclick="gatitoTrackWhatsApp()" target="_blank" rel="noopener">
               <svg width="18" height="18"><use href="#i-wa"/></svg>
               <span data-i18n="cta_whatsapp">Réserver sur WhatsApp</span>
             </a>
@@ -817,7 +831,7 @@
       </div>
       <div class="c-row">
         <div class="ic"><svg width="18" height="18"><use href="#i-phone"/></svg></div>
-        <div><h3 data-i18n="label_phone2">Téléphone</h3><a href="tel:+212665444745">+212 665 444 745</a><br><a href="https://wa.me/32484070457" target="_blank" rel="noopener">+32 484 07 04 57 (WhatsApp)</a></div>
+        <div><h3 data-i18n="label_phone2">Téléphone</h3><a href="tel:+212665444745">+212 665 444 745</a><br><a href="https://wa.me/32484070457" onclick="gatitoTrackWhatsApp()" target="_blank" rel="noopener">+32 484 07 04 57 (WhatsApp)</a></div>
       </div>
       <div class="c-row">
         <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></div>
@@ -855,7 +869,7 @@
         <p class="foot-title" data-i18n="nav_contact">Contact</p>
         <ul class="foot-list foot-contact">
           <li><svg aria-hidden="true"><use href="#i-tel"/></svg><a href="tel:+212665444745">+212 665 444 745</a></li>
-          <li><svg aria-hidden="true"><use href="#i-wa"/></svg><a href="https://wa.me/32484070457" target="_blank" rel="noopener">+32 484 070 457 (WhatsApp)</a></li>
+          <li><svg aria-hidden="true"><use href="#i-wa"/></svg><a href="https://wa.me/32484070457" onclick="gatitoTrackWhatsApp()" target="_blank" rel="noopener">+32 484 070 457 (WhatsApp)</a></li>
           <li><svg aria-hidden="true"><use href="#i-landline"/></svg><a href="tel:+212531156833">+212 531 156 833</a></li>
           <li><svg aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:gatitocar.ste@gmail.com">gatitocar.ste@gmail.com</a></li>
           <li><svg aria-hidden="true"><use href="#i-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Rim+14+RDC+Bloc+3+Madchar+Sania+Tanger+90000" target="_blank" rel="noopener">Rim 14 RDC Bloc 3 Madchar Sania, Tanger 90000, Maroc</a></li>
@@ -886,7 +900,7 @@
 </footer>
 
 <a class="fab-wa fab-mail" id="fabMail" href="mailto:gatitocar.ste@gmail.com" aria-label="Gmail"><svg width="30" height="30"><use href="#i-gmail"/></svg></a>
-<a class="fab-wa" id="fabWa" href="https://wa.me/212665444745" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="28" height="28"><use href="#i-wa"/></svg></a>
+<a class="fab-wa" id="fabWa" href="https://wa.me/212665444745" onclick="gatitoTrackWhatsApp()" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="28" height="28"><use href="#i-wa"/></svg></a>
 
 <div id="cgvOverlay" role="dialog" aria-modal="true" aria-labelledby="cgvTitle" onclick="if(event.target===this)this.classList.remove('open')">
   <div class="cgv-box">
@@ -1379,6 +1393,7 @@ function sendBooking(ev){
   if(flight) msg += `\n${t('label_flight')} : ${flight}`;
   if($('bk-seat').checked) msg += `\n${t('label_seat')} : ${t('wa_yes')}`;
   if(notes) msg += `\n${t('label_notes')} : ${notes}`;
+  gatitoTrackWhatsApp();
   window.open('https://wa.me/212665444745?text=' + encodeURIComponent(msg), '_blank');
   return false;
 }
