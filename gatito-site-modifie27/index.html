@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GATITO Car Rental — Location de voitures à Tanger</title>
+<meta name="description" content="Location de voitures courte et longue durée à Tanger. 14 modèles : Peugeot 208, Renault Clio V, Dacia Sandero, VW Golf 8, Kia Sportage, Hyundai Tucson… Livraison aéroport, gare et hôtel.">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#0E1A2B">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="GATITO Car Rental">
+<meta property="og:title" content="GATITO Car Rental — Location de voitures à Tanger">
+<meta property="og:description" content="Location de voitures courte et longue durée à Tanger. Livraison aéroport, gare et hôtel, assistance 24h/24.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRental",
+  "name": "GATITO Car",
+  "description": "Location de voitures courte et longue durée à Tanger. Livraison aéroport, gare et hôtel.",
+  "legalName": "GATITO s.a.r.l",
+  "identifier": [
+    {"@type": "PropertyValue", "propertyID": "ICE", "value": "003452541000042"},
+    {"@type": "PropertyValue", "propertyID": "RC", "value": "146747"}
+  ],
+  "telephone": ["+212665444745", "+32484070457", "+212531156833"],
+  "email": "gatitocar.ste@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Q66R+M76, Av. Plage Oualidia",
+    "addressLocality": "Tanger",
+    "postalCode": "90000",
+    "addressCountry": "MA"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 35.7614606, "longitude": -5.7594375 },
+  "hasMap": "https://www.google.com/maps/place/GATITO+Car/@35.7614606,-5.7594375,17z",
+  "sameAs": ["https://www.instagram.com/gatito_rentcar/"],
+  "openingHours": "Mo-Su 00:00-23:59",
+  "areaServed": "MA"
+}
+</script>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" as="image" href="images/hero-800.webp" imagesrcset="images/hero-800.webp 800w, images/hero-1200.webp 1200w, images/hero-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Polices chargées sans bloquer l'affichage -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"></noscript>
+<style>
+  /* =========================================================
+     GATITO Car — Design system
+     ========================================================= */
+  :root{
+    --bg:#F7F6F2;          /* ivoire */
+    --bg-2:#EFEDE6;
+    --surface:#FFFFFF;
+    --ink:#0E1A2B;         /* bleu nuit */
+    --ink-2:#1A2A40;
+    --text:#1C2433;
+    --muted:#5D6677;
+    --line:#E5E2DA;
+    --accent:#D0532F;      /* cuivre */
+    --accent-deep:#AD3F1F;
+    --accent-soft:#FBEBE4;
+    --gold:#F2B01E;
+    --wa:#25D366;
+    --radius-sm:10px; --radius:16px; --radius-lg:24px;
+    --shadow-sm:0 1px 2px rgba(14,26,43,.05), 0 2px 8px rgba(14,26,43,.04);
+    --shadow:0 2px 6px rgba(14,26,43,.04), 0 12px 32px rgba(14,26,43,.08);
+    --shadow-lg:0 30px 70px -20px rgba(14,26,43,.30);
+    --ease:cubic-bezier(.2,.7,.2,1);
+    --font-display:'Manrope', 'Inter', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+    --font-body:'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Tahoma, sans-serif;
+    --section:clamp(72px, 9vw, 120px);
+    --header-h:72px;
+  }
+  *,*::before,*::after{box-sizing:border-box;}
+  html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 12px);-webkit-text-size-adjust:100%;}
+  body{margin:0;font-family:var(--font-body);color:var(--text);background:var(--bg);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;}
+  body.menu-open{overflow:hidden;}
+  h1,h2,h3,h4,.display{font-family:var(--font-display);color:var(--ink);letter-spacing:-0.02em;line-height:1.15;}
+  a{color:inherit;}
+  img{max-width:100%;display:block;height:auto;}
+  button{font-family:inherit;}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px;}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px, 4vw, 32px);}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-deep);font-weight:700;}
+  .eyebrow::before{content:"";width:22px;height:2px;border-radius:2px;background:currentColor;opacity:.7;}
+  .section-title{font-size:clamp(28px, 3.6vw, 42px);font-weight:800;margin:14px 0 0;}
+  .section-sub{color:var(--muted);font-size:16px;max-width:560px;margin:14px 0 0;}
+
+  /* ---------- Boutons ---------- */
+  .btn{--b-bg:var(--ink);--b-fg:#fff;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--b-bg);color:var(--b-fg);border:1px solid transparent;padding:12px 22px;border-radius:999px;font-weight:600;font-size:14.5px;line-height:1.2;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .25s var(--ease), box-shadow .25s var(--ease), background-color .25s var(--ease), border-color .25s var(--ease), color .25s var(--ease);}
+  .btn svg{flex-shrink:0;transition:transform .25s var(--ease);}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -8px rgba(14,26,43,.35);}
+  .btn:active{transform:translateY(0);}
+  .btn-primary{--b-bg:var(--accent);}
+  .btn-primary:hover{--b-bg:var(--accent-deep);box-shadow:0 12px 28px -10px rgba(208,83,47,.6);}
+  .btn-dark:hover{--b-bg:var(--ink-2);}
+  .btn-ghost{--b-bg:transparent;--b-fg:var(--ink);border-color:rgba(14,26,43,.18);}
+  .btn-ghost:hover{--b-bg:var(--ink);--b-fg:#fff;border-color:var(--ink);}
+  .btn-ghost:hover svg.arrow{transform:translateX(3px);}
+  [dir="rtl"] .btn-ghost:hover svg.arrow{transform:translateX(-3px) scaleX(-1);}
+  [dir="rtl"] svg.arrow{transform:scaleX(-1);}
+  .btn-lg{padding:15px 26px;font-size:15.5px;}
+  .review-cta{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;margin-top:clamp(28px,4vw,44px);}
+  .review-cta .btn{width:auto;}
+  .review-cta p{margin:0;color:var(--muted);font-size:14px;}
+
+  /* ---------- Header ---------- */
+  .site-header{position:sticky;top:0;z-index:50;background:rgba(247,246,242,.78);-webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s, box-shadow .3s, background-color .3s;}
+  .site-header.scrolled{background:rgba(247,246,242,.92);border-bottom-color:var(--line);box-shadow:0 6px 24px -12px rgba(14,26,43,.18);}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:var(--header-h);max-width:1200px;margin:0 auto;padding:0 clamp(20px, 4vw, 32px);}
+  .brand{display:flex;align-items:center;text-decoration:none;flex-shrink:0;}
+  .brand img{height:52px;width:auto;display:block;}
+  .navlinks{display:flex;gap:4px;font-size:14.5px;font-weight:500;list-style:none;margin:0;padding:0;}
+  .navlinks a{display:block;text-decoration:none;color:var(--muted);padding:8px 14px;border-radius:999px;transition:color .2s, background-color .2s;}
+  .navlinks a:hover,.navlinks a.active{color:var(--ink);background:rgba(14,26,43,.05);}
+  .nav-right{display:flex;align-items:center;gap:10px;}
+  .btn-call{padding:11px 18px;font-size:14px;}
+  .menu-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--surface);cursor:pointer;align-items:center;justify-content:center;color:var(--ink);}
+  .menu-toggle span{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:background-color .2s;}
+  .menu-toggle span::before,.menu-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor;border-radius:2px;transition:transform .3s var(--ease);}
+  .menu-toggle span::before{top:-6px;} .menu-toggle span::after{top:6px;}
+  .menu-toggle[aria-expanded="true"] span{background:transparent;}
+  .menu-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg);}
+  .menu-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg);}
+  [dir="rtl"] .navlinks,[dir="rtl"] .hero-actions,[dir="rtl"] .trust,[dir="rtl"] .about-cards,[dir="rtl"] .car-specs,[dir="rtl"] .nav-controls{direction:rtl;}
+
+  /* Mobile menu */
+  .mobile-menu{display:none;}
+  @media(max-width:900px){
+    .navlinks{display:none;}
+    .menu-toggle{display:inline-flex;}
+    .btn-call span{display:none;}
+    .btn-call{width:44px;height:44px;padding:0;}
+    .mobile-menu{display:block;position:fixed;z-index:49;top:var(--header-h);left:0;right:0;bottom:0;background:var(--bg);padding:24px clamp(20px,4vw,32px) 40px;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .3s var(--ease), transform .3s var(--ease), visibility 0s linear .3s;}
+    .mobile-menu.open{opacity:1;visibility:visible;transform:none;transition:opacity .3s var(--ease), transform .3s var(--ease);}
+  }
+  .m-links{list-style:none;margin:0;padding:0;}
+  .m-links a{display:flex;justify-content:space-between;align-items:center;padding:18px 4px;font-family:var(--font-display);font-size:24px;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);}
+  .m-links a svg{color:var(--muted);}
+  [dir="rtl"] .m-links a svg{transform:scaleX(-1);}
+  .m-label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:28px 0 12px;}
+  .m-langs{display:flex;flex-wrap:wrap;gap:8px;}
+  .m-lang{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 14px;font-weight:700;font-size:13px;color:var(--ink);cursor:pointer;}
+  .m-lang.active{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .m-ctas{display:grid;gap:10px;margin-top:28px;}
+  .m-ctas .btn{width:100%;padding:15px;}
+
+  /* Language dropdown */
+  .nav-controls{display:flex;align-items:center;gap:8px;}
+  @media(max-width:380px){.nav-controls{display:none;}}
+  .dropdown-widget{position:relative;}
+  .dropdown-toggle{display:inline-flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:9px 13px;font-size:13px;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;transition:border-color .2s, box-shadow .2s;}
+  .dropdown-toggle:hover{border-color:rgba(14,26,43,.3);box-shadow:var(--shadow-sm);}
+  .dropdown-toggle svg{flex-shrink:0;color:var(--muted);}
+  .dropdown-toggle .chev{transition:transform .2s var(--ease);}
+  .dropdown-widget.open .dropdown-toggle .chev{transform:rotate(180deg);}
+  .dropdown-menu{position:absolute;top:calc(100% + 10px);right:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);padding:8px;min-width:210px;display:flex;flex-direction:column;gap:1px;z-index:60;max-height:360px;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(-6px) scale(.98);transform-origin:top right;transition:opacity .2s var(--ease), transform .2s var(--ease), visibility 0s linear .2s;}
+  .dropdown-widget.open .dropdown-menu{opacity:1;visibility:visible;transform:none;transition:opacity .2s var(--ease), transform .2s var(--ease);}
+  [dir="rtl"] .dropdown-menu{right:auto;left:0;transform-origin:top left;}
+  .dropdown-option{display:flex;align-items:center;gap:12px;padding:10px 10px;border-radius:10px;border:none;background:transparent;cursor:pointer;font-family:inherit;font-size:14px;color:var(--ink);text-align:left;width:100%;transition:background-color .15s;}
+  [dir="rtl"] .dropdown-option{text-align:right;}
+  .dropdown-option:hover{background:var(--bg);}
+  .dropdown-option .code{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:2px 6px;font-size:10.5px;font-weight:800;color:var(--muted);min-width:26px;text-align:center;letter-spacing:.3px;}
+  .dropdown-option .name{flex:1;}
+  .dropdown-option .check{margin-left:auto;color:var(--accent);opacity:0;flex-shrink:0;}
+  [dir="rtl"] .dropdown-option .check{margin-left:0;margin-right:auto;}
+  .dropdown-option.active .check{opacity:1;}
+  .dropdown-option.active{background:var(--accent-soft);}
+
+  /* ---------- Hero : image pleine largeur + panneau ---------- */
+  .hero{position:relative;padding:0;}
+  .hero-media{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#9cc3dd;}
+  .hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 0%;transform-origin:50% 0%;transform:scale(1.03);animation:heroZoom 1.8s var(--ease) forwards;}
+  .hero-media::after{content:"";position:absolute;inset:auto 0 0 0;height:70px;background:linear-gradient(0deg, var(--bg) 0%, rgba(247,246,242,0) 100%);pointer-events:none;}
+  @keyframes heroZoom{to{transform:scale(1);}}
+  .hero-card{position:relative;z-index:2;margin-top:-44px;background:var(--surface);border:1px solid var(--line);border-radius:28px;box-shadow:0 30px 80px -30px rgba(14,26,43,.35);padding:clamp(24px,3.6vw,48px) clamp(22px,3.6vw,52px) 0;}
+  .hero-top{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,4vw,64px);align-items:end;padding-bottom:clamp(24px,3vw,36px);}
+  .pill-eyebrow{display:inline-flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 10px;font-size:13px;font-weight:600;color:var(--ink);}
+  .pulse{position:relative;width:8px;height:8px;border-radius:50%;background:var(--wa);}
+  .pulse::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--wa);opacity:0;animation:pulse 2.4s var(--ease) infinite;}
+  @keyframes pulse{0%{transform:scale(.6);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+  .hero h1{font-size:clamp(36px, 4.6vw, 60px);line-height:1.04;margin:18px 0 16px;font-weight:800;letter-spacing:-0.035em;}
+  .hero h1 em{font-style:normal;color:var(--accent);display:inline-block;}
+  .hero-lead{font-size:clamp(15.5px, 1.25vw, 17.5px);color:var(--muted);max-width:520px;margin:0;}
+  .hero-side{display:flex;flex-direction:column;gap:22px;}
+  .hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .hero-actions .btn{width:100%;}
+  .hero-meta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 16px;border-radius:16px;background:var(--bg);}
+  .hero-rating{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--muted);font-size:13.5px;}
+  .hero-rating .stars{display:inline-flex;gap:2px;color:var(--gold);}
+  .hero-rating strong{color:var(--ink);font-weight:700;}
+  .hero-rating:hover strong{text-decoration:underline;text-underline-offset:3px;}
+  .stat-chip{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--ink);}
+  .stat-chip .ic{width:32px;height:32px;border-radius:9px;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .stat-chip strong{display:block;font-family:var(--font-display);font-size:14px;font-weight:800;line-height:1.2;}
+  .stat-chip span{color:var(--muted);}
+  @media(max-width:1000px){.hero-top{grid-template-columns:1fr;align-items:start;}.hero-actions{grid-template-columns:auto auto;justify-content:start;}.hero-actions .btn{width:auto;}}
+  @media(max-width:760px){
+    .hero-media{min-height:0;max-height:none;}
+    .hero-media img{object-position:50% 0%;}
+    .hero-media::after{height:50px;}
+    .hero-card{margin-top:-24px;border-radius:22px;}
+    .hero-actions{grid-template-columns:1fr;}
+    .hero-actions .btn{width:100%;}
+  }
+  /* Trust / avantages */
+  .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0 calc(-1 * clamp(10px,2vw,30px));padding:10px 0;border-top:1px solid var(--line);}
+  .trust-item{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--ink);font-weight:600;padding:16px 18px;border-radius:16px;transition:background-color .25s;line-height:1.35;}
+  .trust-item:hover{background:var(--bg);}
+  .trust-item .ti-ic{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);color:var(--accent-deep);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  @media(max-width:960px){.trust{grid-template-columns:1fr 1fr;}}
+  @media(max-width:520px){.trust{grid-template-columns:1fr;}.trust-item{padding:12px 14px;}}
+
+  /* ---------- Marquee ---------- */
+  .marquee{margin-top:clamp(56px,7vw,88px);background:var(--ink);overflow:hidden;white-space:nowrap;}
+  .marquee-track{display:inline-flex;width:max-content;animation:marqueeRun 32s linear infinite;}
+  .marquee:hover .marquee-track{animation-play-state:paused;}
+  .marquee-item{display:inline-flex;align-items:center;gap:12px;font-family:var(--font-display);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.88);padding:18px 28px;}
+  .marquee-item svg{flex-shrink:0;color:var(--accent);}
+  .marquee-item .dot{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.3);margin-left:28px;}
+  @keyframes marqueeRun{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  /* ---------- Réservation ---------- */
+  .booking{position:relative;background:var(--ink);color:#E9EDF3;padding:var(--section) 0;overflow:hidden;isolation:isolate;}
+  .booking::before{content:"";position:absolute;z-index:-1;width:720px;height:720px;right:-240px;top:-260px;border-radius:50%;background:radial-gradient(circle, rgba(208,83,47,.22), transparent 65%);}
+  .booking::after{content:"";position:absolute;z-index:-1;width:600px;height:600px;left:-260px;bottom:-320px;border-radius:50%;background:radial-gradient(circle, rgba(59,130,196,.18), transparent 65%);}
+  .booking .wrap{display:grid;grid-template-columns:0.8fr 1.2fr;gap:clamp(32px,5vw,72px);align-items:start;}
+  @media(max-width:900px){.booking .wrap{grid-template-columns:1fr;}}
+  .booking .eyebrow{color:#F09A7C;}
+  .booking h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin:14px 0 16px;color:#fff;}
+  .booking p{color:rgba(233,237,243,.68);font-size:16px;max-width:400px;margin:0 0 12px;}
+  .booking p.booking-tagline{color:#fff;font-weight:600;margin-top:18px;display:flex;align-items:center;gap:10px;}
+  .booking p.booking-tagline::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 4px rgba(37,211,102,.18);flex-shrink:0;}
+  .booking-steps{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px;}
+  .booking-steps li{display:flex;align-items:center;gap:14px;color:rgba(233,237,243,.85);font-size:14.5px;}
+  .booking-steps .n{width:34px;height:34px;border-radius:10px;border:1px solid rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-size:13px;color:#fff;flex-shrink:0;}
+  .bform{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius-lg);padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:1fr 1fr;gap:18px 16px;box-shadow:0 40px 80px -30px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);}
+  .bform > *{min-width:0;}
+  .bform .full{grid-column:1/-1;}
+  .bform label{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:rgba(233,237,243,.55);display:block;margin-bottom:8px;font-weight:600;}
+  .bform input,.bform select,.bform textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:#fff;font-size:15px;font-family:inherit;transition:border-color .2s, background-color .2s, box-shadow .2s;-webkit-appearance:none;appearance:none;}
+  .bform select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-opacity='.6' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px;}
+  [dir="rtl"] .bform select{background-position:left 14px center;padding-right:14px;padding-left:38px;}
+  .bform input:hover,.bform select:hover,.bform textarea:hover{border-color:rgba(255,255,255,.26);}
+  .bform input:focus,.bform select:focus,.bform textarea:focus{outline:none;border-color:var(--accent);background:rgba(255,255,255,.08);box-shadow:0 0 0 4px rgba(208,83,47,.22);}
+  .bform .dt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,132px);gap:8px;}
+  .bform .dt input[type="time"]{padding-left:12px;padding-right:10px;}
+  @media(max-width:700px){.bform{grid-template-columns:1fr;}.bform .dt-field{grid-column:1/-1;}}
+  .bform input[type="date"],.bform input[type="time"]{color-scheme:dark;min-height:48px;}
+  .bform select option{background:#16233A;color:#fff;}
+  .bform textarea{resize:vertical;min-height:96px;line-height:1.5;}
+  .bform textarea::placeholder,.bform input::placeholder{color:rgba(233,237,243,.35);}
+  .bform button[type="submit"]{grid-column:1/-1;background:var(--wa);color:#06331A;border:none;padding:16px;border-radius:14px;font-weight:700;font-size:15.5px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;margin-top:6px;transition:transform .25s var(--ease), box-shadow .25s var(--ease), filter .25s;}
+  .bform button.btn-mail{background:#fff;color:#1f2937;}
+  .bform .btn-pro-quote{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;padding:15px;border-radius:14px;border:1px solid rgba(255,255,255,.28);background:transparent;color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer;transition:background-color .2s,border-color .2s;}
+  .bform .btn-pro-quote:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5);}
+  .bform .pro-back{justify-self:start;background:none;border:0;padding:0;color:rgba(233,237,243,.7);font:inherit;font-size:14px;font-weight:600;cursor:pointer;}
+  .bform .pro-back:hover{color:#fff;}
+  .bform .pro-title{margin:4px 0 -4px;color:#fff;font-weight:700;font-size:16px;font-family:var(--font-display);max-width:none;}
+  .bform:not(.is-pro) .f-pro{display:none;}
+  .bform.is-pro > :not(.f-pro){display:none;}
+  .bform button.btn-mail:hover{box-shadow:0 16px 32px -12px rgba(234,67,53,.55);}
+  .bform button[type="submit"]:hover{transform:translateY(-2px);box-shadow:0 16px 32px -12px rgba(37,211,102,.6);filter:brightness(1.05);}
+  .car-dd{position:relative;}
+  .car-dd-btn{width:100%;padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:#fff;font-size:16px;font-weight:600;font-family:inherit;display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;text-align:left;transition:border-color .2s, background-color .2s;}
+  .car-dd-btn:hover{border-color:rgba(255,255,255,.26);}
+  .car-dd.open .car-dd-btn{border-color:var(--accent);box-shadow:0 0 0 4px rgba(208,83,47,.22);}
+  .car-dd-btn .chev{transition:transform .2s var(--ease);flex-shrink:0;opacity:.7;}
+  .car-dd.open .car-dd-btn .chev{transform:rotate(180deg);}
+  .car-dd-menu{position:absolute;top:calc(100% + 8px);left:0;right:0;background:#16233A;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:6px;display:none;flex-direction:column;gap:2px;z-index:40;box-shadow:0 24px 48px rgba(0,0,0,.45);max-height:300px;overflow-y:auto;}
+  .car-dd.open .car-dd-menu{display:flex;animation:ddIn .18s var(--ease);}
+  @keyframes ddIn{from{opacity:0;transform:translateY(-4px);}}
+  .car-dd-option{background:transparent;border:none;color:#fff;text-align:left;padding:11px 12px;border-radius:9px;font-size:14.5px;font-family:inherit;cursor:pointer;}
+  [dir="rtl"] .car-dd-option,[dir="rtl"] .car-dd-btn{text-align:right;}
+  .car-dd-option:hover{background:rgba(255,255,255,.08);}
+  .car-dd-option.active{background:rgba(208,83,47,.25);font-weight:600;}
+  .car-hint{font-size:13px;color:rgba(233,237,243,.6);margin-top:8px;}
+  .bform .other-loc{margin-top:8px;}
+  .bform .other-loc[hidden]{display:none;}
+  .bform .opt-hint{font-weight:400;text-transform:none;letter-spacing:0;opacity:.75;}
+  .bform .seat-box{display:flex;margin:0;text-transform:none;letter-spacing:0;align-items:center;gap:12px;padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);cursor:pointer;transition:border-color .2s, background-color .2s;}
+  .bform .seat-box:hover{border-color:rgba(255,255,255,.26);background:rgba(255,255,255,.07);}
+  .bform .seat-box input{width:20px;height:20px;padding:0;margin:0;flex-shrink:0;accent-color:var(--accent);cursor:pointer;-webkit-appearance:auto;appearance:auto;}
+  .seat-box .seat-txt{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:rgba(233,237,243,.9);font-weight:700;line-height:1.5;}
+  .seat-box .seat-txt small{font-weight:400;color:rgba(233,237,243,.5);font-size:12px;margin-left:4px;text-transform:none;letter-spacing:0;}
+
+  /* ---------- Flotte ---------- */
+  .fleet{padding:var(--section) 0;}
+  .section-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:32px;gap:24px;flex-wrap:wrap;}
+  .filters{display:flex;gap:6px;margin:0;padding:5px;background:var(--surface);border:1px solid var(--line);border-radius:999px;overflow-x:auto;scrollbar-width:none;max-width:100%;}
+  .filters::-webkit-scrollbar{display:none;}
+  .filter-btn{background:transparent;border:none;color:var(--muted);padding:9px 16px;border-radius:999px;font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer;white-space:nowrap;transition:background-color .2s, color .2s;}
+  .filter-btn:hover{color:var(--ink);background:var(--bg);}
+  .filter-btn.active{background:var(--ink);color:#fff;}
+  .fleet-intro{font-size:15px;color:var(--muted);margin:14px 0 0;}
+  .fleet-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  @media(max-width:1000px){.fleet-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.fleet-grid{grid-template-columns:1fr;}}
+  .car-card{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;transition:transform .4s var(--ease), box-shadow .4s var(--ease), border-color .4s;animation:cardIn .5s var(--ease) both;}
+  .car-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:transparent;}
+  @keyframes cardIn{from{opacity:0;transform:translateY(12px);}}
+  .car-photo{aspect-ratio:16/10;overflow:hidden;background:#fff;}
+  .car-photo img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease);}
+  .car-card:hover .car-photo img{transform:scale(1.05);}
+  .car-body{display:flex;flex-direction:column;flex:1;padding:6px 24px 24px;}
+  .car-brand{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-deep);font-weight:700;}
+  .car-body h3{margin:4px 0 14px;font-size:22px;font-weight:800;}
+  .swatches{display:flex;gap:7px;align-items:center;margin:0 0 14px;}
+  .swatch{width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(14,26,43,.18), 0 0 0 2px #fff, 0 0 0 3px var(--line);display:inline-block;}
+  .variants{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px;}
+  .variants span{background:var(--bg);border-radius:999px;padding:5px 11px;font-size:12.5px;color:var(--muted);font-weight:500;}
+  .car-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:18px;border-top:1px solid var(--line);}
+  .price{font-family:var(--font-display);font-weight:800;font-size:20px;color:var(--ink);}
+  .price small{font-size:11px;color:var(--muted);font-weight:500;}
+  .price-from{font-size:12px;color:var(--muted);font-weight:500;}
+  .price-ask{font-family:var(--font-display);font-weight:700;font-size:15px;color:var(--ink);}
+  .rent-btn{background:var(--ink);color:#fff;border:none;padding:11px 20px;border-radius:999px;font-size:13.5px;font-weight:600;cursor:pointer;text-decoration:none;transition:background-color .25s, transform .25s var(--ease), box-shadow .25s;}
+  .rent-btn:hover{background:var(--accent);transform:translateY(-1px);box-shadow:0 10px 22px -10px rgba(208,83,47,.7);}
+  .fleet-disclaimer{display:flex;align-items:center;justify-content:center;gap:10px;margin:40px auto 0;font-size:13.5px;color:var(--muted);text-align:left;}
+  .fleet-disclaimer svg{flex-shrink:0;color:var(--muted);}
+
+  /* ---------- À propos ---------- */
+  .about{padding:var(--section) 0;background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .about-grid{display:grid;grid-template-columns:0.95fr 1.05fr;gap:clamp(40px,6vw,88px);align-items:center;}
+  @media(max-width:900px){.about-grid{grid-template-columns:1fr;}}
+  .about h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;margin:14px 0 22px;}
+  .about p{color:var(--muted);font-size:16px;margin:0 0 16px;}
+  .about-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media(max-width:520px){.about-cards{grid-template-columns:1fr;}}
+  .a-card{background:var(--bg);border:1px solid transparent;border-radius:var(--radius);padding:26px 24px;transition:transform .35s var(--ease), box-shadow .35s var(--ease), background-color .35s, border-color .35s;}
+  .a-card:hover{background:var(--surface);border-color:var(--line);transform:translateY(-4px);box-shadow:var(--shadow);}
+  .a-card .ic{width:46px;height:46px;border-radius:13px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:18px;transition:background-color .35s;}
+  .a-card:hover .ic{background:var(--accent);}
+  .a-card h3{margin:0 0 8px;font-size:17px;font-weight:700;}
+  .a-card p{margin:0;font-size:14px;color:var(--muted);line-height:1.55;}
+
+  /* ---------- Avis clients : carrousel ---------- */
+  .reviews{padding:var(--section) 0;overflow:hidden;}
+  .reviews-head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-bottom:44px;}
+  .reviews-aside{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+  .rating-badge{display:inline-flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:12px 18px 12px 12px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow-sm);transition:transform .25s var(--ease), box-shadow .25s var(--ease);}
+  .rating-badge:hover{transform:translateY(-2px);box-shadow:var(--shadow);}
+  .rating-badge .g{width:40px;height:40px;border-radius:12px;background:var(--bg);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .rating-badge .rb-top{display:flex;align-items:center;gap:8px;font-family:var(--font-display);font-weight:800;font-size:18px;line-height:1;}
+  .rating-badge .stars{display:inline-flex;gap:1px;color:var(--gold);}
+  .rating-badge .rb-sub{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.2;}
+  .rev-arrows{display:flex;gap:8px;direction:ltr;}
+  .rev-arrow{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background-color .2s, color .2s, border-color .2s, transform .2s var(--ease);}
+  .rev-arrow:hover{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .rev-arrow:active{transform:scale(.94);}
+  .rev-viewport{position:relative;overflow:hidden;direction:ltr;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;padding:12px 0 28px;
+    -webkit-mask-image:linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);mask-image:linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);}
+  .rev-viewport.dragging{cursor:grabbing;}
+  .rev-viewport:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+  .rev-track{display:flex;gap:22px;width:max-content;will-change:transform;padding:0 22px;}
+  .rev-card{flex:0 0 clamp(280px, 82vw, 390px);display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:30px 28px 26px;box-shadow:var(--shadow-sm);transition:box-shadow .35s var(--ease), transform .35s var(--ease), border-color .35s;}
+  .rev-card:hover{box-shadow:var(--shadow);transform:translateY(-4px);border-color:transparent;}
+  [dir="rtl"] .rev-card{direction:rtl;text-align:right;}
+  .rev-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;}
+  .rev-card .stars{display:inline-flex;gap:3px;color:var(--gold);}
+  .rev-card .quote{color:var(--accent-soft);}
+  .rev-text{font-size:15.5px;line-height:1.65;color:var(--text);margin:0 0 26px;flex:1;}
+  .rev-author{display:flex;align-items:center;gap:12px;padding-top:20px;border-top:1px solid var(--line);}
+  .avatar{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-size:16px;flex-shrink:0;}
+  .rev-card:nth-child(5n+2) .avatar{background:var(--accent);}
+  .rev-card:nth-child(5n+3) .avatar{background:#2F6E8F;}
+  .rev-card:nth-child(5n+4) .avatar{background:#4B5A3A;}
+  .rev-card:nth-child(5n+5) .avatar{background:#7A4E8A;}
+  .rev-name{unicode-bidi:plaintext;font-size:15px;font-weight:700;color:var(--ink);line-height:1.3;}
+  .rev-loc{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);}
+  @media(max-width:600px){
+    .rev-viewport{-webkit-mask-image:none;mask-image:none;}
+    .rev-track{gap:14px;padding:0 14px;}
+    .rev-card{padding:24px 22px 22px;}
+    .rev-arrow{width:44px;height:44px;}
+  }
+
+  /* ---------- Contact ---------- */
+  .contact{padding:var(--section) 0;background:var(--surface);border-top:1px solid var(--line);}
+  .contact-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:clamp(32px,5vw,64px);align-items:stretch;}
+  @media(max-width:900px){.contact-grid{grid-template-columns:1fr;}}
+  .contact h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;margin:14px 0 18px;}
+  .c-info{display:flex;flex-direction:column;gap:10px;}
+  .c-row{display:flex;gap:16px;align-items:center;padding:16px;border-radius:var(--radius);border:1px solid var(--line);background:var(--bg);transition:border-color .25s, background-color .25s, box-shadow .25s;}
+  .c-row:hover{background:var(--surface);box-shadow:var(--shadow-sm);}
+  .c-row .ic{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);color:var(--accent-deep);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .c-row h3{margin:0 0 2px;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-family:var(--font-body);font-weight:600;}
+  .c-row p,.c-row a{margin:0;font-size:15px;color:var(--ink);text-decoration:none;font-weight:600;}
+  .c-row a:hover{color:var(--accent-deep);}
+  .map-frame{border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);min-height:420px;box-shadow:var(--shadow);background:var(--bg-2);}
+  .map-frame iframe{width:100%;height:100%;min-height:420px;border:0;display:block;}
+
+  /* ---------- Footer ---------- */
+  .site-footer{background:var(--ink);color:rgba(233,237,243,.7);padding:64px 0 28px;}
+  .foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1);}
+  @media(max-width:760px){.foot-top{grid-template-columns:1fr;gap:28px;}}
+  .foot-brand img{height:72px;width:auto;display:block;margin-bottom:16px;}
+  .foot-brand p{margin:0;font-size:14px;max-width:300px;}
+  .foot-title{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#fff;font-weight:700;margin:0 0 14px;font-family:var(--font-body);}
+  .foot-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:14px;}
+  .foot-list a{text-decoration:none;transition:color .2s;}
+  .foot-list a:hover{color:#fff;}
+  .foot-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:13px;padding-top:24px;}
+  .foot-row a{text-decoration:none;transition:color .2s;}
+  .foot-row a:hover{color:#fff;}
+  .foot-links{display:flex;gap:22px;flex-wrap:wrap;}
+  .foot-top{grid-template-columns:1.4fr 1fr 1.3fr auto;}
+  @media(max-width:960px){.foot-top{grid-template-columns:1fr 1fr;}}
+  @media(max-width:760px){.foot-top{grid-template-columns:1fr;}}
+  .foot-contact li{display:flex;align-items:flex-start;gap:10px;}
+  .foot-contact svg{flex:0 0 auto;width:17px;height:17px;margin-top:2px;color:#fff;}
+  .foot-social{display:flex;gap:10px;align-items:flex-start;}
+  .foot-social a{width:46px;height:46px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.08);border-radius:10px;color:#fff;transition:background .2s,transform .2s;}
+  .foot-social a:hover{background:var(--accent);transform:translateY(-2px);}
+  .foot-social svg{width:22px;height:22px;}
+  .foot-legal{padding:24px 0;border-bottom:1px solid rgba(255,255,255,.1);display:grid;gap:12px;}
+  .foot-legal-name{margin:0;color:#fff;font-weight:700;font-size:14px;letter-spacing:.04em;}
+  .foot-legal-ids{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .foot-legal-ids li{font-size:12.5px;padding:5px 11px;border:1px solid rgba(255,255,255,.14);border-radius:999px;font-variant-numeric:tabular-nums;direction:ltr;}
+  .foot-legal-ids span{color:#fff;font-weight:700;margin-right:6px;}
+  .foot-legal-addr{margin:0;font-size:13px;}
+
+  /* Floating WhatsApp */
+  .fab-wa{position:fixed;right:20px;bottom:20px;z-index:45;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px -8px rgba(37,211,102,.6), 0 4px 10px rgba(0,0,0,.12);transition:transform .3s var(--ease), opacity .3s;opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;}
+  .fab-wa.show{opacity:1;transform:none;pointer-events:auto;}
+  .fab-wa:hover{transform:scale(1.07);}
+  [dir="rtl"] .fab-wa{right:auto;left:20px;}
+  .fab-mail{right:90px;background:#fff;box-shadow:0 14px 30px -8px rgba(234,67,53,.45), 0 4px 10px rgba(0,0,0,.12);}
+  [dir="rtl"] .fab-mail{left:90px;}
+
+  /* ---------- CGV modal ---------- */
+  #cgvOverlay{position:fixed;inset:0;background:rgba(14,26,43,.6);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;z-index:100;padding:20px;}
+  #cgvOverlay.open{display:flex;animation:fadeIn .25s ease;}
+  @keyframes fadeIn{from{opacity:0;}}
+  .cgv-box{background:var(--surface);border-radius:var(--radius-lg);max-width:760px;width:100%;max-height:86vh;overflow-y:auto;padding:clamp(24px,4vw,44px);position:relative;box-shadow:var(--shadow-lg);animation:popIn .3s var(--ease);}
+  @keyframes popIn{from{opacity:0;transform:translateY(12px) scale(.98);}}
+  .cgv-box h2{font-size:24px;margin:0 0 4px;padding-right:44px;}
+  .cgv-box .cgv-sub{color:var(--muted);font-size:13.5px;margin:0 0 28px;}
+  .cgv-id{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 24px;font-size:13px;line-height:1.6;color:#3A4352;}
+  .cgv-id p{margin:0;}
+  .cgv-id .cgv-id-name{font-weight:700;color:var(--ink);font-size:14px;margin-bottom:4px;}
+  .cgv-box .cgv-intro{font-size:14.5px;line-height:1.7;color:#3A4352;margin:0 0 24px;padding-bottom:20px;border-bottom:1px solid var(--line);}
+  .cgv-box .art{margin-bottom:20px;font-size:14.5px;line-height:1.7;color:#3A4352;}
+  .cgv-box .art{padding-bottom:20px;border-bottom:1px solid var(--line);}
+  .cgv-box .art:last-child{border-bottom:none;}
+  .cgv-box .art b{display:block;margin-bottom:8px;font-size:15.5px;color:var(--ink);font-family:var(--font-display);}
+  .cgv-box .art p{margin:0 0 8px;}
+  .cgv-box .art ul{margin:4px 0 8px;padding-left:20px;}
+  [dir="rtl"] .cgv-box .art ul{padding-left:0;padding-right:20px;}
+  .cgv-box .art li{margin:0 0 6px;}
+  .cgv-box .art li::marker{color:var(--accent);}
+  .cgv-box .art strong{color:var(--ink);}
+  .cgv-close{position:absolute;top:20px;right:20px;background:var(--bg);color:var(--ink);border:1px solid var(--line);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:15px;line-height:1;transition:background-color .2s, color .2s;}
+  .cgv-close:hover{background:var(--ink);color:#fff;}
+
+  /* ---------- Scroll reveal ---------- */
+  .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease), transform .8s var(--ease);transition-delay:var(--d, 0s);}
+  .js .reveal.in{opacity:1;transform:none;}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;}
+    .marquee-track{animation:none;}
+    .js .reveal{opacity:1;transform:none;}
+  }
+</style>
+<!-- Google tag (gtag.js) - Google Ads AW-18602858460 -->
+<script>
+  /* Google tag chargé après l'affichage de la page (ou dès la 1re interaction) pour ne pas ralentir le chargement.
+     Les événements envoyés avant sont mis en file d'attente dans dataLayer et transmis ensuite. */
+  (function(){
+    var loaded=false;
+    function loadGtag(){
+      if(loaded) return; loaded=true;
+      var s=document.createElement('script'); s.async=true;
+      s.src='https://www.googletagmanager.com/gtag/js?id=AW-18602858460';
+      document.head.appendChild(s);
+    }
+    ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){ window.addEventListener(e, loadGtag, {once:true, passive:true}); });
+    window.addEventListener('load', function(){ setTimeout(loadGtag, 2500); });
+  })();
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18602858460');
+  /* Conversion "Contact lead whatsapp" */
+  function gatitoTrackWhatsApp(){
+    if (typeof gtag === 'function') {
+      gtag('event', 'conversion', {'send_to': 'AW-18602858460/Q9eFCIf3t8IdENyvxKZF'});
+    }
+  }
+</script>
+</head>
+<body>
+
+<!-- Icônes réutilisables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 6.06 6.56.9-4.8 4.6 1.18 6.54L12 17.5l-5.88 3.1 1.18-6.54-4.8-4.6 6.56-.9z"/></symbol>
+  <symbol id="i-gmail" viewBox="0 0 48 48"><path fill="#4caf50" d="M45 16.2l-5 2.75-5 4.75V40h7c1.657 0 3-1.343 3-3V16.2z"/><path fill="#1e88e5" d="M3 16.2l3.614 1.71L13 23.7V40H6c-1.657 0-3-1.343-3-3V16.2z"/><path fill="#e53935" d="M35 11.2l-11 8.25-11-8.25-1 5.8 1 6.7 11 8.25 11-8.25 1-6.7z"/><path fill="#c62828" d="M3 12.298V16.2l10 7.5V11.2L9.876 8.859A4.298 4.298 0 0 0 7.298 8C4.924 8 3 9.924 3 12.298z"/><path fill="#fbc02d" d="M45 12.298V16.2l-10 7.5V11.2l3.124-2.341A4.298 4.298 0 0 1 40.702 8C43.076 8 45 9.924 45 12.298z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.9-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5C10.2 9 9.7 7.7 9.5 7.2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9 1-.9 2.3s1 2.7 1.1 2.9c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.1-1.4-.1-.1-.3-.2-.5-.3z"/><path fill="currentColor" d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.2L2 22l4.9-1.3c1.5.8 3.2 1.3 5.1 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.7 0-3.3-.5-4.6-1.3l-.3-.2-3 .8.8-2.9-.2-.3C3.9 14.7 3.4 13.4 3.4 12c0-4.7 3.9-8.6 8.6-8.6s8.6 3.9 8.6 8.6-3.9 8.6-8.6 8.6z"/></symbol>
+  <symbol id="i-google" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.5 12.27c0-.79-.07-1.54-.2-2.27H12v4.3h5.9a5.05 5.05 0 01-2.19 3.31v2.75h3.54c2.08-1.91 3.25-4.73 3.25-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.54-2.75c-.98.66-2.24 1.05-3.74 1.05-2.87 0-5.3-1.94-6.17-4.55H2.18v2.84A11 11 0 0012 23z"/><path fill="#FBBC05" d="M5.83 14.09A6.6 6.6 0 015.48 12c0-.73.13-1.43.35-2.09V7.07H2.18A11 11 0 001 12c0 1.78.43 3.45 1.18 4.93l3.65-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1A11 11 0 002.18 7.07l3.65 2.84C6.7 7.31 9.13 5.38 12 5.38z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.1-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .3 2 .6 3a2 2 0 01-.5 2.1L7.9 10a16 16 0 006 6l1.2-1.3a2 2 0 012.1-.5c1 .3 2 .5 3 .6a2 2 0 011.8 2.1z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></symbol>
+  <symbol id="i-landline" viewBox="0 0 24 24"><path fill="currentColor" d="M12 4C7.3 4 3.4 5.3 2.1 7.2c-.4.6-.1 1.9.4 2.4l.9.9c.4.4 1.1.4 1.5 0l1.5-1.5c.3-.3.4-.7.3-1.1l-.2-.7C7.8 6.6 9.8 6.3 12 6.3s4.2.3 5.5.9l-.2.7c-.1.4 0 .8.3 1.1l1.5 1.5c.4.4 1.1.4 1.5 0l.9-.9c.5-.5.8-1.8.4-2.4C20.6 5.3 16.7 4 12 4zM8 11l-3 5v3a1 1 0 001 1h12a1 1 0 001-1v-3l-3-5H8zm1.5 2.5h1.5V15H9.5zm2.25 0h1.5V15h-1.5zm2.25 0h1.5V15H14zm-4.5 2.5h1.5v1.5H9.5zm2.25 0h1.5v1.5h-1.5zm2.25 0h1.5v1.5H14z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zm1 2.2V17h16V7.2l-8 5.6-8-5.6zM5.6 7l6.4 4.5L18.4 7H5.6z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 00-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.6V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.3H7.6V13h2.7v8h3.2z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7.5 3h9A4.5 4.5 0 0121 7.5v9a4.5 4.5 0 01-4.5 4.5h-9A4.5 4.5 0 013 16.5v-9A4.5 4.5 0 017.5 3z"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 3c.4 2.3 1.9 3.9 4.1 4.1v3.2a7.4 7.4 0 01-4-1.2v6.3A6.1 6.1 0 1110.6 9.3v3.3a2.9 2.9 0 102.9 2.8V3h3.1z"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V21h-4V9.5z"/></symbol>
+</svg>
+
+<header class="site-header" id="siteHeader">
+  <div class="nav">
+    <a class="brand" href="#top" aria-label="GATITO Car Rental">
+      <img src="images/logo.webp" alt="Gatito Car Rental" width="110" height="52">
+    </a>
+    <nav aria-label="Navigation principale">
+      <ul class="navlinks">
+        <li><a href="#fleet" data-i18n="nav_fleet">Notre flotte</a></li>
+        <li><a href="#about" data-i18n="nav_about">À propos</a></li>
+        <li><a href="#reviews" data-i18n="nav_reviews">Avis</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <div class="nav-controls">
+        <div class="dropdown-widget" id="langWidget">
+          <button class="dropdown-toggle" onclick="toggleDropdown('langWidget')" aria-haspopup="listbox" aria-label="Langue">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20 15 15 0 010-20z"/></svg>
+            <span id="langCodeLabel">FR</span>
+            <svg class="chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="dropdown-menu" id="langMenu" role="listbox">
+            <button class="dropdown-option active" data-value="fr" onclick="selectLang('fr')"><span class="code">FR</span><span class="name">Français</span><svg class="check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></button>
+            <button class="dropdown-option" data-value="en" onclick="selectLang('en')"><span class="code">GB</span><span class="name">English</span><svg class="check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></button>
+            <button class="dropdown-option" data-value="es" onclick="selectLang('es')"><span class="code">ES</span><span class="name">Español</span><svg class="check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></button>
+            <button class="dropdown-option" data-value="pt" onclick="selectLang('pt')"><span class="code">PT</span><span class="name">Português</span><svg class="check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></button>
+            <button class="dropdown-option" data-value="de" onclick="selectLang('de')"><span class="code">DE</span><span class="name">Deutsch</span><svg class="check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></button>
+            <button class="dropdown-option" data-value="nl" onclick="selectLang('nl')"><span class="code">NL</span><span class="name">Nederlands</span><svg class="check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></button>
+            <button class="dropdown-option" data-value="ar" onclick="selectLang('ar')"><span class="code">AR</span><span class="name">العربية</span><svg class="check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <a class="btn btn-primary btn-call" href="tel:+212665444745" aria-label="+212 665 444 745">
+        <svg width="16" height="16"><use href="#i-phone"/></svg>
+        <span data-i18n="nav_call">Appeler l'agence</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menu"><span></span></button>
+    </div>
+  </div>
+
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <ul class="m-links">
+    <li><a href="#booking"><span data-i18n="booking_eyebrow">Réservation rapide</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a></li>
+    <li><a href="#fleet"><span data-i18n="nav_fleet">Notre flotte</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a></li>
+    <li><a href="#about"><span data-i18n="nav_about">À propos</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a></li>
+    <li><a href="#reviews"><span data-i18n="nav_reviews">Avis</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a></li>
+    <li><a href="#contact"><span data-i18n="nav_contact">Contact</span><svg width="20" height="20"><use href="#i-arrow"/></svg></a></li>
+  </ul>
+  <div class="m-label">Langue · Language</div>
+  <div class="m-langs">
+    <button type="button" class="m-lang active" data-value="fr" onclick="selectLang('fr')">FR</button>
+    <button type="button" class="m-lang" data-value="en" onclick="selectLang('en')">EN</button>
+    <button type="button" class="m-lang" data-value="es" onclick="selectLang('es')">ES</button>
+    <button type="button" class="m-lang" data-value="pt" onclick="selectLang('pt')">PT</button>
+    <button type="button" class="m-lang" data-value="de" onclick="selectLang('de')">DE</button>
+    <button type="button" class="m-lang" data-value="nl" onclick="selectLang('nl')">NL</button>
+    <button type="button" class="m-lang" data-value="ar" onclick="selectLang('ar')">العربية</button>
+  </div>
+  <div class="m-ctas">
+    <a class="btn btn-primary" href="https://wa.me/212665444745" onclick="gatitoTrackWhatsApp()" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#i-wa"/></svg><span data-i18n="cta_whatsapp">Réserver sur WhatsApp</span></a>
+    <a class="btn btn-ghost" href="tel:+212665444745"><svg width="16" height="16"><use href="#i-phone"/></svg><span data-i18n="nav_call">Appeler l'agence</span></a>
+  </div>
+</div>
+
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media">
+    <img src="images/hero-800.webp" srcset="images/hero-800.webp 800w, images/hero-1200.webp 1200w, images/hero-1600.webp 1600w" sizes="100vw" alt="Voiture GATITO Car garée sur la corniche de Tanger, face à la mer" width="1600" height="900" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <div class="hero-card">
+      <div class="hero-top">
+        <div class="hero-copy">
+          <span class="pill-eyebrow"><span class="pulse" aria-hidden="true"></span><span data-i18n="hero_eyebrow">Roulez au Maroc, sans contraintes</span></span>
+          <h1 data-i18n="hero_title">Location de voiture à Tanger, <em>livraison aéroport &amp; hôtel.</em></h1>
+          <p class="hero-lead" data-i18n="hero_lead">Louez votre voiture à Tanger en quelques minutes : véhicules récents, tarifs clairs, remise des clés à l'aéroport Ibn Battouta ou en centre-ville.</p>
+        </div>
+        <div class="hero-side">
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="https://wa.me/212665444745" onclick="gatitoTrackWhatsApp()" target="_blank" rel="noopener">
+              <svg width="18" height="18"><use href="#i-wa"/></svg>
+              <span data-i18n="cta_whatsapp">Réserver sur WhatsApp</span>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#fleet"><span data-i18n="cta_fleet">Voir la flotte</span><svg class="arrow" width="18" height="18"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="hero-meta">
+            <a class="hero-rating" href="#reviews">
+              <span class="stars" aria-hidden="true"><svg width="15" height="15"><use href="#i-star"/></svg><svg width="15" height="15"><use href="#i-star"/></svg><svg width="15" height="15"><use href="#i-star"/></svg><svg width="15" height="15"><use href="#i-star"/></svg><svg width="15" height="15"><use href="#i-star"/></svg></span>
+              <span><strong>5,0 · +500</strong> <span data-i18n="reviews_on_google">avis Google</span></span>
+            </a>
+            <div class="stat-chip">
+              <span class="ic"><svg width="16" height="16"><use href="#i-wa"/></svg></span>
+              <div><strong data-i18n="hero_price">Dès 349 MAD / jour</strong><span data-i18n="hero_chip">Devis rapide sur WhatsApp</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="trust">
+      <div class="trust-item"><span class="ti-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><span data-i18n="trust_1">Assistance 24h/24</span></div>
+      <div class="trust-item"><span class="ti-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg></span><span data-i18n="trust_2">Livraison et récupération partout au Maroc</span></div>
+      <div class="trust-item"><span class="ti-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></span><span data-i18n="trust_3">Véhicules récents et entretenus</span></div>
+      <div class="trust-item"><span class="ti-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><span data-i18n="trust_4">Location courte et longue durée</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack">
+      <span class="marquee-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4l-7.2 7.2a2 2 0 01-2.8 0L3 13V3h10l7.6 7.6a2 2 0 010 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span data-i18n="mq_1">Tarifs compétitifs</span><span class="dot"></span></span>
+      <span class="marquee-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg><span data-i18n="mq_2">Réservation rapide</span><span class="dot"></span></span>
+      <span class="marquee-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1v-6h3zM3 19a2 2 0 002 2h1v-6H3z"/></svg><span data-i18n="mq_3">Service client à votre écoute</span><span class="dot"></span></span>
+      <span class="marquee-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg><span data-i18n="mq_4">Paiement flexible</span><span class="dot"></span></span>
+      <span class="marquee-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4l-7.2 7.2a2 2 0 01-2.8 0L3 13V3h10l7.6 7.6a2 2 0 010 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span data-i18n="mq_1">Tarifs compétitifs</span><span class="dot"></span></span>
+      <span class="marquee-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg><span data-i18n="mq_2">Réservation rapide</span><span class="dot"></span></span>
+      <span class="marquee-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1v-6h3zM3 19a2 2 0 002 2h1v-6H3z"/></svg><span data-i18n="mq_3">Service client à votre écoute</span><span class="dot"></span></span>
+      <span class="marquee-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg><span data-i18n="mq_4">Paiement flexible</span><span class="dot"></span></span>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="booking" aria-labelledby="bookingTitle">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="booking_eyebrow">Réservation rapide</span>
+      <h2 id="bookingTitle" data-i18n="booking_title">Votre voiture en quelques clics.</h2>
+      <p data-i18n="booking_lead">Indiquez vos dates de location et vos coordonnées. Nous vous confirmons rapidement la disponibilité et le tarif directement sur WhatsApp.</p>
+      <p class="booking-tagline" data-i18n="booking_tagline">Simple, rapide et sans complication.</p>
+      <ol class="booking-steps" aria-hidden="true">
+        <li><span class="n">01</span><span data-i18n="label_car">Véhicule souhaité</span></li>
+        <li><span class="n">02</span><span data-i18n="label_start">Date et heure de départ</span></li>
+        <li><span class="n">03</span><span>WhatsApp ✓</span></li>
+      </ol>
+    </div>
+    <form class="bform reveal" id="bkForm" style="--d:.1s" onsubmit="return sendBooking(event)">
+      <div class="full">
+        <label data-i18n="label_car">Véhicule souhaité</label>
+        <div class="car-dd" id="carWidget">
+          <button type="button" class="car-dd-btn" onclick="toggleDropdown('carWidget')">
+            <span id="carLabel"></span>
+            <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="car-dd-menu" id="carMenu"></div>
+        </div>
+        <div class="car-hint" id="carHint"></div>
+      </div>
+      <div><label for="bk-color" data-i18n="label_color">Couleur</label><select id="bk-color"></select></div>
+      <div><label for="bk-variant" data-i18n="label_gear">Boîte &amp; carburant</label><select id="bk-variant"></select></div>
+      <div class="full"><label for="bk-name" data-i18n="label_name">Nom complet</label><input id="bk-name" placeholder="Votre nom" data-i18n-placeholder="ph_name" autocomplete="name" required></div>
+      <div class="dt-field"><label for="bk-pickup" data-i18n="label_pickup">Lieu de départ</label><select id="bk-pickup" required onchange="toggleOther('pickup')"><option value="" disabled selected data-i18n="opt_choose">Choisir un lieu</option><option value="loc_tng_airport" data-i18n="loc_tng_airport"></option><option value="loc_tng_city" data-i18n="loc_tng_city"></option><option value="loc_ttu_airport" data-i18n="loc_ttu_airport"></option><option value="loc_ttu_city" data-i18n="loc_ttu_city"></option><option value="loc_other" data-i18n="loc_other"></option></select><input id="bk-pickup-other" class="other-loc" placeholder="Précisez le lieu" data-i18n-placeholder="ph_other" hidden></div>
+      <div class="dt-field"><label for="bk-dropoff" data-i18n="label_dropoff">Lieu de retour</label><select id="bk-dropoff" required onchange="toggleOther('dropoff')"><option value="" disabled selected data-i18n="opt_choose">Choisir un lieu</option><option value="loc_tng_airport" data-i18n="loc_tng_airport"></option><option value="loc_tng_city" data-i18n="loc_tng_city"></option><option value="loc_ttu_airport" data-i18n="loc_ttu_airport"></option><option value="loc_ttu_city" data-i18n="loc_ttu_city"></option><option value="loc_other" data-i18n="loc_other"></option></select><input id="bk-dropoff-other" class="other-loc" placeholder="Précisez le lieu" data-i18n-placeholder="ph_other" hidden></div>
+      <div class="dt-field"><label for="bk-start" data-i18n="label_start">Date et heure de départ</label><div class="dt"><input id="bk-start" type="date" required><input id="bk-start-time" type="time" value="10:00" step="900" required aria-label="Heure"></div></div>
+      <div class="dt-field"><label for="bk-end" data-i18n="label_end">Date et heure de retour</label><div class="dt"><input id="bk-end" type="date" required><input id="bk-end-time" type="time" value="10:00" step="900" required aria-label="Heure"></div></div>
+      <div class="full"><label for="bk-flight"><span data-i18n="label_flight">N° de vol</span> <span class="opt-hint" data-i18n="flight_hint">(si arrivée aéroport)</span></label><input id="bk-flight" placeholder="ex : AT 218" data-i18n-placeholder="ph_flight"></div>
+      <div class="full"><label class="seat-box"><input type="checkbox" id="bk-seat"><span class="seat-txt">👶 <span data-i18n="seat_add">Ajouter un siège bébé</span> <small data-i18n="seat_hint">(sur demande, précisez l'âge de l'enfant dans le message si possible)</small></span></label></div>
+      <div class="full"><label for="bk-notes" data-i18n="label_notes">Message / remarques</label><textarea id="bk-notes" rows="3" placeholder="Informations supplémentaires…" data-i18n-placeholder="ph_notes"></textarea></div>
+      <button type="submit" data-ch="wa">
+        <svg width="18" height="18"><use href="#i-wa"/></svg>
+        <span data-i18n="btn_send">Envoyer la demande sur WhatsApp</span>
+      </button>
+      <button type="button" class="btn-pro-quote" onclick="setBookMode('pro')">
+        <svg width="20" height="20"><use href="#i-gmail"/></svg>
+        <span data-i18n="btn_pro_quote">Demander un devis professionnel</span>
+      </button>
+      <button type="button" class="full f-pro pro-back" onclick="setBookMode('perso')">← <span data-i18n="btn_back">Retour à la réservation</span></button>
+      <p class="full f-pro pro-title" data-i18n="pro_title">Informations de l'entreprise</p>
+      <div class="full f-pro"><label for="pro-company" data-i18n="label_company">Nom de l'entreprise</label><input id="pro-company" placeholder="Nom de votre société" data-i18n-placeholder="ph_company" autocomplete="organization" required></div>
+      <div class="full f-pro"><label for="pro-sector" data-i18n="label_sector">Secteur d'activité</label><input id="pro-sector" placeholder="Ex. industrie, tourisme, transport…" data-i18n-placeholder="ph_sector"></div>
+      <div class="f-pro"><label for="pro-qty" data-i18n="label_qty">Nombre de véhicules souhaités</label><input id="pro-qty" type="number" min="1" step="1" inputmode="numeric" placeholder="Nombre de véhicules" data-i18n-placeholder="ph_qty" required></div>
+      <div class="f-pro"><label for="pro-duration" data-i18n="label_duration">Durée souhaitée</label><select id="pro-duration" required><option value="" disabled selected data-i18n="dur_choose">Choisir une durée</option><option value="m" data-i18n="dur_month">Mensuelle</option><option value="q" data-i18n="dur_quarter">Trimestrielle</option><option value="y" data-i18n="dur_year">Annuelle</option></select></div>
+      <div class="full f-pro"><label for="pro-email" data-i18n="label_pro_email">Votre adresse e-mail professionnelle</label><input id="pro-email" type="email" placeholder="nom@entreprise.com" data-i18n-placeholder="ph_pro_email" autocomplete="email" required></div>
+      <div class="full f-pro"><label for="pro-request" data-i18n="label_pro_request">Votre demande</label><textarea id="pro-request" rows="4" placeholder="Décrivez vos besoins…" data-i18n-placeholder="ph_pro_request"></textarea></div>
+      <button type="submit" data-ch="mail" class="btn-mail f-pro">
+        <svg width="20" height="20"><use href="#i-gmail"/></svg>
+        <span data-i18n="btn_send_mail">Envoyer la demande sur Gmail</span>
+      </button>
+    </form>
+  </div>
+</section>
+
+<section class="fleet" id="fleet" aria-labelledby="fleetTitle">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow" data-i18n="fleet_eyebrow">Notre flotte</span>
+        <h2 class="section-title" id="fleetTitle" data-i18n="fleet_title">14 modèles, du citadin au SUV.</h2>
+        <p class="fleet-intro" data-i18n="fleet_intro">Découvrez nos véhicules et trouvez celui qui correspond à votre séjour.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtres">
+        <button class="filter-btn active" data-filter="all" onclick="setFilter('all')" data-i18n="f_all">Tous</button>
+        <button class="filter-btn" data-filter="auto" onclick="setFilter('auto')" data-i18n="f_auto">Automatique</button>
+        <button class="filter-btn" data-filter="manual" onclick="setFilter('manual')" data-i18n="f_manual">Manuelle</button>
+        <button class="filter-btn" data-filter="diesel" onclick="setFilter('diesel')" data-i18n="f_diesel">Diesel</button>
+        <button class="filter-btn" data-filter="petrol" onclick="setFilter('petrol')" data-i18n="f_petrol">Essence</button>
+        <button class="filter-btn" data-filter="hybrid" onclick="setFilter('hybrid')" data-i18n="f_hybrid">Hybride</button>
+      </div>
+    </div>
+    <div class="fleet-grid" id="fleetGrid" aria-live="polite"></div>
+    <p class="fleet-disclaimer"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" opacity=".55"/><rect x="11" y="10.5" width="2" height="7" rx="1" fill="#fff"/><circle cx="12" cy="7.3" r="1.25" fill="#fff"/></svg><span data-i18n="fleet_disclaimer">Visuels non contractuels. Les modèles peuvent varier selon les disponibilités.</span></p>
+    <!-- Crédits photos (Wikimedia Commons, photos modifiées : détourage, fond uni, plaques floutées)
+         peugeot-208 : M 93, CC BY-SA 3.0 de — https://commons.wikimedia.org/wiki/File:Peugeot_208_PureTech_100_Allure_(II,_Facelift)_%E2%80%93_f_04092025.jpg
+         clio-v : M 93, CC BY-SA 3.0 de — https://commons.wikimedia.org/wiki/File:Renault_Clio_(V,_Facelift)_%E2%80%93_f_02092025.jpg
+         picanto : Alexander Migl, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Kia_Picanto_(JA)_Rutesheimer_Autoschau_2025_DSC_9198.jpg
+         kardian : NaBUru38, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Renault_Kardian_2024_Evolution_1.0_TCe_in_Montevideo_(front)_01.jpg
+         arkana : Alexander-93, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Renault_Arkana_(CMF-B)_Facelift_Auto_Zuerich_2023_1X7A1277.jpg
+         t-roc : M 93, CC BY-SA 3.0 de — https://commons.wikimedia.org/wiki/File:VW_T-Roc_R-Line_(Facelift)_%E2%80%93_f_22022025.jpg
+         evoque : Alexander Migl, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Range_Rover_Evoque_(L551)_IMG_3588.jpg
+         golf-8 : Alexander-93, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VIII_Facelift_IMG_8947.jpg
+         sportage : Alexander Migl, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Kia_Sportage_(NQ5)_Automesse_Ludwigsburg_2025_DSC_2533.jpg
+         tucson : Alexander-93, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_(NX4,_SWB)_Facelift_IMG_2344.jpg
+         jogger : Alexander Migl, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Dacia_Jogger_1X7A6203.jpg
+         stepway : M 93, CC BY-SA 3.0 de — https://commons.wikimedia.org/wiki/File:Dacia_Sandero_Stepway_(III,_Facelift)_%E2%80%93_f_11102025.jpg
+         streetway : Alexander Migl, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Dacia_Sandero_III_1X7A6192.jpg
+         logan : Alexander-93, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Dacia_Logan_III_IMG_9678_(cropped).jpg
+    -->
+  </div>
+</section>
+
+<section class="about" id="about" aria-labelledby="aboutTitle">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="about_eyebrow">Qui sommes-nous</span>
+      <h2 id="aboutTitle" data-i18n="about_title">Une agence locale, un service à la hauteur de vos attentes.</h2>
+      <p data-i18n="about_p1">Située au cœur de Tanger, GATITO CAR est une agence de location de voitures qui place la qualité de service, la proximité et la satisfaction client au cœur de ses priorités.</p>
+      <p data-i18n="about_p2">Nous mettons à votre disposition une flotte de véhicules récents et soigneusement entretenus, pour répondre à vos besoins de mobilité, que ce soit pour un court séjour ou une location de longue durée.</p>
+      <p data-i18n="about_p3">Notre engagement : vous offrir une expérience de location simple, fiable et sereine, de la réservation jusqu’à la restitution du véhicule.</p>
+    </div>
+    <div class="about-cards">
+      <div class="a-card reveal">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg></span>
+        <h3 data-i18n="card1_title">Livraison partout au Maroc</h3>
+        <p data-i18n="card1_desc">Aéroports, gares, hôtels ou adresse de votre choix.</p>
+      </div>
+      <div class="a-card reveal" style="--d:.08s">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+        <h3 data-i18n="card2_title">Assistance 24h/24</h3>
+        <p data-i18n="card2_desc">Une équipe disponible pour vous accompagner tout au long de votre location.</p>
+      </div>
+      <div class="a-card reveal" style="--d:.16s">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h5M8 18h8"/></svg></span>
+        <h3 data-i18n="card3_title">Location flexible</h3>
+        <p data-i18n="card3_desc">Des formules adaptées à vos besoins, de quelques jours à plusieurs mois.</p>
+      </div>
+      <div class="a-card reveal" style="--d:.24s">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11l1.5-4.5A2 2 0 018.4 5h7.2a2 2 0 011.9 1.5L19 11"/><rect x="3" y="11" width="18" height="6" rx="2"/><path d="M6 17v2M18 17v2"/><circle cx="7.5" cy="14" r=".6"/><circle cx="16.5" cy="14" r=".6"/></svg></span>
+        <h3 data-i18n="card4_title">Véhicules récents</h3>
+        <p data-i18n="card4_desc">Des véhicules soigneusement entretenus et contrôlés avant chaque départ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="reviewsTitle">
+  <div class="wrap">
+    <div class="reviews-head reveal">
+      <div>
+        <span class="eyebrow" data-i18n="reviews_eyebrow">Avis clients</span>
+        <h2 class="section-title" id="reviewsTitle" data-i18n="reviews_title">Ce que disent nos locataires.</h2>
+        <p class="section-sub" data-i18n="reviews_subtitle">Une sélection d'avis authentiques laissés par nos clients sur notre fiche Google.</p>
+      </div>
+      <div class="reviews-aside">
+        <a id="reviewsLink" class="rating-badge" href="https://www.google.com/maps/place/GATITO+Car/@35.7614606,-5.7594375,17z/data=!4m8!3m7!1s0xd0b816e38c4b1d5:0x67ecf4f6147441a0!8m2!3d35.7614606!4d-5.7594375!9m1!1b1!16s%2Fg%2F11wmtbysgz?entry=ttu" target="_blank" rel="noopener">
+          <span class="g"><svg width="22" height="22"><use href="#i-google"/></svg></span>
+          <span>
+            <span class="rb-top">5,0 <span class="stars" aria-hidden="true"><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg><svg width="14" height="14"><use href="#i-star"/></svg></span></span>
+            <span class="rb-sub" style="display:block">+500 <span data-i18n="reviews_on_google">avis Google</span></span>
+          </span>
+        </a>
+        <div class="rev-arrows">
+          <button type="button" class="rev-arrow" id="revPrev" aria-label="Avis précédent"><svg width="20" height="20" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
+          <button type="button" class="rev-arrow" id="revNext" aria-label="Avis suivant"><svg width="20" height="20"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="rev-viewport reveal" id="revViewport" tabindex="0" role="region" aria-roledescription="carrousel" aria-label="Avis clients">
+    <div class="rev-track" id="revTrack">
+      <article class="rev-card">
+        <div class="rev-top"><span class="stars" role="img" aria-label="5/5"><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg></span><svg class="quote" width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.6 6C6.5 7.3 4.5 10 4.5 13.4V18h6v-6H7.6c.2-1.9 1.4-3.3 3.3-4.2L9.6 6zm9 0c-3.1 1.3-5.1 4-5.1 7.4V18h6v-6h-2.9c.2-1.9 1.4-3.3 3.3-4.2L18.6 6z"/></svg></div>
+        <p class="rev-text" data-i18n="rev5">…</p>
+        <div class="rev-author"><span class="avatar" aria-hidden="true">A</span><div><div class="rev-name">Abdlah H.</div><div class="rev-loc"><svg width="13" height="13" aria-hidden="true"><use href="#i-google"/></svg><span data-i18n="rev_google">Avis Google</span></div></div></div>
+      </article>
+      <article class="rev-card">
+        <div class="rev-top"><span class="stars" role="img" aria-label="5/5"><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg></span><svg class="quote" width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.6 6C6.5 7.3 4.5 10 4.5 13.4V18h6v-6H7.6c.2-1.9 1.4-3.3 3.3-4.2L9.6 6zm9 0c-3.1 1.3-5.1 4-5.1 7.4V18h6v-6h-2.9c.2-1.9 1.4-3.3 3.3-4.2L18.6 6z"/></svg></div>
+        <p class="rev-text" data-i18n="rev6">…</p>
+        <div class="rev-author"><span class="avatar" aria-hidden="true">A</span><div><div class="rev-name">Anissa E.</div><div class="rev-loc"><svg width="13" height="13" aria-hidden="true"><use href="#i-google"/></svg><span data-i18n="rev_google">Avis Google</span></div></div></div>
+      </article>
+      <article class="rev-card">
+        <div class="rev-top"><span class="stars" role="img" aria-label="5/5"><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg></span><svg class="quote" width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.6 6C6.5 7.3 4.5 10 4.5 13.4V18h6v-6H7.6c.2-1.9 1.4-3.3 3.3-4.2L9.6 6zm9 0c-3.1 1.3-5.1 4-5.1 7.4V18h6v-6h-2.9c.2-1.9 1.4-3.3 3.3-4.2L18.6 6z"/></svg></div>
+        <p class="rev-text" data-i18n="rev7">…</p>
+        <div class="rev-author"><span class="avatar" aria-hidden="true">S</span><div><div class="rev-name">Sam B.</div><div class="rev-loc"><svg width="13" height="13" aria-hidden="true"><use href="#i-google"/></svg><span data-i18n="rev_google">Avis Google</span></div></div></div>
+      </article>
+      <article class="rev-card">
+        <div class="rev-top"><span class="stars" role="img" aria-label="5/5"><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg></span><svg class="quote" width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.6 6C6.5 7.3 4.5 10 4.5 13.4V18h6v-6H7.6c.2-1.9 1.4-3.3 3.3-4.2L9.6 6zm9 0c-3.1 1.3-5.1 4-5.1 7.4V18h6v-6h-2.9c.2-1.9 1.4-3.3 3.3-4.2L18.6 6z"/></svg></div>
+        <p class="rev-text" data-i18n="rev8">…</p>
+        <div class="rev-author"><span class="avatar" aria-hidden="true">A</span><div><div class="rev-name">Assia S.</div><div class="rev-loc"><svg width="13" height="13" aria-hidden="true"><use href="#i-google"/></svg><span data-i18n="rev_google">Avis Google</span></div></div></div>
+      </article>
+      <article class="rev-card">
+        <div class="rev-top"><span class="stars" role="img" aria-label="5/5"><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg><svg width="18" height="18"><use href="#i-star"/></svg></span><svg class="quote" width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.6 6C6.5 7.3 4.5 10 4.5 13.4V18h6v-6H7.6c.2-1.9 1.4-3.3 3.3-4.2L9.6 6zm9 0c-3.1 1.3-5.1 4-5.1 7.4V18h6v-6h-2.9c.2-1.9 1.4-3.3 3.3-4.2L18.6 6z"/></svg></div>
+        <p class="rev-text" data-i18n="rev9">…</p>
+        <div class="rev-author"><span class="avatar" aria-hidden="true">Y</span><div><div class="rev-name">Yassine L.</div><div class="rev-loc"><svg width="13" height="13" aria-hidden="true"><use href="#i-google"/></svg><span data-i18n="rev_google">Avis Google</span></div></div></div>
+      </article>
+    </div>
+  </div>
+  <div class="wrap review-cta reveal">
+    <a class="btn btn-primary btn-lg" href="https://search.google.com/local/writereview?placeid=ChIJ1bHEOG6BCw0RoEF0FPb07Gc" target="_blank" rel="noopener">
+      <svg width="18" height="18"><use href="#i-star"/></svg>
+      <span data-i18n="btn_review">Laissez-nous un avis Google</span>
+    </a>
+    <p data-i18n="review_hint">Vous avez loué chez nous ? Votre avis aide d'autres voyageurs à nous choisir.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contactTitle">
+  <div class="wrap contact-grid">
+    <div class="c-info reveal">
+      <span class="eyebrow" data-i18n="contact_eyebrow">Nous trouver</span>
+      <h2 id="contactTitle" data-i18n="contact_title">Passez à l'agence.</h2>
+      <div class="c-row">
+        <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><h3 data-i18n="label_address">Adresse</h3><p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=GATITO+Car,+Q66R%2BM76,+Av.+Plage+Oualidia,+Tangier+90000&amp;destination_place_id=ChIJ1bHEOG6BCw0RoEF0FPb07Gc" target="_blank" rel="noopener">Q66R+M76, Av. Plage Oualidia, Tanger 90000</a></p></div>
+      </div>
+      <div class="c-row">
+        <div class="ic"><svg width="18" height="18"><use href="#i-phone"/></svg></div>
+        <div><h3 data-i18n="label_phone2">Téléphone</h3><a href="tel:+212665444745">+212 665 444 745</a><br><a href="https://wa.me/32484070457" onclick="gatitoTrackWhatsApp()" target="_blank" rel="noopener">+32 484 07 04 57 (WhatsApp)</a></div>
+      </div>
+      <div class="c-row">
+        <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></div>
+        <div><h3 data-i18n="label_email">Email</h3><a href="mailto:gatitocar.ste@gmail.com">gatitocar.ste@gmail.com</a></div>
+      </div>
+      <div class="c-row">
+        <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></div>
+        <div><h3 data-i18n="label_instagram">Instagram</h3><a href="https://www.instagram.com/gatito_rentcar/" target="_blank" rel="noopener">@gatito_rentcar</a></div>
+      </div>
+    </div>
+    <div class="map-frame reveal" style="--d:.1s">
+      <iframe src="https://maps.google.com/maps?q=GATITO+Car,+Q66R%2BM76,+Av.+Plage+Oualidia,+Tangier+90000&t=&z=17&ie=UTF8&iwloc=B&output=embed" loading="lazy" title="GATITO Car — Google Maps" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="images/logo-footer.webp" alt="Gatito Car Rental" width="152" height="72" loading="lazy" decoding="async">
+        <p data-i18n="footer_about">GATITO CAR, votre agence de location de voitures à Tanger vous accompagne dans tous vos déplacements au Maroc. Grâce à une large gamme de véhicules adaptés à tous les besoins et à tous les budgets, profitez d'une expérience de location simple, flexible et d'un service personnalisé à chaque trajet.</p>
+      </div>
+      <div>
+        <p class="foot-title">GATITO Car</p>
+        <ul class="foot-list">
+          <li><a href="#fleet" data-i18n="nav_fleet">Notre flotte</a></li>
+          <li><a href="#about" data-i18n="nav_about">À propos</a></li>
+          <li><a href="#reviews" data-i18n="nav_reviews">Avis</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-title" data-i18n="nav_contact">Contact</p>
+        <ul class="foot-list foot-contact">
+          <li><svg aria-hidden="true"><use href="#i-tel"/></svg><a href="tel:+212665444745">+212 665 444 745</a></li>
+          <li><svg aria-hidden="true"><use href="#i-wa"/></svg><a href="https://wa.me/32484070457" onclick="gatitoTrackWhatsApp()" target="_blank" rel="noopener">+32 484 070 457 (WhatsApp)</a></li>
+          <li><svg aria-hidden="true"><use href="#i-landline"/></svg><a href="tel:+212531156833">+212 531 156 833</a></li>
+          <li><svg aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:gatitocar.ste@gmail.com">gatitocar.ste@gmail.com</a></li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Rim+14+RDC+Bloc+3+Madchar+Sania+Tanger+90000" target="_blank" rel="noopener">Rim 14 RDC Bloc 3 Madchar Sania, Tanger 90000, Maroc</a></li>
+        </ul>
+      </div>
+      <div class="foot-social">
+        <a href="https://www.facebook.com/gatito.car.2025/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+        <a href="https://www.instagram.com/gatito_rentcar/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+        <a href="https://www.tiktok.com/@gatito.car" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#i-tiktok"/></svg></a>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p class="foot-legal-name">GATITO s.a.r.l</p>
+      <ul class="foot-legal-ids">
+        <li><span>RC</span>146747</li>
+        <li><span>Patente</span>50805551</li>
+        <li><span>ICE</span>003452541000042</li>
+      </ul>
+      <p class="foot-legal-addr"><span data-i18n="footer_seat">Siège social</span> : Rim 14 RDC Bloc 3 Madchar Sania, Tanger 90000, Maroc</p>
+    </div>
+    <div class="foot-row">
+      <span data-i18n="footer_rights">© 2026 GATITO Car. Tous droits réservés.</span>
+      <div class="foot-links">
+        <a href="#" onclick="document.getElementById('cgvOverlay').classList.add('open');return false;" data-i18n="footer_cgv">Conditions générales</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a class="fab-wa fab-mail" id="fabMail" href="mailto:gatitocar.ste@gmail.com" aria-label="Gmail"><svg width="30" height="30"><use href="#i-gmail"/></svg></a>
+<a class="fab-wa" id="fabWa" href="https://wa.me/212665444745" onclick="gatitoTrackWhatsApp()" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="28" height="28"><use href="#i-wa"/></svg></a>
+
+<div id="cgvOverlay" role="dialog" aria-modal="true" aria-labelledby="cgvTitle" onclick="if(event.target===this)this.classList.remove('open')">
+  <div class="cgv-box">
+    <button class="cgv-close" onclick="document.getElementById('cgvOverlay').classList.remove('open')" aria-label="Fermer">✕</button>
+    <h2 id="cgvTitle">Conditions générales de location de voiture</h2>
+    <p class="cgv-sub">Les règles essentielles pour réserver, récupérer et restituer votre véhicule avec GATITO en toute clarté</p>
+    <div class="cgv-id">
+      <p class="cgv-id-name">GATITO s.a.r.l</p>
+      <p>RC 146747 · Patente 50805551 · ICE 003452541000042</p>
+      <p>Siège social : Rim 14 RDC Bloc 3 Madchar Sania, Tanger 90000, Maroc</p>
+      <p>Tél. : +212 531 156 833 · +212 665 444 745 · +32 484 070 457 (WhatsApp) · Email : gatitocar.ste@gmail.com</p>
+    </div>
+    <div class="art"><b>1- Demande et confirmation</b><p>Le formulaire permet d’envoyer une demande de réservation. Il ne vaut pas confirmation automatique et ne bloque pas définitivement un véhicule.</p><p>GATITO vérifie les informations, la disponibilité et les conditions pratiques. La réservation devient confirmée uniquement après l’acceptation de la demande par GATITO.</p></div>
+    <div class="art"><b>2- Conducteur et documents</b><p>Le client doit fournir des informations exactes et rester joignable sur le téléphone ou l’adresse e-mail communiqués.</p><p>Avant la remise du véhicule, le conducteur présente les documents valides demandés par GATITO, notamment une carte nationale d'identité ou un passeport en cours de validité et un permis de conduire valide depuis au moins un an.</p><p>Seuls les conducteurs expressément désignés et autorisés dans le contrat de location sont habilités à conduire le véhicule.</p></div>
+    <div class="art"><b>3- Véhicule proposé</b><p>Le véhicule, sa catégorie, ses caractéristiques et son tarif de référence sont présentés sur la fiche. Lorsque la fiche ne garantit pas le modèle exact, GATITO peut proposer un véhicule équivalent de la même catégorie, sous réserve d’en informer le client.</p><p>L’état, le kilométrage, le niveau de carburant et les éventuelles observations sont vérifiés au retrait et au retour. Le client est invité à signaler immédiatement toute réserve.</p></div>
+    <div class="art"><b>4- Dates, lieux et restitution</b><p>Les dates et heures de retrait et de retour doivent être renseignées avec précision. Tout changement doit être demandé dès que possible afin que GATITO puisse vérifier sa faisabilité.</p><p>Le véhicule doit être restitué au lieu et à l’heure convenus, sauf accord préalable.</p></div>
+    <div class="art"><b>5- Prix, paiement et caution</b><p>Les tarifs de location peuvent varier selon la saison, la durée de la location et la disponibilité des véhicules.</p><p>Le paiement peut être effectué en espèces, par chèque, virement bancaire ou carte bancaire.</p><p>Une caution est exigée au moment de la remise du véhicule, payable en espèces ou par Terminal de Paiement Électronique (TPE). La caution ne peut en aucun cas être utilisée pour le règlement de la location en cours ni pour celui d’une éventuelle prolongation.</p><p>Toute prolongation de la durée de location devra faire l’objet d’un paiement distinct. La caution sera restituée à la fin de la location, sous réserve de la restitution du véhicule sans dommages ni manquements.</p></div>
+    <div class="art"><b>6- Utilisation et responsabilités</b><p>Le conducteur s’engage à utiliser le véhicule conformément au code de la route, aux règles de sécurité et aux instructions communiquées lors de la remise.</p><p>Sauf accord écrit, il est interdit de sous-louer le véhicule, de le prêter à un conducteur non déclaré, de participer à une course, de l’utiliser hors route ou pour une activité illégale. Tout accident, dommage, panne ou incident doit être signalé sans délai.</p></div>
+    <div class="art"><b>7- Données et communications</b><p>Les coordonnées saisies servent à traiter la demande, vérifier la disponibilité, envoyer le récapitulatif et contacter le client au sujet de sa location. Le numéro peut être utilisé pour un échange téléphonique ou WhatsApp lorsque ce canal est choisi.</p><p>Le client peut demander une correction de ses informations en contactant GATITO et doit signaler toute erreur avant la confirmation.</p></div>
+    <div class="art"><b>8- Contact</b><p>Pour toute question avant la réservation, contactez GATITO en indiquant votre nom, les dates souhaitées.</p></div>
+  </div>
+</div>
+
+<script>
+/* ---------------- Traductions ---------------- */
+const translations = {
+  fr: {
+    nav_fleet:"Notre flotte", nav_about:"À propos", nav_reviews:"Avis", nav_contact:"Contact", nav_call:"Appeler l'agence",
+    hero_eyebrow:"Roulez au Maroc, sans contraintes", hero_title:"Location de voiture à Tanger, <em>livraison aéroport &amp; hôtel.</em>",
+    hero_lead:"Louez votre voiture à Tanger en quelques minutes : véhicules récents, tarifs clairs, remise des clés à l'aéroport Ibn Battouta ou en centre-ville.",
+    cta_whatsapp:"Réserver sur WhatsApp", cta_fleet:"Voir la flotte", hero_chip:"dès la Clio 5 / jour",
+    trust_1:"Assistance 24/7", trust_2:"Livraison aéroport, gare, hôtel", trust_3:"Véhicules assurés tous risques", trust_4:"Courte et longue durée",
+    booking_eyebrow:"Réservation rapide", booking_title:"Un message, une voiture prête.",
+    booking_lead:"Remplissez vos dates et vos coordonnées : nous confirmons la disponibilité et le prix directement sur WhatsApp, en quelques minutes.",
+    label_car:"Véhicule souhaité", label_name:"Nom complet", ph_name:"Votre nom", label_phone:"Téléphone (WhatsApp)",
+    label_start:"Date de départ", label_end:"Date de retour", btn_send:"Envoyer la demande sur WhatsApp", btn_send_mail:"Envoyer la demande sur Gmail", hero_price:"Dès 349 MAD / jour", btn_pro_quote:"Demander un devis professionnel", btn_back:"Retour à la réservation", pro_title:"Informations de l'entreprise", label_company:"Nom de l'entreprise", ph_company:"Nom de votre société", label_sector:"Secteur d'activité", ph_sector:"Ex. industrie, tourisme, transport…", label_qty:"Nombre de véhicules souhaités", ph_qty:"Nombre de véhicules", label_duration:"Durée souhaitée", dur_choose:"Choisir une durée", dur_month:"Mensuelle", dur_quarter:"Trimestrielle", dur_year:"Annuelle", label_pro_email:"Votre adresse e-mail professionnelle", ph_pro_email:"nom@entreprise.com", label_pro_request:"Votre demande", ph_pro_request:"Décrivez vos besoins…", mail_subject_pro:"Demande de location entreprise", mail_hello_pro:"Bonjour GATITO Car, nous souhaitons une offre de location pour notre entreprise.", mail_subject:"Demande de réservation",
+    about_eyebrow:"Qui sommes-nous", about_title:"Une agence de quartier, avec les standards d'une grande enseigne.",
+    about_p1:"Basée juste à côté de la plage à Tanger, GATITO Car loue des véhicules récents et bien entretenus pour la courte comme la longue durée.",
+    about_p2:"Nous livrons et récupérons les voitures partout au Maroc — gares, aéroports, hôtels — et prenons en charge le remorquage et un véhicule de remplacement en cas de panne ou d'accident.",
+    card1_title:"Livraison partout au Maroc", card1_desc:"Aéroport, gare, hôtel — on vous amène la voiture.",
+    card2_title:"Assistance permanente", card2_desc:"Panne ou accident : remorquage et véhicule de secours.",
+    card3_title:"Parc renouvelé", card3_desc:"Véhicules récents, contrôlés avant chaque départ.",
+    card4_title:"Courte ou longue durée", card4_desc:"De quelques jours à plusieurs mois, à votre rythme.",
+    fleet_eyebrow:"Notre flotte", fleet_title:"Trois voitures, un prix clair.", fleet_note:"Kilométrage et conditions détaillés lors de la confirmation. Pas de frais cachés.",
+    spec_diesel:"Diesel", spec_manual:"Manuelle", spec_auto:"Automatique", spec_seats:"5 places", per_day:"par jour", btn_rent:"Réserver",
+    reviews_eyebrow:"Avis clients", reviews_title:"Ce que disent nos locataires.", reviews_on_google:"avis Google", btn_review:"Laissez-nous un avis Google", review_hint:"Vous avez loué chez nous ? Votre avis aide d'autres voyageurs à nous choisir.", reviews_subtitle:"Une sélection d'avis authentiques laissés par nos clients sur notre fiche Google.",
+    rev1:"Idriss et son frère ont été d'une gentillesse et d'un professionnalisme remarquables, disponibles à chaque étape de la location.", rev1_src:"Avis client Google", rev1_ctx:"Client international",
+    rev2:"Voiture impeccable pour un trajet Tanger–Tétouan, très bon prix, équipe adorable et à l'écoute du début à la fin.", rev2_src:"Avis client Google", rev2_ctx:"Client voyageur",
+    rev3:"Recommandé sans hésiter à l'aéroport de Tanger : ponctualité, transparence totale et aucune mauvaise surprise.", rev3_src:"Avis client Google", rev3_ctx:"Client aéroport de Tanger",
+    rev4:"La meilleure expérience de location que j'ai eue : réservation fluide, personnel prévenant, voiture impeccable, retour sans frais cachés.", rev4_src:"Avis client Google", rev4_ctx:"Client international",
+    contact_eyebrow:"Nous trouver", contact_title:"Passez à l'agence.",
+    label_address:"Adresse", label_phone2:"Téléphone", label_email:"Email", label_instagram:"Instagram",
+    footer_rights:"© 2026 GATITO Car. Tous droits réservés.", footer_whatsapp:"Écrire sur WhatsApp", footer_seat:"Siège social", footer_cgv:"Conditions générales", footer_about:"GATITO CAR, votre agence de location de voitures à Tanger vous accompagne dans tous vos déplacements au Maroc. Grâce à une large gamme de véhicules adaptés à tous les besoins et à tous les budgets, profitez d'une expérience de location simple, flexible et d'un service personnalisé à chaque trajet."
+  },
+  en: {
+    nav_fleet:"Our fleet", nav_about:"About us", nav_reviews:"Reviews", nav_contact:"Contact", nav_call:"Call the agency",
+    hero_eyebrow:"Car rental · Tangier", hero_title:"Drive Tangier, <em>worry-free.</em>",
+    hero_lead:"A recent, well-maintained fleet delivered wherever you need it — airport, station or hotel — with 24/7 support.",
+    cta_whatsapp:"Book on WhatsApp", cta_fleet:"View the fleet", hero_chip:"from the Clio 5 / day",
+    trust_1:"24/7 support", trust_2:"Airport, station & hotel delivery", trust_3:"Fully insured vehicles", trust_4:"Short & long term rental",
+    booking_eyebrow:"Quick booking", booking_title:"One message, a car ready to go.",
+    booking_lead:"Fill in your dates and details — we confirm availability and price directly on WhatsApp, in minutes.",
+    label_car:"Vehicle", label_name:"Full name", ph_name:"Your name", label_phone:"Phone (WhatsApp)",
+    label_start:"Pick-up date", label_end:"Drop-off date", btn_send:"Send request on WhatsApp", btn_send_mail:"Send request via Gmail", hero_price:"From 349 MAD / day", btn_pro_quote:"Request a business quote", btn_back:"Back to booking", pro_title:"Company information", label_company:"Company name", ph_company:"Your company name", label_sector:"Business sector", ph_sector:"E.g. industry, tourism, transport…", label_qty:"Number of vehicles needed", ph_qty:"Number of vehicles", label_duration:"Desired duration", dur_choose:"Choose a duration", dur_month:"Monthly", dur_quarter:"Quarterly", dur_year:"Yearly", label_pro_email:"Your business email address", ph_pro_email:"name@company.com", label_pro_request:"Your request", ph_pro_request:"Describe your needs…", mail_subject_pro:"Business rental request", mail_hello_pro:"Hello GATITO Car, we would like a rental offer for our company.", mail_subject:"Booking request",
+    about_eyebrow:"About us", about_title:"A local agency, with the standards of a major brand.",
+    about_p1:"Based right next to the beach in Tangier, GATITO Car rents recent, well-kept vehicles for short and long term stays.",
+    about_p2:"We deliver and collect cars anywhere in Morocco — stations, airports, hotels — and cover towing and a replacement car in case of breakdown or accident.",
+    card1_title:"Delivery across Morocco", card1_desc:"Airport, station, hotel — we bring the car to you.",
+    card2_title:"Round-the-clock support", card2_desc:"Breakdown or accident: towing and a replacement car.",
+    card3_title:"Renewed fleet", card3_desc:"Recent vehicles, checked before every departure.",
+    card4_title:"Short or long term", card4_desc:"From a few days to several months, at your own pace.",
+    fleet_eyebrow:"Our fleet", fleet_title:"Three cars, one clear price.", fleet_note:"Mileage and terms detailed upon confirmation. No hidden fees.",
+    spec_diesel:"Diesel", spec_manual:"Manual", spec_auto:"Automatic", spec_seats:"5 seats", per_day:"per day", btn_rent:"Rent now",
+    reviews_eyebrow:"Customer reviews", reviews_title:"What our renters say.", reviews_on_google:"Google reviews", btn_review:"Leave us a Google review", review_hint:"Rented with us? Your review helps other travellers choose us.", reviews_subtitle:"A selection of genuine reviews left by our customers on our Google listing.",
+    rev1:"Idriss and his brother were remarkably kind and professional, available at every step of the rental.", rev1_src:"Google customer review", rev1_ctx:"International customer",
+    rev2:"Flawless car for a Tangier–Tetouan trip, great price, and a warm, attentive team from start to finish.", rev2_src:"Google customer review", rev2_ctx:"Traveling customer",
+    rev3:"Recommended without hesitation at Tangier Airport: punctual, fully transparent, and no unpleasant surprises.", rev3_src:"Google customer review", rev3_ctx:"Customer at Tangier Airport",
+    rev4:"The best rental experience I've had: smooth booking, thoughtful staff, spotless car, and no hidden fees on return.", rev4_src:"Google customer review", rev4_ctx:"International customer",
+    contact_eyebrow:"Find us", contact_title:"Come by the agency.",
+    label_address:"Address", label_phone2:"Phone", label_email:"Email", label_instagram:"Instagram",
+    footer_rights:"© 2026 GATITO Car. All rights reserved.", footer_whatsapp:"Message us on WhatsApp", footer_seat:"Registered office", footer_cgv:"Terms & conditions", footer_about:"GATITO CAR, your car rental agency in Tangier, is with you on every journey across Morocco. With a wide range of vehicles to suit every need and every budget, enjoy a simple, flexible rental experience and personalised service on every trip."
+  },
+  es: {
+    nav_fleet:"Nuestra flota", nav_about:"Sobre nosotros", nav_reviews:"Opiniones", nav_contact:"Contacto", nav_call:"Llamar a la agencia",
+    hero_eyebrow:"Alquiler de coches · Tánger", hero_title:"Conduce por Tánger, <em>sin complicaciones.</em>",
+    hero_lead:"Una flota reciente y bien cuidada, entregada donde quieras — aeropuerto, estación u hotel — con asistencia 24h.",
+    cta_whatsapp:"Reservar por WhatsApp", cta_fleet:"Ver la flota", hero_chip:"desde el Clio 5 / día",
+    trust_1:"Asistencia 24/7", trust_2:"Entrega en aeropuerto, estación y hotel", trust_3:"Vehículos con seguro a todo riesgo", trust_4:"Corta y larga duración",
+    booking_eyebrow:"Reserva rápida", booking_title:"Un mensaje, un coche listo.",
+    booking_lead:"Indica tus fechas y datos: confirmamos la disponibilidad y el precio directamente por WhatsApp, en minutos.",
+    label_car:"Vehículo deseado", label_name:"Nombre completo", ph_name:"Tu nombre", label_phone:"Teléfono (WhatsApp)",
+    label_start:"Fecha de recogida", label_end:"Fecha de devolución", btn_send:"Enviar solicitud por WhatsApp", btn_send_mail:"Enviar solicitud por Gmail", hero_price:"Desde 349 MAD / día", btn_pro_quote:"Solicitar un presupuesto profesional", btn_back:"Volver a la reserva", pro_title:"Información de la empresa", label_company:"Nombre de la empresa", ph_company:"Nombre de su empresa", label_sector:"Sector de actividad", ph_sector:"Ej. industria, turismo, transporte…", label_qty:"Número de vehículos deseados", ph_qty:"Número de vehículos", label_duration:"Duración deseada", dur_choose:"Elija una duración", dur_month:"Mensual", dur_quarter:"Trimestral", dur_year:"Anual", label_pro_email:"Su correo electrónico profesional", ph_pro_email:"nombre@empresa.com", label_pro_request:"Su solicitud", ph_pro_request:"Describa sus necesidades…", mail_subject_pro:"Solicitud de alquiler para empresa", mail_hello_pro:"Hola GATITO Car, deseamos una oferta de alquiler para nuestra empresa.", mail_subject:"Solicitud de reserva",
+    about_eyebrow:"Quiénes somos", about_title:"Una agencia de barrio, con los estándares de una gran marca.",
+    about_p1:"Ubicada junto a la playa en Tánger, GATITO Car alquila vehículos recientes y bien mantenidos, para corta o larga duración.",
+    about_p2:"Entregamos y recogemos coches en todo Marruecos — estaciones, aeropuertos, hoteles — e incluimos remolque y vehículo de sustitución en caso de avería o accidente.",
+    card1_title:"Entrega en todo Marruecos", card1_desc:"Aeropuerto, estación, hotel — te llevamos el coche.",
+    card2_title:"Asistencia permanente", card2_desc:"Avería o accidente: remolque y coche de sustitución.",
+    card3_title:"Flota renovada", card3_desc:"Vehículos recientes, revisados antes de cada salida.",
+    card4_title:"Corta o larga duración", card4_desc:"De unos días a varios meses, a tu ritmo.",
+    fleet_eyebrow:"Nuestra flota", fleet_title:"Tres coches, un precio claro.", fleet_note:"Kilometraje y condiciones detallados al confirmar. Sin cargos ocultos.",
+    spec_diesel:"Diésel", spec_manual:"Manual", spec_auto:"Automático", spec_seats:"5 plazas", per_day:"por día", btn_rent:"Reservar",
+    reviews_eyebrow:"Opiniones de clientes", reviews_title:"Lo que dicen nuestros clientes.", reviews_on_google:"reseñas de Google", btn_review:"Déjenos una reseña en Google", review_hint:"¿Ha alquilado con nosotros? Su opinión ayuda a otros viajeros a elegirnos.", reviews_subtitle:"Una selección de reseñas reales dejadas por nuestros clientes en nuestra ficha de Google.",
+    rev1:"Idriss y su hermano fueron muy amables y profesionales, disponibles en cada paso del alquiler.", rev1_src:"Reseña de cliente en Google", rev1_ctx:"Cliente internacional",
+    rev2:"Coche impecable para un trayecto Tánger–Tetuán, muy buen precio y equipo encantador de principio a fin.", rev2_src:"Reseña de cliente en Google", rev2_ctx:"Cliente viajero",
+    rev3:"Recomendado sin dudarlo en el aeropuerto de Tánger: puntualidad, transparencia total y sin sorpresas desagradables.", rev3_src:"Reseña de cliente en Google", rev3_ctx:"Cliente del aeropuerto de Tánger",
+    rev4:"La mejor experiencia de alquiler que he tenido: reserva sencilla, personal atento, coche impecable y sin cargos ocultos.", rev4_src:"Reseña de cliente en Google", rev4_ctx:"Cliente internacional",
+    contact_eyebrow:"Encuéntranos", contact_title:"Visita la agencia.",
+    label_address:"Dirección", label_phone2:"Teléfono", label_email:"Correo", label_instagram:"Instagram",
+    footer_rights:"© 2026 GATITO Car. Todos los derechos reservados.", footer_whatsapp:"Escríbenos por WhatsApp", footer_seat:"Domicilio social", footer_cgv:"Condiciones generales", footer_about:"GATITO CAR, su agencia de alquiler de coches en Tánger, le acompaña en todos sus desplazamientos por Marruecos. Gracias a una amplia gama de vehículos adaptados a todas las necesidades y presupuestos, disfrute de un alquiler sencillo, flexible y de un servicio personalizado en cada trayecto."
+  },
+  ar: {
+    nav_fleet:"أسطولنا", nav_about:"من نحن", nav_reviews:"التقييمات", nav_contact:"اتصل بنا", nav_call:"اتصل بالوكالة",
+    hero_eyebrow:"تأجير السيارات · طنجة", hero_title:"تجوّل في طنجة <em>دون قيود.</em>",
+    hero_lead:"أسطول حديث وجيد الصيانة، يُسلَّم أينما تريد — المطار، المحطة أو الفندق — مع مساعدة على مدار الساعة.",
+    cta_whatsapp:"احجز عبر واتساب", cta_fleet:"شاهد الأسطول", hero_chip:"ابتداءً من كليو 5 / يوم",
+    trust_1:"مساعدة على مدار الساعة", trust_2:"توصيل إلى المطار والمحطة والفندق", trust_3:"سيارات مؤمَّنة ضد جميع الأخطار", trust_4:"إيجار قصير وطويل المدى",
+    booking_eyebrow:"حجز سريع", booking_title:"رسالة واحدة، وسيارة جاهزة.",
+    booking_lead:"أدخل تواريخك وبياناتك: نؤكد لك التوفر والسعر مباشرة عبر واتساب، خلال دقائق.",
+    label_car:"السيارة المطلوبة", label_name:"الاسم الكامل", ph_name:"اسمك", label_phone:"الهاتف (واتساب)",
+    label_start:"تاريخ الانطلاق", label_end:"تاريخ الإرجاع", btn_send:"إرسال الطلب عبر واتساب", btn_send_mail:"إرسال الطلب عبر Gmail", hero_price:"ابتداءً من 349 درهم / اليوم", btn_pro_quote:"طلب عرض سعر للشركات", btn_back:"العودة إلى الحجز", pro_title:"معلومات الشركة", label_company:"اسم الشركة", ph_company:"اسم شركتك", label_sector:"قطاع النشاط", ph_sector:"مثال: صناعة، سياحة، نقل…", label_qty:"عدد السيارات المطلوبة", ph_qty:"عدد السيارات", label_duration:"المدة المطلوبة", dur_choose:"اختر المدة", dur_month:"شهرية", dur_quarter:"فصلية", dur_year:"سنوية", label_pro_email:"بريدك الإلكتروني المهني", ph_pro_email:"name@company.com", label_pro_request:"طلبك", ph_pro_request:"صف احتياجاتك…", mail_subject_pro:"طلب كراء للشركات", mail_hello_pro:"مرحباً GATITO Car، نرغب في الحصول على عرض كراء لشركتنا.", mail_subject:"طلب حجز",
+    about_eyebrow:"من نحن", about_title:"وكالة محلية بمعايير علامة كبرى.",
+    about_p1:"تقع وكالة غاتيتو كار بجانب الشاطئ في طنجة، وتؤجر سيارات حديثة وجيدة الصيانة للمدة القصيرة والطويلة.",
+    about_p2:"نوصل ونستلم السيارات في جميع أنحاء المغرب — المحطات والمطارات والفنادق — ونتكفل بالسحب وسيارة بديلة في حال العطل أو الحادث.",
+    card1_title:"التوصيل في جميع أنحاء المغرب", card1_desc:"المطار، المحطة، الفندق — نحضر لك السيارة.",
+    card2_title:"مساعدة دائمة", card2_desc:"عطل أو حادث: سحب وسيارة بديلة.",
+    card3_title:"أسطول متجدد", card3_desc:"سيارات حديثة، تُفحص قبل كل انطلاق.",
+    card4_title:"مدة قصيرة أو طويلة", card4_desc:"من بضعة أيام إلى عدة أشهر، حسب إيقاعك.",
+    fleet_eyebrow:"أسطولنا", fleet_title:"ثلاث سيارات، سعر واضح.", fleet_note:"يتم تفصيل المسافة المسموح بها والشروط عند التأكيد. بدون رسوم خفية.",
+    spec_diesel:"ديزل", spec_manual:"يدوي", spec_auto:"أوتوماتيكي", spec_seats:"5 مقاعد", per_day:"في اليوم", btn_rent:"احجز الآن",
+    reviews_eyebrow:"آراء العملاء", reviews_title:"ماذا يقول عملاؤنا.", reviews_on_google:"تقييم على جوجل", btn_review:"اترك لنا تقييماً على جوجل", review_hint:"هل استأجرت معنا؟ تقييمك يساعد مسافرين آخرين على اختيارنا.", reviews_subtitle:"مجموعة من التقييمات الحقيقية التي تركها عملاؤنا على صفحتنا في جوجل.",
+    rev1:"كان إدريس وشقيقه في غاية اللطف والاحترافية، وحاضرَين في كل خطوة من خطوات الإيجار.", rev1_src:"تقييم عميل على جوجل", rev1_ctx:"عميل دولي",
+    rev2:"سيارة ممتازة لرحلة بين طنجة وتطوان، بسعر جيد جدًا وفريق ودود ومتعاون من البداية للنهاية.", rev2_src:"تقييم عميل على جوجل", rev2_ctx:"عميل مسافر",
+    rev3:"أوصي بهم دون تردد في مطار طنجة: التزام بالمواعيد، شفافية كاملة، وبدون أي مفاجآت غير سارة.", rev3_src:"تقييم عميل على جوجل", rev3_ctx:"عميل من مطار طنجة",
+    rev4:"أفضل تجربة إيجار مررت بها: حجز سلس، طاقم متعاون، سيارة نظيفة، وبدون أي رسوم خفية عند الإرجاع.", rev4_src:"تقييم عميل على جوجل", rev4_ctx:"عميل دولي",
+    contact_eyebrow:"تجدنا هنا", contact_title:"تفضل بزيارة الوكالة.",
+    label_address:"العنوان", label_phone2:"الهاتف", label_email:"البريد الإلكتروني", label_instagram:"إنستغرام",
+    footer_rights:"© 2026 غاتيتو كار. جميع الحقوق محفوظة.", footer_whatsapp:"راسلنا عبر واتساب", footer_seat:"المقر الاجتماعي", footer_cgv:"الشروط والأحكام", footer_about:"غاتيتو كار، وكالتكم لكراء السيارات في طنجة، ترافقكم في جميع تنقلاتكم داخل المغرب. بفضل تشكيلة واسعة من السيارات تناسب جميع الاحتياجات والميزانيات، استمتعوا بتجربة كراء بسيطة ومرنة وبخدمة مخصصة في كل رحلة."
+  },
+  nl: {
+    nav_fleet:"Ons wagenpark", nav_about:"Over ons", nav_reviews:"Reviews", nav_contact:"Contact", nav_call:"Bel het kantoor",
+    hero_eyebrow:"Autoverhuur · Tanger", hero_title:"Rijd door Tanger, <em>zonder zorgen.</em>",
+    hero_lead:"Een recent en goed onderhouden wagenpark, geleverd waar u wilt — luchthaven, station of hotel — met 24/7 ondersteuning.",
+    cta_whatsapp:"Boek via WhatsApp", cta_fleet:"Bekijk het wagenpark", hero_chip:"vanaf de Clio 5 / dag",
+    trust_1:"24/7 bijstand", trust_2:"Levering luchthaven, station, hotel", trust_3:"Volledig verzekerde voertuigen", trust_4:"Korte en lange termijn",
+    booking_eyebrow:"Snel boeken", booking_title:"Eén bericht, een klaarstaande auto.",
+    booking_lead:"Vul uw data en gegevens in: wij bevestigen beschikbaarheid en prijs rechtstreeks via WhatsApp, binnen enkele minuten.",
+    label_car:"Gewenst voertuig", label_name:"Volledige naam", ph_name:"Uw naam", label_phone:"Telefoon (WhatsApp)",
+    label_start:"Ophaaldatum", label_end:"Inleverdatum", btn_send:"Verstuur aanvraag via WhatsApp", btn_send_mail:"Verstuur aanvraag via Gmail", hero_price:"Vanaf 349 MAD / dag", btn_pro_quote:"Zakelijke offerte aanvragen", btn_back:"Terug naar reservering", pro_title:"Bedrijfsgegevens", label_company:"Bedrijfsnaam", ph_company:"Naam van uw bedrijf", label_sector:"Sector", ph_sector:"Bijv. industrie, toerisme, transport…", label_qty:"Gewenst aantal voertuigen", ph_qty:"Aantal voertuigen", label_duration:"Gewenste duur", dur_choose:"Kies een duur", dur_month:"Maandelijks", dur_quarter:"Per kwartaal", dur_year:"Jaarlijks", label_pro_email:"Uw zakelijk e-mailadres", ph_pro_email:"naam@bedrijf.com", label_pro_request:"Uw aanvraag", ph_pro_request:"Beschrijf uw behoeften…", mail_subject_pro:"Huuraanvraag voor bedrijf", mail_hello_pro:"Hallo GATITO Car, wij willen graag een huuraanbod voor ons bedrijf.", mail_subject:"Reserveringsaanvraag",
+    about_eyebrow:"Over ons", about_title:"Een buurtbedrijf met de standaarden van een groot merk.",
+    about_p1:"GATITO Car is gevestigd vlak bij het strand in Tanger en verhuurt recente, goed onderhouden voertuigen voor korte en lange termijn.",
+    about_p2:"Wij leveren en halen auto's overal in Marokko op — stations, luchthavens, hotels — en zorgen voor takelen en een vervangwagen bij pech of ongeval.",
+    card1_title:"Levering in heel Marokko", card1_desc:"Luchthaven, station, hotel — wij brengen de auto naar u.",
+    card2_title:"Permanente bijstand", card2_desc:"Pech of ongeval: takelen en vervangwagen.",
+    card3_title:"Vernieuwd wagenpark", card3_desc:"Recente voertuigen, gecontroleerd voor elk vertrek.",
+    card4_title:"Kort of lang huren", card4_desc:"Van enkele dagen tot meerdere maanden, in uw tempo.",
+    fleet_eyebrow:"Ons wagenpark", fleet_title:"Drie auto's, één duidelijke prijs.", fleet_note:"Kilometers en voorwaarden bij bevestiging. Geen verborgen kosten.",
+    spec_diesel:"Diesel", spec_manual:"Handgeschakeld", spec_auto:"Automaat", spec_seats:"5 zitplaatsen", per_day:"per dag", btn_rent:"Boek nu",
+    reviews_eyebrow:"Klantbeoordelingen", reviews_title:"Wat onze huurders zeggen.", reviews_on_google:"Google-beoordelingen", btn_review:"Laat een Google-review achter", review_hint:"Bij ons gehuurd? Uw review helpt andere reizigers om voor ons te kiezen.", reviews_subtitle:"Een selectie van echte beoordelingen van klanten op onze Google-pagina.",
+    rev1:"Idriss en zijn broer waren opvallend vriendelijk en professioneel, en bij elke stap van de verhuur beschikbaar.", rev1_src:"Google-klantreview", rev1_ctx:"Internationale klant",
+    rev2:"Foutloze auto voor een rit Tanger–Tetouan, scherpe prijs en een warm, attent team van begin tot eind.", rev2_src:"Google-klantreview", rev2_ctx:"Reizende klant",
+    rev3:"Zonder aarzelen aanbevolen op de luchthaven van Tanger: stipt, volledig transparant en zonder vervelende verrassingen.", rev3_src:"Google-klantreview", rev3_ctx:"Klant luchthaven Tanger",
+    rev4:"De beste huurervaring die ik ooit had: soepele boeking, attent personeel, brandschone auto en geen verborgen kosten.", rev4_src:"Google-klantreview", rev4_ctx:"Internationale klant",
+    contact_eyebrow:"Vind ons", contact_title:"Kom langs bij het kantoor.",
+    label_address:"Adres", label_phone2:"Telefoon", label_email:"E-mail", label_instagram:"Instagram",
+    footer_rights:"© 2026 GATITO Car. Alle rechten voorbehouden.", footer_whatsapp:"Stuur ons een WhatsApp-bericht", footer_seat:"Maatschappelijke zetel", footer_cgv:"Algemene voorwaarden", footer_about:"GATITO CAR, uw autoverhuurbedrijf in Tanger, begeleidt u bij al uw verplaatsingen in Marokko. Dankzij een ruim aanbod aan voertuigen voor elke behoefte en elk budget geniet u van een eenvoudige, flexibele huurervaring en een persoonlijke service bij elke rit."
+  },
+  pt: {
+    nav_fleet:"Nossa frota", nav_about:"Sobre nós", nav_reviews:"Avaliações", nav_contact:"Contacto", nav_call:"Ligar para a agência",
+    hero_eyebrow:"Aluguer de carros · Tânger", hero_title:"Conduza em Tânger, <em>sem complicações.</em>",
+    hero_lead:"Uma frota recente e bem cuidada, entregue onde quiser — aeroporto, estação ou hotel — com assistência 24h.",
+    cta_whatsapp:"Reservar pelo WhatsApp", cta_fleet:"Ver a frota", hero_chip:"a partir do Clio 5 / dia",
+    trust_1:"Assistência 24/7", trust_2:"Entrega no aeroporto, estação e hotel", trust_3:"Veículos com seguro contra todos os riscos", trust_4:"Curta e longa duração",
+    booking_eyebrow:"Reserva rápida", booking_title:"Uma mensagem, um carro pronto.",
+    booking_lead:"Preencha as suas datas e dados: confirmamos a disponibilidade e o preço diretamente pelo WhatsApp, em minutos.",
+    label_car:"Veículo pretendido", label_name:"Nome completo", ph_name:"O seu nome", label_phone:"Telefone (WhatsApp)",
+    label_start:"Data de levantamento", label_end:"Data de devolução", btn_send:"Enviar pedido pelo WhatsApp", btn_send_mail:"Enviar pedido pelo Gmail", hero_price:"Desde 349 MAD / dia", btn_pro_quote:"Pedir um orçamento profissional", btn_back:"Voltar à reserva", pro_title:"Informações da empresa", label_company:"Nome da empresa", ph_company:"Nome da sua empresa", label_sector:"Setor de atividade", ph_sector:"Ex. indústria, turismo, transporte…", label_qty:"Número de veículos pretendidos", ph_qty:"Número de veículos", label_duration:"Duração pretendida", dur_choose:"Escolha uma duração", dur_month:"Mensal", dur_quarter:"Trimestral", dur_year:"Anual", label_pro_email:"O seu e-mail profissional", ph_pro_email:"nome@empresa.com", label_pro_request:"O seu pedido", ph_pro_request:"Descreva as suas necessidades…", mail_subject_pro:"Pedido de aluguer para empresa", mail_hello_pro:"Olá GATITO Car, gostaríamos de uma proposta de aluguer para a nossa empresa.", mail_subject:"Pedido de reserva",
+    about_eyebrow:"Quem somos", about_title:"Uma agência de bairro, com os padrões de uma grande marca.",
+    about_p1:"Situada mesmo ao lado da praia em Tânger, a GATITO Car aluga veículos recentes e bem cuidados para curta e longa duração.",
+    about_p2:"Entregamos e recolhemos carros em todo o Marrocos — estações, aeroportos, hotéis — e incluímos reboque e carro de substituição em caso de avaria ou acidente.",
+    card1_title:"Entrega em todo o Marrocos", card1_desc:"Aeroporto, estação, hotel — levamos o carro até si.",
+    card2_title:"Assistência permanente", card2_desc:"Avaria ou acidente: reboque e carro de substituição.",
+    card3_title:"Frota renovada", card3_desc:"Veículos recentes, verificados antes de cada partida.",
+    card4_title:"Curta ou longa duração", card4_desc:"De alguns dias a vários meses, ao seu ritmo.",
+    fleet_eyebrow:"Nossa frota", fleet_title:"Três carros, um preço claro.", fleet_note:"Quilometragem e condições detalhadas na confirmação. Sem taxas ocultas.",
+    spec_diesel:"Diesel", spec_manual:"Manual", spec_auto:"Automático", spec_seats:"5 lugares", per_day:"por dia", btn_rent:"Reservar",
+    reviews_eyebrow:"Avaliações de clientes", reviews_title:"O que dizem os nossos clientes.", reviews_on_google:"avaliações no Google", btn_review:"Deixe-nos uma avaliação no Google", review_hint:"Alugou connosco? A sua avaliação ajuda outros viajantes a escolher-nos.", reviews_subtitle:"Uma seleção de avaliações reais deixadas pelos nossos clientes na nossa página do Google.",
+    rev1:"O Idriss e o irmão foram extremamente simpáticos e profissionais, disponíveis em todas as etapas do aluguer.", rev1_src:"Avaliação de cliente no Google", rev1_ctx:"Cliente internacional",
+    rev2:"Carro impecável para uma viagem Tânger–Tetuão, ótimo preço e equipa atenciosa do início ao fim.", rev2_src:"Avaliação de cliente no Google", rev2_ctx:"Cliente viajante",
+    rev3:"Recomendado sem hesitar no aeroporto de Tânger: pontualidade, total transparência e sem surpresas desagradáveis.", rev3_src:"Avaliação de cliente no Google", rev3_ctx:"Cliente do aeroporto de Tânger",
+    rev4:"A melhor experiência de aluguer que já tive: reserva simples, equipa atenciosa, carro impecável, sem taxas ocultas na devolução.", rev4_src:"Avaliação de cliente no Google", rev4_ctx:"Cliente internacional",
+    contact_eyebrow:"Onde estamos", contact_title:"Venha até à agência.",
+    label_address:"Morada", label_phone2:"Telefone", label_email:"Email", label_instagram:"Instagram",
+    footer_rights:"© 2026 GATITO Car. Todos os direitos reservados.", footer_whatsapp:"Escreva-nos no WhatsApp", footer_seat:"Sede social", footer_cgv:"Condições gerais", footer_about:"A GATITO CAR, a sua agência de aluguer de automóveis em Tânger, acompanha-o em todas as suas deslocações em Marrocos. Com uma vasta gama de veículos adaptados a todas as necessidades e orçamentos, desfrute de um aluguer simples e flexível e de um serviço personalizado em cada viagem."
+  },
+  de: {
+    nav_fleet:"Unsere Flotte", nav_about:"Über uns", nav_reviews:"Bewertungen", nav_contact:"Kontakt", nav_call:"Agentur anrufen",
+    hero_eyebrow:"Autovermietung · Tanger", hero_title:"Fahren Sie durch Tanger, <em>ganz ohne Sorgen.</em>",
+    hero_lead:"Eine moderne, gepflegte Flotte, geliefert wohin Sie möchten — Flughafen, Bahnhof oder Hotel — mit 24/7-Unterstützung.",
+    cta_whatsapp:"Über WhatsApp buchen", cta_fleet:"Flotte ansehen", hero_chip:"ab dem Clio 5 / Tag",
+    trust_1:"24/7-Unterstützung", trust_2:"Lieferung zu Flughafen, Bahnhof, Hotel", trust_3:"Vollkaskoversicherte Fahrzeuge", trust_4:"Kurz- und Langzeitmiete",
+    booking_eyebrow:"Schnellbuchung", booking_title:"Eine Nachricht, ein bereites Auto.",
+    booking_lead:"Geben Sie Ihre Daten ein: Wir bestätigen Verfügbarkeit und Preis direkt über WhatsApp, in wenigen Minuten.",
+    label_car:"Gewünschtes Fahrzeug", label_name:"Vollständiger Name", ph_name:"Ihr Name", label_phone:"Telefon (WhatsApp)",
+    label_start:"Abholdatum", label_end:"Rückgabedatum", btn_send:"Anfrage über WhatsApp senden", btn_send_mail:"Anfrage über Gmail senden", hero_price:"Ab 349 MAD / Tag", btn_pro_quote:"Geschäftsangebot anfordern", btn_back:"Zurück zur Buchung", pro_title:"Unternehmensdaten", label_company:"Firmenname", ph_company:"Name Ihres Unternehmens", label_sector:"Branche", ph_sector:"Z. B. Industrie, Tourismus, Transport…", label_qty:"Gewünschte Anzahl Fahrzeuge", ph_qty:"Anzahl Fahrzeuge", label_duration:"Gewünschte Dauer", dur_choose:"Dauer wählen", dur_month:"Monatlich", dur_quarter:"Vierteljährlich", dur_year:"Jährlich", label_pro_email:"Ihre geschäftliche E-Mail-Adresse", ph_pro_email:"name@firma.com", label_pro_request:"Ihre Anfrage", ph_pro_request:"Beschreiben Sie Ihren Bedarf…", mail_subject_pro:"Mietanfrage für Unternehmen", mail_hello_pro:"Hallo GATITO Car, wir möchten ein Mietangebot für unser Unternehmen.", mail_subject:"Reservierungsanfrage",
+    about_eyebrow:"Über uns", about_title:"Eine lokale Agentur mit den Standards einer großen Marke.",
+    about_p1:"GATITO Car liegt direkt am Strand von Tanger und vermietet moderne, gepflegte Fahrzeuge für Kurz- und Langzeitmiete.",
+    about_p2:"Wir liefern und holen Autos überall in Marokko ab — Bahnhöfe, Flughäfen, Hotels — und übernehmen Abschleppung sowie ein Ersatzfahrzeug bei Panne oder Unfall.",
+    card1_title:"Lieferung in ganz Marokko", card1_desc:"Flughafen, Bahnhof, Hotel — wir bringen Ihnen das Auto.",
+    card2_title:"Ständige Unterstützung", card2_desc:"Panne oder Unfall: Abschleppung und Ersatzfahrzeug.",
+    card3_title:"Erneuerte Flotte", card3_desc:"Moderne Fahrzeuge, vor jeder Abfahrt geprüft.",
+    card4_title:"Kurz- oder Langzeitmiete", card4_desc:"Von wenigen Tagen bis zu mehreren Monaten, in Ihrem Tempo.",
+    fleet_eyebrow:"Unsere Flotte", fleet_title:"Drei Autos, ein klarer Preis.", fleet_note:"Kilometerstand und Bedingungen werden bei der Bestätigung erläutert. Keine versteckten Kosten.",
+    spec_diesel:"Diesel", spec_manual:"Schaltgetriebe", spec_auto:"Automatik", spec_seats:"5 Sitze", per_day:"pro Tag", btn_rent:"Jetzt buchen",
+    reviews_eyebrow:"Kundenbewertungen", reviews_title:"Was unsere Mieter sagen.", reviews_on_google:"Google-Bewertungen", btn_review:"Hinterlassen Sie uns eine Google-Bewertung", review_hint:"Bei uns gemietet? Ihre Bewertung hilft anderen Reisenden bei der Wahl.", reviews_subtitle:"Eine Auswahl echter Bewertungen unserer Kunden auf unserem Google-Eintrag.",
+    rev1:"Idriss und sein Bruder waren bemerkenswert freundlich und professionell und bei jedem Schritt der Anmietung erreichbar.", rev1_src:"Google-Kundenbewertung", rev1_ctx:"Internationaler Kunde",
+    rev2:"Einwandfreies Auto für eine Fahrt Tanger–Tétouan, guter Preis, herzliches und aufmerksames Team von Anfang bis Ende.", rev2_src:"Google-Kundenbewertung", rev2_ctx:"Reisender Kunde",
+    rev3:"Am Flughafen Tanger ohne Zögern empfohlen: pünktlich, völlig transparent und ohne unangenehme Überraschungen.", rev3_src:"Google-Kundenbewertung", rev3_ctx:"Kunde am Flughafen Tanger",
+    rev4:"Die beste Mieterfahrung, die ich je hatte: reibungslose Buchung, aufmerksames Personal, makelloses Auto, keine versteckten Kosten bei Rückgabe.", rev4_src:"Google-Kundenbewertung", rev4_ctx:"Internationaler Kunde",
+    contact_eyebrow:"So finden Sie uns", contact_title:"Besuchen Sie unsere Agentur.",
+    label_address:"Adresse", label_phone2:"Telefon", label_email:"E-Mail", label_instagram:"Instagram",
+    footer_rights:"© 2026 GATITO Car. Alle Rechte vorbehalten.", footer_whatsapp:"Schreiben Sie uns auf WhatsApp", footer_seat:"Firmensitz", footer_cgv:"Allgemeine Geschäftsbedingungen", footer_about:"GATITO CAR, Ihre Autovermietung in Tanger, begleitet Sie auf all Ihren Fahrten in Marokko. Mit einer großen Auswahl an Fahrzeugen für jeden Bedarf und jedes Budget genießen Sie eine einfache, flexible Anmietung und einen persönlichen Service auf jeder Fahrt."
+  }
+};
+
+let currentLang = 'fr';
+let currentCurrency = 'MAD';
+
+function toggleDropdown(widgetId){
+  const widget = document.getElementById(widgetId);
+  const isOpen = widget.classList.contains('open');
+  document.querySelectorAll('.dropdown-widget, .car-dd').forEach(w=>w.classList.remove('open'));
+  if(!isOpen) widget.classList.add('open');
+}
+document.addEventListener('click', (e)=>{
+  document.querySelectorAll('.dropdown-widget, .car-dd').forEach(w=>{
+    if(!w.contains(e.target)) w.classList.remove('open');
+  });
+});
+
+function selectLang(lang){
+  currentLang = lang;
+  document.getElementById('langCodeLabel').textContent = lang.toUpperCase();
+  document.querySelectorAll('#langMenu .dropdown-option').forEach(opt=>{
+    opt.classList.toggle('active', opt.getAttribute('data-value') === lang);
+  });
+  applyLang(lang);
+  document.getElementById('langWidget').classList.remove('open');
+}
+
+
+Object.assign(translations.fr, {"fleet_title": "14 modèles, du citadin au SUV.", "fleet_note": "Prix et disponibilité confirmés sur WhatsApp. Photos d'illustration : le modèle livré peut différer légèrement.", "f_all": "Tous", "f_auto": "Automatique", "f_manual": "Manuelle", "f_diesel": "Diesel", "f_petrol": "Essence", "f_hybrid": "Hybride", "spec_petrol": "Essence", "spec_hybrid": "Hybride", "col_white": "Blanc", "col_grey": "Gris", "col_black": "Noir", "col_blue": "Bleu", "col_khaki": "Vert kaki", "price_ask": "Prix sur demande", "from_price": "dès", "label_color": "Couleur", "label_gear": "Boîte & carburant", "wa_hello": "Bonjour GATITO Car, je souhaite réserver :", "wa_name": "Nom", "wa_phone": "Téléphone", "wa_start": "Départ", "wa_end": "Retour", "err_dates": "La date de retour doit être après la date de départ."});
+Object.assign(translations.en, {"fleet_title": "14 models, from city car to SUV.", "fleet_note": "Price and availability confirmed on WhatsApp. Illustrative photos: the delivered car may differ slightly.", "f_all": "All", "f_auto": "Automatic", "f_manual": "Manual", "f_diesel": "Diesel", "f_petrol": "Petrol", "f_hybrid": "Hybrid", "spec_petrol": "Petrol", "spec_hybrid": "Hybrid", "col_white": "White", "col_grey": "Grey", "col_black": "Black", "col_blue": "Blue", "col_khaki": "Khaki green", "price_ask": "Price on request", "from_price": "from", "label_color": "Colour", "label_gear": "Gearbox & fuel", "wa_hello": "Hello GATITO Car, I would like to book:", "wa_name": "Name", "wa_phone": "Phone", "wa_start": "Pick-up", "wa_end": "Drop-off", "err_dates": "The drop-off date must be after the pick-up date."});
+Object.assign(translations.es, {"fleet_title": "14 modelos, del urbano al SUV.", "fleet_note": "Precio y disponibilidad confirmados por WhatsApp. Fotos ilustrativas: el coche entregado puede variar ligeramente.", "f_all": "Todos", "f_auto": "Automático", "f_manual": "Manual", "f_diesel": "Diésel", "f_petrol": "Gasolina", "f_hybrid": "Híbrido", "spec_petrol": "Gasolina", "spec_hybrid": "Híbrido", "col_white": "Blanco", "col_grey": "Gris", "col_black": "Negro", "col_blue": "Azul", "col_khaki": "Verde caqui", "price_ask": "Precio a consultar", "from_price": "desde", "label_color": "Color", "label_gear": "Caja y combustible", "wa_hello": "Hola GATITO Car, quiero reservar:", "wa_name": "Nombre", "wa_phone": "Teléfono", "wa_start": "Recogida", "wa_end": "Devolución", "err_dates": "La fecha de devolución debe ser posterior a la de recogida."});
+Object.assign(translations.pt, {"fleet_title": "14 modelos, do citadino ao SUV.", "fleet_note": "Preço e disponibilidade confirmados pelo WhatsApp. Fotos ilustrativas: o carro entregue pode diferir ligeiramente.", "f_all": "Todos", "f_auto": "Automático", "f_manual": "Manual", "f_diesel": "Diesel", "f_petrol": "Gasolina", "f_hybrid": "Híbrido", "spec_petrol": "Gasolina", "spec_hybrid": "Híbrido", "col_white": "Branco", "col_grey": "Cinzento", "col_black": "Preto", "col_blue": "Azul", "col_khaki": "Verde caqui", "price_ask": "Preço sob consulta", "from_price": "desde", "label_color": "Cor", "label_gear": "Caixa e combustível", "wa_hello": "Olá GATITO Car, gostaria de reservar:", "wa_name": "Nome", "wa_phone": "Telefone", "wa_start": "Levantamento", "wa_end": "Devolução", "err_dates": "A data de devolução deve ser posterior à de levantamento."});
+Object.assign(translations.de, {"fleet_title": "14 Modelle, vom Stadtflitzer bis zum SUV.", "fleet_note": "Preis und Verfügbarkeit bestätigen wir per WhatsApp. Illustrationsfotos: Das gelieferte Fahrzeug kann leicht abweichen.", "f_all": "Alle", "f_auto": "Automatik", "f_manual": "Schaltgetriebe", "f_diesel": "Diesel", "f_petrol": "Benzin", "f_hybrid": "Hybrid", "spec_petrol": "Benzin", "spec_hybrid": "Hybrid", "col_white": "Weiß", "col_grey": "Grau", "col_black": "Schwarz", "col_blue": "Blau", "col_khaki": "Khakigrün", "price_ask": "Preis auf Anfrage", "from_price": "ab", "label_color": "Farbe", "label_gear": "Getriebe & Kraftstoff", "wa_hello": "Hallo GATITO Car, ich möchte buchen:", "wa_name": "Name", "wa_phone": "Telefon", "wa_start": "Abholung", "wa_end": "Rückgabe", "err_dates": "Das Rückgabedatum muss nach dem Abholdatum liegen."});
+Object.assign(translations.nl, {"fleet_title": "14 modellen, van stadsauto tot SUV.", "fleet_note": "Prijs en beschikbaarheid bevestigen we via WhatsApp. Illustratiefoto's: de geleverde auto kan licht afwijken.", "f_all": "Alle", "f_auto": "Automaat", "f_manual": "Handgeschakeld", "f_diesel": "Diesel", "f_petrol": "Benzine", "f_hybrid": "Hybride", "spec_petrol": "Benzine", "spec_hybrid": "Hybride", "col_white": "Wit", "col_grey": "Grijs", "col_black": "Zwart", "col_blue": "Blauw", "col_khaki": "Kakigroen", "price_ask": "Prijs op aanvraag", "from_price": "vanaf", "label_color": "Kleur", "label_gear": "Versnellingsbak & brandstof", "wa_hello": "Hallo GATITO Car, ik wil graag boeken:", "wa_name": "Naam", "wa_phone": "Telefoon", "wa_start": "Ophalen", "wa_end": "Inleveren", "err_dates": "De inleverdatum moet na de ophaaldatum liggen."});
+Object.assign(translations.ar, {"fleet_title": "14 طرازًا، من سيارات المدينة إلى الـSUV.", "fleet_note": "نؤكد السعر والتوفر عبر واتساب. الصور توضيحية: قد تختلف السيارة المسلَّمة قليلًا.", "f_all": "الكل", "f_auto": "أوتوماتيكي", "f_manual": "يدوي", "f_diesel": "ديزل", "f_petrol": "بنزين", "f_hybrid": "هجين", "spec_petrol": "بنزين", "spec_hybrid": "هجين", "col_white": "أبيض", "col_grey": "رمادي", "col_black": "أسود", "col_blue": "أزرق", "col_khaki": "أخضر كاكي", "price_ask": "السعر عند الطلب", "from_price": "ابتداءً من", "label_color": "اللون", "label_gear": "العلبة والوقود", "wa_hello": "مرحبًا غاتيتو كار، أرغب في الحجز:", "wa_name": "الاسم", "wa_phone": "الهاتف", "wa_start": "الانطلاق", "wa_end": "الإرجاع", "err_dates": "يجب أن يكون تاريخ الإرجاع بعد تاريخ الانطلاق."});
+Object.assign(translations.fr, {"rev5": "Tout est parfait : ponctualité, confiance, gentillesse et sérieux. Ils m'ont même débloqué la caution sur place. Merci à Idriss et Youness pour leur professionnalisme.", "rev6": "Après de nombreux séjours au Maroc et plusieurs agences testées, c'est de loin la meilleure. Voiture impeccable, prise en charge et restitution d'une simplicité remarquable.", "rev7": "Voiture impeccable, propre et conforme. Remise à l'heure, prise en charge et retour sans souci, et un très bon rapport qualité-prix.", "rev8": "Très professionnel, gentil, disponible et arrangeant. Tout s'est parfaitement passé du début à la fin. Je recommande à 100 %.", "rev9": "Sans réservation, ils ont tout fait pour me trouver une bonne voiture le jour même. Service top et accueil très gentil.", "rev_google": "Avis Google", "price_ask": "Prix sur demande", "hero_chip": "Devis rapide sur WhatsApp", "photo_credits": "Crédits photos"});
+Object.assign(translations.en, {"rev5": "Everything was perfect: punctual, trustworthy, kind and serious. They even released the deposit on the spot. Thanks to Idriss and Youness for their professionalism.", "rev6": "After many stays in Morocco and several agencies tried, this is by far the best. Spotless car, with remarkably simple pick-up and return.", "rev7": "Spotless, clean car exactly as booked. Delivered on time, smooth pick-up and return, and very good value for money.", "rev8": "Very professional, kind, available and accommodating. Everything went perfectly from start to finish. 100% recommended.", "rev9": "Without a booking, they did everything to find me a good car the same day. Great service and a very warm welcome.", "rev_google": "Google review", "price_ask": "Price on request", "hero_chip": "Quick quote on WhatsApp", "photo_credits": "Photo credits"});
+Object.assign(translations.es, {"rev5": "Todo perfecto: puntualidad, confianza, amabilidad y seriedad. Incluso liberaron la fianza en el momento. Gracias a Idriss y Youness por su profesionalidad.", "rev6": "Tras muchas estancias en Marruecos y varias agencias probadas, es de lejos la mejor. Coche impecable, recogida y devolución muy sencillas.", "rev7": "Coche impecable, limpio y conforme. Entregado a tiempo, recogida y devolución sin problemas y muy buena relación calidad-precio.", "rev8": "Muy profesional, amable, disponible y flexible. Todo salió perfecto de principio a fin. Lo recomiendo al 100 %.", "rev9": "Sin reserva, hicieron todo lo posible para encontrarme un buen coche el mismo día. Servicio excelente y trato muy amable.", "rev_google": "Reseña de Google", "price_ask": "Precio a consultar", "hero_chip": "Presupuesto rápido por WhatsApp", "photo_credits": "Créditos de fotos"});
+Object.assign(translations.pt, {"rev5": "Tudo perfeito: pontualidade, confiança, simpatia e seriedade. Até libertaram a caução no local. Obrigado ao Idriss e ao Youness pelo profissionalismo.", "rev6": "Depois de muitas estadias em Marrocos e várias agências testadas, é de longe a melhor. Carro impecável, levantamento e devolução muito simples.", "rev7": "Carro impecável, limpo e conforme. Entregue a horas, levantamento e devolução sem problemas e ótima relação qualidade-preço.", "rev8": "Muito profissional, simpático, disponível e flexível. Correu tudo perfeitamente do início ao fim. Recomendo a 100 %.", "rev9": "Sem reserva, fizeram de tudo para me arranjar um bom carro no próprio dia. Serviço excelente e acolhimento muito simpático.", "rev_google": "Avaliação Google", "price_ask": "Preço sob consulta", "hero_chip": "Orçamento rápido pelo WhatsApp", "photo_credits": "Créditos das fotos"});
+Object.assign(translations.de, {"rev5": "Alles perfekt: pünktlich, vertrauenswürdig, freundlich und seriös. Die Kaution wurde sogar vor Ort freigegeben. Danke an Idriss und Youness für ihre Professionalität.", "rev6": "Nach vielen Aufenthalten in Marokko und mehreren getesteten Agenturen mit Abstand die beste. Makelloses Auto, Abholung und Rückgabe denkbar einfach.", "rev7": "Makelloses, sauberes Auto wie vereinbart. Pünktlich übergeben, reibungslose Abholung und Rückgabe, sehr gutes Preis-Leistungs-Verhältnis.", "rev8": "Sehr professionell, freundlich, erreichbar und entgegenkommend. Alles lief von Anfang bis Ende perfekt. 100 % empfehlenswert.", "rev9": "Ohne Reservierung haben sie alles getan, um mir noch am selben Tag ein gutes Auto zu besorgen. Top-Service und sehr herzlicher Empfang.", "rev_google": "Google-Bewertung", "price_ask": "Preis auf Anfrage", "hero_chip": "Schnelles Angebot per WhatsApp", "photo_credits": "Bildnachweise"});
+Object.assign(translations.nl, {"rev5": "Alles perfect: stipt, betrouwbaar, vriendelijk en serieus. Ze gaven de borg zelfs ter plekke vrij. Dank aan Idriss en Youness voor hun professionaliteit.", "rev6": "Na vele verblijven in Marokko en meerdere geteste verhuurders verreweg de beste. Brandschone auto, ophalen en inleveren heel eenvoudig.", "rev7": "Brandschone, nette auto zoals afgesproken. Op tijd geleverd, vlot ophalen en inleveren, en een zeer goede prijs-kwaliteitverhouding.", "rev8": "Zeer professioneel, vriendelijk, bereikbaar en flexibel. Alles verliep perfect van begin tot eind. 100% aanbevolen.", "rev9": "Zonder reservering deden ze er alles aan om dezelfde dag een goede auto voor me te vinden. Topservice en een heel vriendelijk onthaal.", "rev_google": "Google-review", "price_ask": "Prijs op aanvraag", "hero_chip": "Snelle offerte via WhatsApp", "photo_credits": "Fotoverantwoording"});
+Object.assign(translations.ar, {"rev5": "كل شيء كان مثاليًا: الالتزام بالمواعيد، الثقة، اللطف والجدية. حتى أنهم أفرجوا عن الضمان في عين المكان. شكرًا لإدريس ويونس على احترافيتهما.", "rev6": "بعد عدة إقامات في المغرب وتجربة عدة وكالات، هذه هي الأفضل بفارق كبير. سيارة نظيفة تمامًا، واستلام وإرجاع في غاية السهولة.", "rev7": "سيارة نظيفة ومطابقة لما تم الاتفاق عليه. تسليم في الموعد، استلام وإرجاع دون مشاكل، وقيمة ممتازة مقابل السعر.", "rev8": "محترف جدًا، لطيف، متاح ومتعاون. جرى كل شيء بشكل مثالي من البداية إلى النهاية. أنصح بهم 100٪.", "rev9": "بدون حجز مسبق، بذلوا كل جهدهم لإيجاد سيارة جيدة لي في نفس اليوم. خدمة ممتازة واستقبال لطيف جدًا.", "rev_google": "تقييم على جوجل", "price_ask": "السعر عند الطلب", "hero_chip": "عرض سعر سريع عبر واتساب", "photo_credits": "مصادر الصور"});
+Object.assign(translations.fr, {"label_start": "Date et heure de départ", "label_end": "Date et heure de retour"});
+Object.assign(translations.en, {"label_start": "Pick-up date & time", "label_end": "Drop-off date & time"});
+Object.assign(translations.es, {"label_start": "Fecha y hora de recogida", "label_end": "Fecha y hora de devolución"});
+Object.assign(translations.pt, {"label_start": "Data e hora de levantamento", "label_end": "Data e hora de devolução"});
+Object.assign(translations.de, {"label_start": "Abholdatum & -uhrzeit", "label_end": "Rückgabedatum & -uhrzeit"});
+Object.assign(translations.nl, {"label_start": "Ophaaldatum en -tijd", "label_end": "Inleverdatum en -tijd"});
+Object.assign(translations.ar, {"label_start": "تاريخ ووقت الانطلاق", "label_end": "تاريخ ووقت الإرجاع"});
+Object.assign(translations.fr, {"label_pickup": "Lieu de départ", "label_dropoff": "Lieu de retour", "opt_choose": "Choisir un lieu", "loc_tng_airport": "Aéroport de Tanger Ibn Battouta", "loc_tng_city": "Tanger centre-ville", "loc_ttu_airport": "Aéroport de Tétouan", "loc_ttu_city": "Tétouan centre-ville", "loc_other": "Autre (préciser)", "ph_other": "Précisez le lieu", "label_flight": "N° de vol", "flight_hint": "(si arrivée aéroport)", "ph_flight": "ex : AT 218", "label_seat": "Siège bébé", "seat_hint": "(sur demande, précisez l'âge de l'enfant dans le message si possible)", "label_notes": "Message / remarques", "ph_notes": "Informations supplémentaires…", "wa_yes": "Oui", "booking_lead": "Choisissez votre voiture, vos lieux et vos dates : nous confirmons la disponibilité et le prix directement sur WhatsApp, en quelques minutes."});
+Object.assign(translations.en, {"label_pickup": "Pick-up location", "label_dropoff": "Drop-off location", "opt_choose": "Choose a location", "loc_tng_airport": "Tangier Ibn Battouta Airport", "loc_tng_city": "Tangier city centre", "loc_ttu_airport": "Tetouan Airport", "loc_ttu_city": "Tetouan city centre", "loc_other": "Other (specify)", "ph_other": "Specify the location", "label_flight": "Flight no.", "flight_hint": "(if arriving by plane)", "ph_flight": "e.g. AT 218", "label_seat": "Baby seat", "seat_hint": "(on request, please mention the child's age in the message if possible)", "label_notes": "Message / notes", "ph_notes": "Additional information…", "wa_yes": "Yes", "booking_lead": "Choose your car, locations and dates: we confirm availability and price directly on WhatsApp within minutes."});
+Object.assign(translations.es, {"label_pickup": "Lugar de recogida", "label_dropoff": "Lugar de devolución", "opt_choose": "Elegir un lugar", "loc_tng_airport": "Aeropuerto de Tánger Ibn Battuta", "loc_tng_city": "Tánger centro", "loc_ttu_airport": "Aeropuerto de Tetuán", "loc_ttu_city": "Tetuán centro", "loc_other": "Otro (especificar)", "ph_other": "Indique el lugar", "label_flight": "N.º de vuelo", "flight_hint": "(si llega en avión)", "ph_flight": "ej.: AT 218", "label_seat": "Silla de bebé", "seat_hint": "(bajo petición, indique la edad del niño en el mensaje si es posible)", "label_notes": "Mensaje / observaciones", "ph_notes": "Información adicional…", "wa_yes": "Sí", "booking_lead": "Elija su coche, lugares y fechas: confirmamos disponibilidad y precio directamente por WhatsApp en pocos minutos."});
+Object.assign(translations.pt, {"label_pickup": "Local de levantamento", "label_dropoff": "Local de devolução", "opt_choose": "Escolher um local", "loc_tng_airport": "Aeroporto de Tânger Ibn Battuta", "loc_tng_city": "Tânger centro", "loc_ttu_airport": "Aeroporto de Tetuão", "loc_ttu_city": "Tetuão centro", "loc_other": "Outro (especificar)", "ph_other": "Indique o local", "label_flight": "N.º do voo", "flight_hint": "(se chegar de avião)", "ph_flight": "ex.: AT 218", "label_seat": "Cadeira de bebé", "seat_hint": "(mediante pedido, indique a idade da criança na mensagem se possível)", "label_notes": "Mensagem / observações", "ph_notes": "Informações adicionais…", "wa_yes": "Sim", "booking_lead": "Escolha o carro, os locais e as datas: confirmamos disponibilidade e preço diretamente pelo WhatsApp em poucos minutos."});
+Object.assign(translations.de, {"label_pickup": "Abholort", "label_dropoff": "Rückgabeort", "opt_choose": "Ort wählen", "loc_tng_airport": "Flughafen Tanger Ibn Battuta", "loc_tng_city": "Tanger Stadtzentrum", "loc_ttu_airport": "Flughafen Tétouan", "loc_ttu_city": "Tétouan Stadtzentrum", "loc_other": "Anderer Ort (angeben)", "ph_other": "Ort angeben", "label_flight": "Flugnummer", "flight_hint": "(bei Ankunft am Flughafen)", "ph_flight": "z. B. AT 218", "label_seat": "Babysitz", "seat_hint": "(auf Anfrage, bitte das Alter des Kindes in der Nachricht angeben)", "label_notes": "Nachricht / Anmerkungen", "ph_notes": "Zusätzliche Informationen…", "wa_yes": "Ja", "booking_lead": "Wählen Sie Auto, Orte und Daten: Wir bestätigen Verfügbarkeit und Preis innerhalb weniger Minuten per WhatsApp."});
+Object.assign(translations.nl, {"label_pickup": "Ophaallocatie", "label_dropoff": "Inleverlocatie", "opt_choose": "Kies een locatie", "loc_tng_airport": "Luchthaven Tanger Ibn Battouta", "loc_tng_city": "Tanger centrum", "loc_ttu_airport": "Luchthaven Tétouan", "loc_ttu_city": "Tétouan centrum", "loc_other": "Andere (specificeer)", "ph_other": "Geef de locatie op", "label_flight": "Vluchtnummer", "flight_hint": "(bij aankomst op de luchthaven)", "ph_flight": "bv. AT 218", "label_seat": "Babystoeltje", "seat_hint": "(op aanvraag, vermeld indien mogelijk de leeftijd van het kind in het bericht)", "label_notes": "Bericht / opmerkingen", "ph_notes": "Extra informatie…", "wa_yes": "Ja", "booking_lead": "Kies je auto, locaties en data: we bevestigen beschikbaarheid en prijs binnen enkele minuten via WhatsApp."});
+Object.assign(translations.ar, {"label_pickup": "مكان الاستلام", "label_dropoff": "مكان الإرجاع", "opt_choose": "اختر مكانًا", "loc_tng_airport": "مطار طنجة ابن بطوطة", "loc_tng_city": "وسط مدينة طنجة", "loc_ttu_airport": "مطار تطوان", "loc_ttu_city": "وسط مدينة تطوان", "loc_other": "مكان آخر (حدّده)", "ph_other": "حدّد المكان", "label_flight": "رقم الرحلة", "flight_hint": "(في حال الوصول إلى المطار)", "ph_flight": "مثال: AT 218", "label_seat": "مقعد أطفال", "seat_hint": "(عند الطلب، يرجى ذكر عمر الطفل في الرسالة إن أمكن)", "label_notes": "رسالة / ملاحظات", "ph_notes": "معلومات إضافية…", "wa_yes": "نعم", "booking_lead": "اختر سيارتك وأماكن الاستلام والإرجاع والتواريخ: نؤكد التوفر والسعر مباشرة عبر واتساب في دقائق."});
+Object.assign(translations.fr, {"seat_add": "Ajouter un siège bébé"});
+Object.assign(translations.en, {"seat_add": "Add a baby seat"});
+Object.assign(translations.es, {"seat_add": "Añadir silla de bebé"});
+Object.assign(translations.pt, {"seat_add": "Adicionar cadeira de bebé"});
+Object.assign(translations.de, {"seat_add": "Babysitz hinzufügen"});
+Object.assign(translations.nl, {"seat_add": "Babystoeltje toevoegen"});
+Object.assign(translations.ar, {"seat_add": "إضافة مقعد أطفال"});
+Object.assign(translations.fr, {"fleet_intro": "Découvrez nos véhicules et trouvez celui qui correspond à votre séjour.", "fleet_disclaimer": "Visuels non contractuels. Les modèles peuvent varier selon les disponibilités."});
+Object.assign(translations.en, {"fleet_intro": "Discover our vehicles and find the one that suits your stay.", "fleet_disclaimer": "Non-contractual images. Models may vary depending on availability."});
+Object.assign(translations.es, {"fleet_intro": "Descubra nuestros vehículos y encuentre el que mejor se adapta a su estancia.", "fleet_disclaimer": "Imágenes no contractuales. Los modelos pueden variar según la disponibilidad."});
+Object.assign(translations.pt, {"fleet_intro": "Descubra os nossos veículos e encontre o que se adapta à sua estadia.", "fleet_disclaimer": "Imagens não contratuais. Os modelos podem variar consoante a disponibilidade."});
+Object.assign(translations.de, {"fleet_intro": "Entdecken Sie unsere Fahrzeuge und finden Sie das passende für Ihren Aufenthalt.", "fleet_disclaimer": "Abbildungen unverbindlich. Die Modelle können je nach Verfügbarkeit variieren."});
+Object.assign(translations.nl, {"fleet_intro": "Ontdek onze voertuigen en vind de auto die bij uw verblijf past.", "fleet_disclaimer": "Afbeeldingen zijn niet bindend. Modellen kunnen variëren afhankelijk van beschikbaarheid."});
+Object.assign(translations.ar, {"fleet_intro": "اكتشف سياراتنا واختر ما يناسب إقامتك.", "fleet_disclaimer": "الصور غير تعاقدية. قد تختلف الطرازات حسب التوفر."});
+/* Textes mis à jour */
+Object.assign(translations.fr, {"about_title": "Une agence locale, un service à la hauteur de vos attentes.", "about_p1": "Située au cœur de Tanger, GATITO CAR est une agence de location de voitures qui place la qualité de service, la proximité et la satisfaction client au cœur de ses priorités.", "about_p2": "Nous mettons à votre disposition une flotte de véhicules récents et soigneusement entretenus, pour répondre à vos besoins de mobilité, que ce soit pour un court séjour ou une location de longue durée.", "about_p3": "Notre engagement : vous offrir une expérience de location simple, fiable et sereine, de la réservation jusqu’à la restitution du véhicule."});
+Object.assign(translations.en, {"about_title": "A local agency, with service that lives up to your expectations.", "about_p1": "Located in the heart of Tangier, GATITO CAR is a car rental agency that puts service quality, a personal touch and customer satisfaction at the top of its priorities.", "about_p2": "We offer a fleet of recent, carefully maintained vehicles to meet your travel needs, whether for a short stay or a long-term rental.", "about_p3": "Our commitment: a simple, reliable and stress-free rental experience, from booking to returning the car."});
+Object.assign(translations.es, {"about_title": "Una agencia local, un servicio a la altura de tus expectativas.", "about_p1": "Situada en el corazón de Tánger, GATITO CAR es una agencia de alquiler de coches que sitúa la calidad del servicio, la cercanía y la satisfacción del cliente en el centro de sus prioridades.", "about_p2": "Ponemos a tu disposición una flota de vehículos recientes y cuidadosamente mantenidos para responder a tus necesidades de movilidad, ya sea para una estancia corta o un alquiler de larga duración.", "about_p3": "Nuestro compromiso: ofrecerte una experiencia de alquiler sencilla, fiable y tranquila, desde la reserva hasta la devolución del vehículo."});
+Object.assign(translations.ar, {"about_title": "وكالة محلية، وخدمة في مستوى تطلعاتكم.", "about_p1": "تقع GATITO CAR في قلب طنجة، وهي وكالة لكراء السيارات تضع جودة الخدمة والقرب من الزبون ورضاه في صميم أولوياتها.", "about_p2": "نضع رهن إشارتكم أسطولًا من السيارات الحديثة والمُعتنى بها بعناية، لتلبية احتياجاتكم في التنقل، سواء لإقامة قصيرة أو لكراء طويل المدة.", "about_p3": "التزامنا: أن نقدم لكم تجربة كراء بسيطة وموثوقة ومريحة، من الحجز إلى إرجاع السيارة."});
+Object.assign(translations.nl, {"about_title": "Een lokaal bureau, met service die aan uw verwachtingen voldoet.", "about_p1": "GATITO CAR, gelegen in het hart van Tanger, is een autoverhuurbedrijf dat servicekwaliteit, persoonlijke nabijheid en klanttevredenheid centraal stelt.", "about_p2": "Wij bieden een wagenpark van recente, zorgvuldig onderhouden auto's voor al uw vervoersbehoeften, of het nu gaat om een kort verblijf of een langetermijnhuur.", "about_p3": "Onze belofte: een eenvoudige, betrouwbare en zorgeloze huurervaring, van reservering tot het inleveren van de auto."});
+Object.assign(translations.pt, {"about_title": "Uma agência local, um serviço à altura das suas expectativas.", "about_p1": "Situada no coração de Tânger, a GATITO CAR é uma agência de aluguer de automóveis que coloca a qualidade do serviço, a proximidade e a satisfação do cliente no centro das suas prioridades.", "about_p2": "Colocamos à sua disposição uma frota de veículos recentes e cuidadosamente mantidos, para responder às suas necessidades de mobilidade, seja para uma estadia curta ou um aluguer de longa duração.", "about_p3": "O nosso compromisso: oferecer-lhe uma experiência de aluguer simples, fiável e tranquila, desde a reserva até à devolução do veículo."});
+Object.assign(translations.de, {"about_title": "Eine lokale Agentur mit einem Service, der Ihren Erwartungen gerecht wird.", "about_p1": "GATITO CAR im Herzen von Tanger ist eine Autovermietung, bei der Servicequalität, Kundennähe und Kundenzufriedenheit an erster Stelle stehen.", "about_p2": "Wir stellen Ihnen eine Flotte neuer, sorgfältig gepflegter Fahrzeuge zur Verfügung – für einen kurzen Aufenthalt ebenso wie für eine Langzeitmiete.", "about_p3": "Unser Versprechen: eine einfache, zuverlässige und entspannte Miete, von der Buchung bis zur Rückgabe des Fahrzeugs."});
+Object.assign(translations.fr, {"mq_1": "Tarifs compétitifs", "mq_2": "Réservation rapide", "mq_3": "Service client à votre écoute", "mq_4": "Paiement flexible"});
+Object.assign(translations.en, {"mq_1": "Competitive rates", "mq_2": "Fast booking", "mq_3": "Customer service that listens", "mq_4": "Flexible payment"});
+Object.assign(translations.es, {"mq_1": "Tarifas competitivas", "mq_2": "Reserva rápida", "mq_3": "Atención al cliente a tu escucha", "mq_4": "Pago flexible"});
+Object.assign(translations.ar, {"mq_1": "أسعار تنافسية", "mq_2": "حجز سريع", "mq_3": "خدمة عملاء في خدمتكم", "mq_4": "دفع مرن"});
+Object.assign(translations.nl, {"mq_1": "Scherpe tarieven", "mq_2": "Snel reserveren", "mq_3": "Klantenservice die luistert", "mq_4": "Flexibel betalen"});
+Object.assign(translations.pt, {"mq_1": "Tarifas competitivas", "mq_2": "Reserva rápida", "mq_3": "Apoio ao cliente sempre disponível", "mq_4": "Pagamento flexível"});
+Object.assign(translations.de, {"mq_1": "Günstige Preise", "mq_2": "Schnelle Buchung", "mq_3": "Kundenservice mit offenem Ohr", "mq_4": "Flexible Zahlung"});
+Object.assign(translations.fr, {"hero_lead": "Louez votre voiture à Tanger en quelques minutes : véhicules récents, tarifs clairs, remise des clés à l'aéroport Ibn Battouta ou en centre-ville.", "trust_1": "Assistance 24h/24", "trust_2": "Livraison et récupération partout au Maroc", "trust_3": "Véhicules récents et entretenus", "trust_4": "Location courte et longue durée", "booking_title": "Votre voiture en quelques clics.", "booking_lead": "Indiquez vos dates de location et vos coordonnées. Nous vous confirmons rapidement la disponibilité et le tarif directement sur WhatsApp.", "booking_tagline": "Simple, rapide et sans complication.", "card1_title": "Livraison partout au Maroc", "card1_desc": "Aéroports, gares, hôtels ou adresse de votre choix.", "card2_title": "Assistance 24h/24", "card2_desc": "Une équipe disponible pour vous accompagner tout au long de votre location.", "card3_title": "Location flexible", "card3_desc": "Des formules adaptées à vos besoins, de quelques jours à plusieurs mois.", "card4_title": "Véhicules récents", "card4_desc": "Des véhicules soigneusement entretenus et contrôlés avant chaque départ."});
+Object.assign(translations.en, {"hero_lead": "Enjoy a simple, flexible rental experience, with recent vehicles, competitive rates and booking in just a few minutes.", "trust_1": "24/7 assistance", "trust_2": "Delivery and pick-up anywhere in Morocco", "trust_3": "Recent, well-maintained vehicles", "trust_4": "Short and long term rental", "booking_title": "Your car in a few clicks.", "booking_lead": "Enter your rental dates and contact details. We quickly confirm availability and price directly on WhatsApp.", "booking_tagline": "Simple, fast and hassle-free.", "card1_title": "Delivery anywhere in Morocco", "card1_desc": "Airports, stations, hotels or any address you choose.", "card2_title": "24/7 assistance", "card2_desc": "A team on hand to support you throughout your rental.", "card3_title": "Flexible rental", "card3_desc": "Plans tailored to your needs, from a few days to several months.", "card4_title": "Recent vehicles", "card4_desc": "Carefully maintained vehicles, checked before every departure."});
+Object.assign(translations.es, {"hero_lead": "Descubre una experiencia de alquiler sencilla y flexible, con vehículos recientes, tarifas competitivas y reserva en pocos minutos.", "trust_1": "Asistencia 24h", "trust_2": "Entrega y recogida en todo Marruecos", "trust_3": "Vehículos recientes y bien mantenidos", "trust_4": "Alquiler de corta y larga duración", "booking_title": "Tu coche en pocos clics.", "booking_lead": "Indica tus fechas de alquiler y tus datos. Te confirmamos rápidamente la disponibilidad y la tarifa directamente por WhatsApp.", "booking_tagline": "Sencillo, rápido y sin complicaciones.", "card1_title": "Entrega en todo Marruecos", "card1_desc": "Aeropuertos, estaciones, hoteles o la dirección que elijas.", "card2_title": "Asistencia 24h", "card2_desc": "Un equipo disponible para acompañarte durante todo el alquiler.", "card3_title": "Alquiler flexible", "card3_desc": "Fórmulas adaptadas a tus necesidades, de unos días a varios meses.", "card4_title": "Vehículos recientes", "card4_desc": "Vehículos cuidadosamente mantenidos y revisados antes de cada salida."});
+Object.assign(translations.ar, {"hero_lead": "اكتشف تجربة كراء بسيطة ومرنة، مع سيارات حديثة وأسعار تنافسية وحجز في دقائق معدودة.", "trust_1": "مساعدة على مدار الساعة", "trust_2": "التوصيل والاستلام في جميع أنحاء المغرب", "trust_3": "سيارات حديثة ومُعتنى بها", "trust_4": "كراء قصير وطويل المدة", "booking_title": "سيارتك ببضع نقرات.", "booking_lead": "أدخل تواريخ الكراء وبياناتك. نؤكد لك بسرعة التوفر والسعر مباشرة عبر واتساب.", "booking_tagline": "بسيط، سريع وبدون تعقيد.", "card1_title": "التوصيل في جميع أنحاء المغرب", "card1_desc": "المطارات، المحطات، الفنادق أو العنوان الذي تختاره.", "card2_title": "مساعدة على مدار الساعة", "card2_desc": "فريق متاح لمرافقتك طوال فترة الكراء.", "card3_title": "كراء مرن", "card3_desc": "عروض تناسب احتياجاتك، من بضعة أيام إلى عدة أشهر.", "card4_title": "سيارات حديثة", "card4_desc": "سيارات مُعتنى بها بعناية ويتم فحصها قبل كل انطلاق."});
+Object.assign(translations.nl, {"hero_lead": "Ontdek een eenvoudige en flexibele huurervaring, met recente auto's, scherpe tarieven en reserveren in enkele minuten.", "trust_1": "24/7 assistentie", "trust_2": "Levering en ophaling in heel Marokko", "trust_3": "Recente, goed onderhouden auto's", "trust_4": "Korte en lange termijn huur", "booking_title": "Uw auto in een paar klikken.", "booking_lead": "Vul uw huurdata en gegevens in. Wij bevestigen snel de beschikbaarheid en het tarief rechtstreeks via WhatsApp.", "booking_tagline": "Eenvoudig, snel en zonder gedoe.", "card1_title": "Levering in heel Marokko", "card1_desc": "Luchthavens, stations, hotels of een adres naar keuze.", "card2_title": "24/7 assistentie", "card2_desc": "Een team dat u tijdens de hele huurperiode bijstaat.", "card3_title": "Flexibel huren", "card3_desc": "Formules op maat, van enkele dagen tot meerdere maanden.", "card4_title": "Recente auto's", "card4_desc": "Zorgvuldig onderhouden auto's, gecontroleerd voor elk vertrek."});
+Object.assign(translations.pt, {"hero_lead": "Descubra uma experiência de aluguer simples e flexível, com veículos recentes, tarifas competitivas e reserva em poucos minutos.", "trust_1": "Assistência 24h", "trust_2": "Entrega e recolha em todo Marrocos", "trust_3": "Veículos recentes e bem cuidados", "trust_4": "Aluguer de curta e longa duração", "booking_title": "O seu carro em poucos cliques.", "booking_lead": "Indique as datas de aluguer e os seus dados. Confirmamos rapidamente a disponibilidade e a tarifa diretamente pelo WhatsApp.", "booking_tagline": "Simples, rápido e sem complicações.", "card1_title": "Entrega em todo Marrocos", "card1_desc": "Aeroportos, estações, hotéis ou a morada da sua escolha.", "card2_title": "Assistência 24h", "card2_desc": "Uma equipa disponível para o acompanhar durante todo o aluguer.", "card3_title": "Aluguer flexível", "card3_desc": "Fórmulas adaptadas às suas necessidades, de alguns dias a vários meses.", "card4_title": "Veículos recentes", "card4_desc": "Veículos cuidadosamente mantidos e verificados antes de cada partida."});
+Object.assign(translations.de, {"hero_lead": "Erleben Sie eine einfache und flexible Miete, mit neuen Fahrzeugen, günstigen Preisen und Buchung in wenigen Minuten.", "trust_1": "24/7-Assistance", "trust_2": "Lieferung und Abholung in ganz Marokko", "trust_3": "Neue, gepflegte Fahrzeuge", "trust_4": "Kurz- und Langzeitmiete", "booking_title": "Ihr Auto mit wenigen Klicks.", "booking_lead": "Geben Sie Ihre Mietdaten und Kontaktdaten ein. Wir bestätigen Verfügbarkeit und Preis schnell direkt über WhatsApp.", "booking_tagline": "Einfach, schnell und unkompliziert.", "card1_title": "Lieferung in ganz Marokko", "card1_desc": "Flughäfen, Bahnhöfe, Hotels oder eine Adresse Ihrer Wahl.", "card2_title": "24/7-Assistance", "card2_desc": "Ein Team, das Sie während der gesamten Miete begleitet.", "card3_title": "Flexible Miete", "card3_desc": "Angebote nach Ihrem Bedarf, von wenigen Tagen bis zu mehreren Monaten.", "card4_title": "Neue Fahrzeuge", "card4_desc": "Sorgfältig gepflegte Fahrzeuge, vor jeder Abfahrt geprüft."});
+const CAR_IMGS = ["images/voitures/peugeot-208.webp", "images/voitures/clio-v.webp", "images/voitures/picanto.webp", "images/voitures/kardian.webp", "images/voitures/arkana.webp", "images/voitures/t-roc.webp", "images/voitures/evoque.webp", "images/voitures/golf-8.webp", "images/voitures/sportage.webp", "images/voitures/tucson.webp", "images/voitures/jogger.webp", "images/voitures/stepway.webp", "images/voitures/streetway.webp", "images/voitures/logan.webp"];
+const CARS = [{"id": "peugeot-208", "brand": "Peugeot", "model": "208", "img": 0, "colors": ["white", "grey", "black", "blue"], "v": [["manual", "diesel"], ["auto", "petrol"]], "price": 399}, {"id": "clio-v", "brand": "Renault", "model": "Clio V", "img": 1, "colors": ["white", "grey", "black", "blue"], "v": [["manual", "diesel"], ["auto", "petrol"]], "price": 399}, {"id": "picanto", "brand": "Kia", "model": "Picanto", "img": 2, "colors": ["white", "grey", "black", "khaki"], "v": [["auto", "petrol"]], "price": 349}, {"id": "kardian", "brand": "Renault", "model": "Kardian", "img": 3, "colors": ["white", "grey", "black", "blue"], "v": [["manual", "diesel"]], "price": 449}, {"id": "arkana", "brand": "Renault", "model": "Arkana E-Tech Hybride", "img": 4, "colors": ["white", "grey", "black"], "v": [["auto", "hybrid"]], "price": 599}, {"id": "t-roc", "brand": "Volkswagen", "model": "T-Roc", "img": 5, "colors": ["white", "grey", "black"], "v": [["auto", "diesel"]], "price": 799}, {"id": "evoque", "brand": "Land Rover", "model": "Range Rover Evoque", "img": 6, "colors": ["white", "grey", "black"], "v": [["auto", "diesel"]], "price": 1099}, {"id": "golf-8", "brand": "Volkswagen", "model": "Golf 8 / Golf 8.5", "img": 7, "colors": ["white", "grey", "black"], "v": [["auto", "diesel"]], "price": 899}, {"id": "sportage", "brand": "Kia", "model": "Sportage", "img": 8, "colors": ["white", "grey", "black"], "v": [["auto", "diesel"]], "price": 699}, {"id": "tucson", "brand": "Hyundai", "model": "Tucson", "img": 9, "colors": ["white", "grey", "black"], "v": [["auto", "diesel"]], "price": 699}, {"id": "jogger", "brand": "Dacia", "model": "Jogger", "img": 10, "colors": ["white", "grey", "black"], "v": [["manual", "diesel"]], "price": 499}, {"id": "stepway", "brand": "Dacia", "model": "Sandero Stepway", "img": 11, "colors": ["white", "grey", "black"], "v": [["manual", "diesel"], ["auto", "petrol"]], "price": 349}, {"id": "streetway", "brand": "Dacia", "model": "Sandero Streetway", "img": 12, "colors": ["white", "grey", "black"], "v": [["manual", "diesel"], ["auto", "petrol"]], "price": 349}, {"id": "logan", "brand": "Dacia", "model": "Logan", "img": 13, "colors": ["white", "grey", "black"], "v": [["manual", "diesel"], ["auto", "petrol"]], "price": 349}];
+const SW = {white:'#F5F5F0',grey:'#8C8E91',black:'#1B1B1D',blue:'#1F5FAF',khaki:'#6B7A4A'};
+const $ = id => document.getElementById(id);
+const t = k => (translations[currentLang] && translations[currentLang][k]) || translations.fr[k] || k;
+const gearK = g => g==='auto' ? 'spec_auto' : 'spec_manual';
+const fuelK = f => ({diesel:'spec_diesel',petrol:'spec_petrol',hybrid:'spec_hybrid'})[f];
+const carById = id => CARS.find(c=>c.id===id);
+let currentFilter = 'all', currentCarId = 'clio-v';
+
+/* ---------------- Devises ---------------- */
+const rates = { MAD: 1, EUR: 1/10.8, USD: 1/10.0 };   // valeurs de secours
+function formatPrice(mad, cur){
+  const rounded = Math.round(mad * rates[cur]);
+  if(cur === 'EUR') return `${rounded} €`;
+  if(cur === 'USD') return `$${rounded}`;
+  return `${rounded} MAD`;
+}
+function applyCurrency(cur){
+  document.querySelectorAll('[data-price-mad]').forEach(el=>{
+    el.textContent = formatPrice(Number(el.getAttribute('data-price-mad')), cur);
+  });
+  applyLang(currentLang);
+}
+
+/* ---------------- Flotte ---------------- */
+function matchesFilter(c){
+  if(currentFilter==='all') return true;
+  return c.v.some(([g,f]) => currentFilter==='auto' ? g==='auto' : currentFilter==='manual' ? g==='manual' : f===currentFilter);
+}
+function renderFleet(){
+  $('fleetGrid').innerHTML = CARS.filter(matchesFilter).map(c=>{
+    const dots = c.colors.map(k=>`<span class="swatch" style="background:${SW[k]}" title="${t('col_'+k)}"></span>`).join('');
+    const vars = c.v.map(([g,f])=>`<span>${t(gearK(g))} · ${t(fuelK(f))}</span>`).join('');
+    const price = c.price
+      ? `<span class="price-from">${t('from_price')}</span> <span class="price">${formatPrice(c.price,currentCurrency)}</span><br><small>${t('per_day')}</small>`
+      : `<span class="price-ask">${t('price_ask')}</span>`;
+    return `<article class="car-card">
+      <div class="car-photo"><img src="${CAR_IMGS[c.img]}" alt="${c.brand} ${c.model}" width="720" height="450" loading="lazy" decoding="async"></div>
+      <div class="car-body">
+        <div class="car-brand">${c.brand}</div><h3>${c.model}</h3>
+        <div class="swatches">${dots}</div>
+        <div class="variants">${vars}</div>
+        <div class="car-foot"><div>${price}</div><button type="button" class="rent-btn" onclick="pickCar('${c.id}')">${t('btn_rent')}</button></div>
+      </div></article>`;
+  }).join('');
+}
+function setFilter(f){
+  currentFilter = f;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.toggle('active', b.dataset.filter===f));
+  renderFleet();
+}
+function pickCar(id){
+  selectCarId(id);
+  $('booking').scrollIntoView({behavior:'smooth'});
+}
+
+/* ---------------- Formulaire ---------------- */
+function buildCarMenu(){
+  $('carMenu').innerHTML = CARS.map(c=>`<button type="button" class="car-dd-option${c.id===currentCarId?' active':''}" onclick="selectCarId('${c.id}')">${c.brand} ${c.model}</button>`).join('');
+}
+function updateBookingFields(){
+  const c = carById(currentCarId);
+  const colSel = $('bk-color'), varSel = $('bk-variant');
+  const pc = colSel.value, pv = varSel.value;
+  colSel.innerHTML = c.colors.map(k=>`<option value="${k}">${t('col_'+k)}</option>`).join('');
+  varSel.innerHTML = c.v.map(([g,f])=>`<option value="${g}|${f}">${t(gearK(g))} · ${t(fuelK(f))}</option>`).join('');
+  if(c.colors.includes(pc)) colSel.value = pc;
+  if([...varSel.options].some(o=>o.value===pv)) varSel.value = pv;
+  $('carLabel').textContent = `${c.brand} ${c.model}`;
+  $('carHint').textContent = c.price ? `${t('from_price')} ${formatPrice(c.price,currentCurrency)} · ${t('per_day')}` : t('price_ask');
+}
+function selectCarId(id){
+  currentCarId = id;
+  buildCarMenu(); updateBookingFields();
+  $('carWidget').classList.remove('open');
+}
+
+/* ---------------- Langue ---------------- */
+function applyLang(lang){
+  document.documentElement.lang = lang;
+  document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+  const dict = translations[lang] || translations.fr;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const key = el.getAttribute('data-i18n');
+    if(dict[key]) el.innerHTML = dict[key];
+  });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el=>{
+    const key = el.getAttribute('data-i18n-placeholder');
+    if(dict[key]) el.placeholder = dict[key];
+  });
+  renderFleet(); buildCarMenu(); updateBookingFields();
+  $('bk-end').setCustomValidity('');
+}
+
+/* ---------------- Dates ---------------- */
+function initDates(){
+  const s = $('bk-start'), e = $('bk-end');
+  const today = new Date(Date.now() - new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
+  s.min = today; e.min = today;
+  s.addEventListener('change', ()=>{ e.min = s.value || today; if(e.value && e.value < s.value) e.value = ''; e.setCustomValidity(''); });
+  e.addEventListener('input', ()=>e.setCustomValidity(''));
+  ['bk-start-time','bk-end-time'].forEach(id=>$(id).addEventListener('input', ()=>e.setCustomValidity('')));
+}
+
+document.addEventListener('DOMContentLoaded', ()=>{
+  /* Sur téléphone, l'app Google Maps ignore l'onglet Avis : on ouvre directement la liste des avis */
+  if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1)){
+    const r = $('reviewsLink'); if(r) r.href = 'https://search.google.com/local/reviews?placeid=ChIJ1bHEOG6BCw0RoEF0FPb07Gc';
+  }
+  initDates();
+  applyCurrency('MAD');
+});
+
+/* ---------------- Envoi WhatsApp (dans la langue choisie) ---------------- */
+function toggleOther(k){
+  const sel = $('bk-'+k), other = $('bk-'+k+'-other');
+  const on = sel.value === 'loc_other';
+  other.hidden = !on; other.required = on;
+  if(on) other.focus();
+}
+function locText(k){
+  const v = $('bk-'+k).value;
+  return v === 'loc_other' ? $('bk-'+k+'-other').value.trim() : t(v);
+}
+let bookMode = 'perso';
+function setBookMode(mode, init){
+  bookMode = mode;
+  const f = $('bkForm');
+  f.classList.toggle('is-pro', mode === 'pro');
+  [...f.elements].forEach(el=>{
+    const isPro = !!el.closest('.f-pro') || el.classList.contains('f-pro');
+    if(el.id && el.id.endsWith('-other') && el.hidden && !isPro){ el.disabled = (mode === 'pro'); return; }
+    el.disabled = (mode === 'pro') ? !isPro : isPro;
+  });
+  if(init) return;
+  if(mode === 'pro') setTimeout(()=>$('pro-company').focus({preventScroll:true}), 50);
+  f.scrollIntoView({behavior:'smooth', block:'start'});
+}
+function sendProRequest(){
+  const company = $('pro-company').value.trim(), sector = $('pro-sector').value.trim();
+  const qty = $('pro-qty').value.trim(), dur = $('pro-duration');
+  const email = $('pro-email').value.trim(), req = $('pro-request').value.trim();
+  let msg = `${t('mail_hello_pro')}\n\n` +
+    `${t('label_company')} : ${company}\n` +
+    (sector ? `${t('label_sector')} : ${sector}\n` : '') +
+    `${t('label_qty')} : ${qty}\n` +
+    `${t('label_duration')} : ${dur.selectedOptions[0].textContent}\n` +
+    `${t('label_pro_email')} : ${email}` +
+    (req ? `\n\n${t('label_pro_request')} :\n${req}` : '');
+  const subject = `${t('mail_subject_pro')} — ${company}`;
+  gatitoTrackEmailPro();
+  if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){
+    window.location.href = 'mailto:gatitocar.ste@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(msg);
+  } else {
+    window.open('https://mail.google.com/mail/?view=cm&fs=1&to=gatitocar.ste@gmail.com&su=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(msg), '_blank');
+  }
+  return false;
+}
+function sendBooking(ev){
+  ev.preventDefault();
+  if(bookMode === 'pro') return sendProRequest();
+  const c = carById(currentCarId);
+  const name = $('bk-name').value.trim();
+  const start = $('bk-start').value, end = $('bk-end').value;
+  const st = $('bk-start-time').value, et = $('bk-end-time').value;
+  if(!name || !start || !end || !st || !et || !locText('pickup') || !locText('dropoff')) return false;
+  if(end + 'T' + et <= start + 'T' + st){ const e = $('bk-end'); e.setCustomValidity(t('err_dates')); e.reportValidity(); return false; }
+  const colTxt = $('bk-color').selectedOptions[0].textContent;
+  const varTxt = $('bk-variant').selectedOptions[0].textContent;
+  const flight = $('bk-flight').value.trim(), notes = $('bk-notes').value.trim();
+  let msg = `${t('wa_hello')} ${c.brand} ${c.model}\n` +
+    `${t('label_color')} : ${colTxt}\n${t('label_gear')} : ${varTxt}\n` +
+    `${t('wa_name')} : ${name}\n` +
+    `${t('label_pickup')} : ${locText('pickup')}\n${t('label_dropoff')} : ${locText('dropoff')}\n` +
+    `${t('wa_start')} : ${start} ${st}\n${t('wa_end')} : ${end} ${et}`;
+  if(flight) msg += `\n${t('label_flight')} : ${flight}`;
+  if($('bk-seat').checked) msg += `\n${t('label_seat')} : ${t('wa_yes')}`;
+  if(notes) msg += `\n${t('label_notes')} : ${notes}`;
+  gatitoTrackWhatsApp();
+  msg = gatitoAddRef(msg, name);
+  window.open('https://wa.me/212665444745?text=' + encodeURIComponent(msg), '_blank');
+  return false;
+}
+</script>
+<script>
+/* =========================================================
+   Modernisation UI — header, menu mobile, animations, carrousel d'avis
+   (s'appuie sur les fonctions existantes sans les modifier)
+   ========================================================= */
+(function(){
+  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- Header au défilement + bouton WhatsApp flottant ---------- */
+  const header = document.getElementById('siteHeader');
+  const fab = document.getElementById('fabWa');
+  let ticking = false;
+  function onScroll(){
+    if(ticking) return; ticking = true;
+    requestAnimationFrame(()=>{
+      const y = window.scrollY || 0;
+      header.classList.toggle('scrolled', y > 8);
+      fab.classList.toggle('show', y > 520);
+      document.getElementById('fabMail').classList.toggle('show', y > 520);
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  if(typeof setBookMode === 'function') setBookMode('perso', true);
+  onScroll();
+
+  /* ---------- Lien actif dans la navigation ---------- */
+  const navLinks = [...document.querySelectorAll('.navlinks a')];
+  if('IntersectionObserver' in window){
+    const spy = new IntersectionObserver(entries=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){
+          navLinks.forEach(a=>a.classList.toggle('active', a.getAttribute('href') === '#'+e.target.id));
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    ['fleet','about','reviews','contact'].forEach(id=>{ const s=document.getElementById(id); if(s) spy.observe(s); });
+  }
+
+  /* ---------- Menu mobile ---------- */
+  const menuBtn = document.getElementById('menuToggle');
+  const menu = document.getElementById('mobileMenu');
+  function setMenu(open){
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menu.classList.toggle('open', open);
+    document.body.classList.toggle('menu-open', open);
+  }
+  menuBtn.addEventListener('click', ()=> setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=>setMenu(false)));
+  window.addEventListener('resize', ()=>{ if(window.innerWidth > 900) setMenu(false); });
+
+  /* Synchronise les boutons de langue du menu mobile avec le sélecteur existant */
+  const _selectLang = selectLang;
+  selectLang = function(lang){
+    _selectLang(lang);
+    document.querySelectorAll('.m-lang').forEach(b=>{
+      const on = b.dataset.value === lang;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  };
+
+  /* Échap : ferme menu, listes déroulantes et CGV */
+  document.addEventListener('keydown', e=>{
+    if(e.key !== 'Escape') return;
+    setMenu(false);
+    document.getElementById('cgvOverlay').classList.remove('open');
+    document.querySelectorAll('.dropdown-widget, .car-dd').forEach(w=>w.classList.remove('open'));
+  });
+
+  /* ---------- Apparition au défilement ---------- */
+  const revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduceMotion){
+    const io = new IntersectionObserver(entries=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    revealEls.forEach(el=>io.observe(el));
+  } else {
+    revealEls.forEach(el=>el.classList.add('in'));
+  }
+
+  /* ---------- Carrousel d'avis : défilement continu, boucle infinie ---------- */
+  function ReviewsCarousel(){
+    const vp = document.getElementById('revViewport');
+    const track = document.getElementById('revTrack');
+    const prev = document.getElementById('revPrev');
+    const next = document.getElementById('revNext');
+    if(!vp || !track) return;
+
+    const originals = [...track.children];
+    const SPEED = 34;            // px / seconde — lent et élégant
+    let setW = 0, x = 0, last = 0, rafId = 0;
+    let hover = false, focusIn = false, visible = true, dragging = false;
+    let resumeAt = 0, momentum = 0, anim = null;
+    let startX = 0, startOff = 0, lastMoveX = 0, lastMoveT = 0, velocity = 0, pointerId = null, dragMoved = 0;
+
+    const now = () => performance.now();
+    const norm = () => { if(setW > 0){ x = ((x % setW) + setW) % setW; } };
+    const render = () => { track.style.transform = 'translate3d(' + (-x) + 'px,0,0)'; };
+    const step = () => setW / originals.length;
+
+    function build(){
+      track.querySelectorAll('.is-clone').forEach(n=>n.remove());
+      const addSet = () => originals.forEach(n=>{
+        const c = n.cloneNode(true);
+        c.classList.add('is-clone');
+        c.setAttribute('aria-hidden','true');
+        track.appendChild(c);
+      });
+      addSet();
+      setW = track.children[originals.length].offsetLeft - originals[0].offsetLeft;
+      let sets = 1;
+      while(setW > 0 && sets * setW < vp.clientWidth + 2 && sets < 8){ addSet(); sets++; }
+      norm(); render();
+    }
+
+    function isPaused(){
+      return hover || focusIn || dragging || !visible || document.hidden || now() < resumeAt;
+    }
+
+    function tick(t){
+      const dt = last ? Math.min((t - last) / 1000, 0.05) : 0;
+      last = t;
+      if(anim){
+        const p = Math.min((t - anim.t0) / anim.dur, 1);
+        const e = p < .5 ? 4*p*p*p : 1 - Math.pow(-2*p + 2, 3) / 2;   // easeInOutCubic
+        x = anim.from + (anim.to - anim.from) * e;
+        if(p >= 1){ anim = null; resumeAt = now() + 1800; }
+        norm(); render();
+      } else if(!dragging && Math.abs(momentum) > 4){
+        x += momentum * dt;
+        momentum *= Math.exp(-4.5 * dt);
+        norm(); render();
+      } else if(!isPaused() && !reduceMotion){
+        x += SPEED * dt;
+        norm(); render();
+      }
+      rafId = visible ? requestAnimationFrame(tick) : 0;
+    }
+    function start(){ if(!rafId){ last = 0; rafId = requestAnimationFrame(tick); } }
+
+    function go(dir){
+      momentum = 0;
+      const from = x;
+      const s = step();
+      // aligne sur la carte la plus proche dans la direction choisie
+      const target = (dir > 0 ? Math.floor(from / s + 0.02) + 1 : Math.ceil(from / s - 0.02) - 1) * s;
+      anim = { from, to: target, t0: now(), dur: reduceMotion ? 1 : 650 };
+      // garde from/to cohérents après normalisation
+      start();
+    }
+    prev.addEventListener('click', ()=>go(-1));
+    next.addEventListener('click', ()=>go(1));
+
+    vp.addEventListener('keydown', e=>{
+      if(e.key === 'ArrowRight'){ e.preventDefault(); go(1); }
+      if(e.key === 'ArrowLeft'){ e.preventDefault(); go(-1); }
+    });
+
+    /* Pause au survol (souris) et au focus clavier */
+    vp.addEventListener('pointerenter', e=>{ if(e.pointerType === 'mouse') hover = true; });
+    vp.addEventListener('pointerleave', e=>{ if(e.pointerType === 'mouse') hover = false; });
+    vp.addEventListener('focusin', ()=>{ focusIn = true; });
+    vp.addEventListener('focusout', ()=>{ focusIn = false; });
+
+    /* Glisser à la souris / au doigt */
+    vp.addEventListener('pointerdown', e=>{
+      if(e.pointerType === 'mouse' && e.button !== 0) return;
+      dragging = true; anim = null; momentum = 0; dragMoved = 0;
+      startX = lastMoveX = e.clientX; startOff = x; lastMoveT = now(); velocity = 0;
+      pointerId = e.pointerId;
+    });
+    vp.addEventListener('pointermove', e=>{
+      if(!dragging || e.pointerId !== pointerId) return;
+      const dx = e.clientX - startX;
+      if(Math.abs(dx) > 4 && !vp.classList.contains('dragging')){
+        vp.classList.add('dragging');
+        try{ vp.setPointerCapture(e.pointerId); }catch(_){}
+      }
+      dragMoved = Math.max(dragMoved, Math.abs(dx));
+      x = startOff - dx; norm(); render();
+      const t = now(), ddt = t - lastMoveT;
+      if(ddt > 0){ velocity = 0.8 * ((lastMoveX - e.clientX) / ddt) + 0.2 * velocity; }
+      lastMoveX = e.clientX; lastMoveT = t;
+    });
+    function endDrag(e){
+      if(!dragging || (e && e.pointerId !== pointerId)) return;
+      dragging = false; vp.classList.remove('dragging');
+      if(now() - lastMoveT < 80) momentum = Math.max(-2500, Math.min(2500, velocity * 1000));
+      resumeAt = now() + (e && e.pointerType === 'mouse' ? 600 : 2200);
+      try{ vp.releasePointerCapture(pointerId); }catch(_){}
+    }
+    vp.addEventListener('pointerup', endDrag);
+    vp.addEventListener('pointercancel', endDrag);
+    vp.addEventListener('click', e=>{ if(dragMoved > 6){ e.preventDefault(); e.stopPropagation(); } }, true);
+    vp.addEventListener('dragstart', e=>e.preventDefault());
+
+    /* Défilement horizontal au pavé tactile */
+    vp.addEventListener('wheel', e=>{
+      if(Math.abs(e.deltaX) > Math.abs(e.deltaY)){
+        e.preventDefault(); anim = null; momentum = 0;
+        x += e.deltaX; norm(); render();
+        resumeAt = now() + 1500;
+      }
+    }, {passive:false});
+
+    /* Pause hors écran / onglet caché (économie de batterie) */
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(es=>{
+        visible = es[0].isIntersecting;
+        if(visible) start();
+      }, {rootMargin:'100px'}).observe(vp);
+    }
+    document.addEventListener('visibilitychange', ()=>{ last = 0; });
+
+    /* Recalcul sur redimensionnement */
+    let rT;
+    const rebuild = () => { clearTimeout(rT); rT = setTimeout(()=>{ const ratio = setW ? x / setW : 0; build(); x = ratio * setW; norm(); render(); }, 120); };
+    if('ResizeObserver' in window){ new ResizeObserver(rebuild).observe(vp); }
+    else window.addEventListener('resize', rebuild);
+
+    build();
+    start();
+    return { rebuild };
+  }
+
+  const carousel = ReviewsCarousel();
+
+  /* Après un changement de langue, les clones (qui portent aussi data-i18n) sont traduits
+     par applyLang ; on recalcule simplement les dimensions. */
+  const _applyLang = applyLang;
+  applyLang = function(lang){
+    _applyLang(lang);
+    if(carousel) carousel.rebuild();
+  };
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8241929810694bf69879f5f35a7fe933"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+(function () {
+  var REF_URL = 'https://script.google.com/macros/s/AKfycbwOa8V-FYu2JAneeWbSJjTBbFRnmxeiVk1YEqEnfCKXcv_ccCtmMhXpwmo_Pbi8iMQNJg/exec';
+  var KEY = 'gatito_ref', DAYS = 90;
+  var m = /[?&]gclid=([^&#]*)/.exec(window.location.search);
+  var id = m ? decodeURIComponent(m[1]) : null;
+  function read() {
+    try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; }
+  }
+  var old = read();
+  if (id && (!old || old.id !== id)) {
+    var code = 'LV-' + (10000 + Math.floor(Math.random() * 90000));
+    try { localStorage.setItem(KEY, JSON.stringify({ id: id, code: code, t: Date.now() })); } catch (e) {}
+    try {
+      fetch(REF_URL, { method: 'POST', mode: 'no-cors', keepalive: true,
+        body: new URLSearchParams({ code: code, gclid: id }) }).catch(function () {});
+    } catch (e) {}
+  }
+  function getRef() {
+    var d = read();
+    return d && d.code && (Date.now() - d.t) < DAYS * 86400000 ? d.code : null;
+  }
+  // Ajoute le nom et la référence client au message WhatsApp
+  window.gatitoAddRef = function (msg, nom) {
+    var r = getRef();
+    msg = msg || '';
+    if (r && msg.indexOf(r) !== -1) return msg;
+    if (document.documentElement.lang !== 'fr') {
+      return r ? (msg ? msg + '\n' : '') + 'Ref : ' + r : msg;
+    }
+    var infos = [];
+    if (nom) infos.push('je suis ' + nom);
+    if (r) infos.push('ma référence client est ' + r);
+    if (!infos.length) return msg;
+    var reste = msg.replace(/^\s*Bonjour[^,.!\n]*[,.!]?\s/i, '');
+    reste = reste.charAt(0).toUpperCase() + reste.slice(1);
+    return ('Bonjour Gatitocar, ' + infos.join(', ') + '. ' + reste).trim();
+  };
+  function conv(label) {
+    if (typeof gtag === 'function') {
+      gtag('event', 'conversion', { 'send_to': 'AW-18602858460/' + label, 'transport_type': 'beacon' });
+    }
+  }
+  window.gatitoTrackEmailPro = function () { conv('aQX2CLHxu9YdENyvxKZF'); };
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    var w = e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]');
+    if (w && getRef()) {
+      try {
+        var u = new URL(w.href);
+        var txt = window.gatitoAddRef(u.searchParams.get('text') || '');
+        w.href = u.origin + u.pathname + '?text=' + encodeURIComponent(txt);
+      } catch (err) {}
+    }
+    if (e.target.closest('a[href^="mailto:"]')) window.gatitoTrackEmailPro();
+    if (e.target.closest('a[href^="tel:"]')) conv('Gh0MCNfNvNYdENyvxKZF');
+  }, true);
+})();
+</script>
+</body>
+</html>
